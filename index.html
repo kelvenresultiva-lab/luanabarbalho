@@ -717,6 +717,30 @@
     .faq h2{font-size:34px!important}
     .reg h2{font-size:28px!important}
   }
+
+  /* ===== cabeçalho normal (barra inteira) dourado ===== */
+  .header,.header.is-scrolled,.header.is-open{padding:0!important;background:linear-gradient(90deg,#a87b4f 0%,#c29467 50%,#a87b4f 100%)!important;box-shadow:0 6px 20px rgba(110,75,44,.18)!important}
+  .header .header__inner,.header.is-scrolled .header__inner{background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;
+    height:74px!important;max-width:min(1320px,92vw)!important;padding:0 24px!important}
+  .header.is-scrolled .header__inner{height:64px!important}
+  .header .logo__mark{border-color:#fff!important;color:#fff!important}
+  .header .logo__txt strong{color:#fff!important}
+  .header .logo__txt small{color:#f6e6d2!important}
+  .header .nav a{color:#fff!important}
+  .header .nav a::after{background:#fff!important}
+  .header .nav a:hover{color:#f6e6d2!important}
+  .header .header__cta{background:#fff!important;color:#9b7046!important;height:46px!important;padding:0 6px 0 22px!important}
+  .header .header__cta svg{width:34px!important;height:34px!important;padding:8px!important}
+  .header .header__cta svg{background:#b98c5e!important;color:#fff!important}
+  .header .burger span{background:#fff!important}
+  .hero__inner{padding-top:96px}
+  @media (max-width:860px){
+    .header .header__inner,.header.is-scrolled .header__inner{height:62px!important;padding:0 12px 0 18px!important;max-width:100%!important}
+    .header .nav{top:62px!important;left:0!important;right:0!important;border-radius:0!important;border:0!important;border-top:1px solid rgba(255,255,255,.25)!important;background:#b48a5f!important}
+    .header .nav a{border-bottom-color:rgba(255,255,255,.22)!important}
+    .header .nav .nav__cta{background:#fff!important;color:#9b7046!important}
+    .hero__inner{padding-top:62px}
+  }
 </style>
 </head>
 <body>
