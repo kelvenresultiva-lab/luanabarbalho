@@ -665,6 +665,28 @@
     .header .nav a{border-bottom-color:#f0e3d4!important}
     .header .nav .nav__cta{background:linear-gradient(180deg,#d9b48a 0%,#b98c5e 100%)!important;color:#fff!important}
   }
+
+  /* ===== HERO no ângulo do modelo ===== */
+  .hero{background:radial-gradient(70% 90% at 78% 55%,#f6ede2 0%,rgba(246,237,226,0) 70%),linear-gradient(180deg,#fbf8f4 0%,#f6f1ea 100%)!important}
+  .hero__deco,.hero .ig,.hero .seal{display:none!important}
+  .hero__mono{position:absolute;right:-2vw;top:54%;transform:translateY(-50%);display:flex;align-items:center;gap:0;pointer-events:none;z-index:0;
+    font-family:var(--serif);font-weight:500;line-height:.8;font-size:min(108vh,62vw);letter-spacing:-.06em;
+    color:transparent;-webkit-text-stroke:0;background:linear-gradient(160deg,#d9b48a 0%,#b98c5e 55%,#e6cba9 100%);-webkit-background-clip:text;background-clip:text;opacity:.9}
+  .hero__mono span:last-child{margin-left:-.14em;transform:translateY(.06em)}
+  .hero__media{position:relative;z-index:1}
+  .hero__photo{position:relative;z-index:1}
+  .hero__inner{position:relative;z-index:1}
+  .hero .brand__name{font-size:clamp(26px,min(2.4vw,4.6vh),44px)!important}
+  .hero__cta{display:inline-flex!important;align-items:center;gap:16px!important;border-radius:999px!important;padding:20px 30px 20px 38px!important;
+    background:linear-gradient(90deg,#6e4b2c 0%,#9b7046 45%,#c9a173 100%)!important;color:#fff!important;font-size:14.5px!important;font-weight:500!important;
+    letter-spacing:1.2px;text-transform:uppercase;box-shadow:0 14px 30px rgba(110,75,44,.28)!important;transition:transform .25s,filter .25s}
+  .hero__cta:hover{transform:translateY(-2px);filter:brightness(1.07)}
+  .hero__cta svg{width:20px!important;height:20px!important;flex:none}
+  @media (max-width:860px){
+    .hero__mono{right:50%;transform:translate(50%,-4%);top:0;font-size:min(110vw,520px);opacity:.75}
+    .hero__cta{padding:14px 20px 14px 24px!important;font-size:12px!important;gap:10px!important}
+    .hero__cta svg{width:16px!important;height:16px!important}
+  }
 </style>
 </head>
 <body>
@@ -698,6 +720,7 @@
   <div class="hero__ghost"></div>
   <div class="hero__slash"></div>
 
+  <div class="hero__mono" aria-hidden="true"><span>L</span><span>B</span></div>
   <div class="hero__inner">
     <div class="hero__text">
       <div class="brand">
@@ -710,9 +733,9 @@
 
       <p class="lead">Realce a sua beleza natural com tratamentos para diástase, emagrecimento, drenagem e laser Hakon 4D, com protocolos personalizados para você.</p>
 
-      <a class="btn" href="https://wa.me/message/PEHUWJUQMLFNI1" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm0 18.15a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24s8.24 3.7 8.24 8.24-3.7 8.24-8.24 8.24Zm4.52-6.17c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.29Z"/></svg>
-        Agendar Avaliação!
+      <a class="btn hero__cta" href="https://wa.me/message/PEHUWJUQMLFNI1" target="_blank" rel="noopener">
+        <span>Quero agendar minha avaliação</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7l10 10"/><path d="M17 8v9H8"/></svg>
       </a>
     </div>
 
