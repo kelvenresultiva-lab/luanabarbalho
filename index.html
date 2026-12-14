@@ -615,6 +615,23 @@
   @media (min-width:901px){
     .atd .atd__card{max-width:min(1320px,92vw);padding:80px 80px 70px;gap:70px;grid-template-columns:1.1fr 1fr}
   }
+
+  /* cabeçalho na cor do CTA */
+  .header .header__inner,.header.is-scrolled .header__inner{background:var(--btn)!important;border-color:var(--btn)!important}
+  .header .logo__mark{border-color:#fff!important;color:#fff!important}
+  .header .logo__txt strong{color:#fff!important}
+  .header .logo__txt small{color:#e3eef2!important}
+  .header .nav a{color:#fff!important}
+  .header .nav a::after{background:#fff!important}
+  .header .nav a:hover{color:#e3eef2!important}
+  .header .header__cta{background:#fff!important;color:var(--btn-h)!important}
+  .header .header__cta svg{background:var(--btn)!important;color:#fff!important}
+  .header .burger span{background:#fff!important}
+  @media (max-width:860px){
+    .header .nav{background:var(--btn)!important;border-color:var(--btn)!important}
+    .header .nav a{border-bottom-color:rgba(255,255,255,.22)!important}
+    .header .nav .nav__cta{background:#fff!important;color:var(--btn-h)!important}
+  }
 </style>
 </head>
 <body>
