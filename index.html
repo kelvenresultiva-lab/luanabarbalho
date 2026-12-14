@@ -741,6 +741,32 @@
     .header .nav .nav__cta{background:#fff!important;color:#9b7046!important}
     .hero__inner{padding-top:62px}
   }
+
+  /* ===== FAQ no formato do modelo, dourado ===== */
+  .faq{background:#f4f1ec!important;color:#1f1a17!important;padding:90px 22px 150px!important}
+  .faq__kicker{display:inline-flex!important;align-items:center;gap:8px;padding:8px 22px!important;border:1px solid #6b5a4c!important;border-radius:999px;
+    font-size:12px!important;letter-spacing:0!important;text-transform:none!important;color:#2b2622!important;background:transparent}
+  .faq__kicker svg{width:15px;height:15px;color:#9b7046}
+  .faq h2{color:#1f1a17!important;font-size:38px!important;font-weight:500!important;margin-top:22px!important}
+  .faq__rule{display:none!important}
+  .faq__list{max-width:900px!important;gap:14px!important;margin-top:44px!important}
+  .faq__item{background:#fff!important;border-radius:12px!important;overflow:hidden;box-shadow:0 10px 26px rgba(110,75,44,.12)!important}
+  .faq__item summary{background:linear-gradient(100deg,#7a5434 0%,#a87b4f 55%,#c9a173 100%)!important;color:#fff!important;
+    padding:24px 26px!important;font-size:18px!important;font-weight:500!important;border-radius:12px}
+  .faq__item[open] summary{border-radius:12px 12px 0 0}
+  .faq__item summary i{width:30px!important;height:30px!important;background:none!important;border-radius:0!important;color:#fff;transition:transform .3s}
+  .faq__item summary i::before,.faq__item summary i::after{display:none!important}
+  .faq__item summary i svg{width:30px;height:30px;display:block}
+  .faq__item[open] summary i{transform:rotate(180deg)}
+  .faq__item p{padding:24px 70px 26px 26px!important;font-size:16px!important;color:#2b2622!important;background:#fff}
+  .faq__cta{background:linear-gradient(90deg,#6e4b2c 0%,#9b7046 45%,#c9a173 100%)!important;color:#fff!important}
+  .faq__cta i{background:#fff!important;color:#9b7046!important}
+  @media (max-width:860px){
+    .faq h2{font-size:28px!important}
+    .faq__item summary{font-size:15.5px!important;padding:18px 18px!important}
+    .faq__item p{padding:18px!important;font-size:14.5px!important}
+    .faq__item summary i,.faq__item summary i svg{width:26px!important;height:26px!important}
+  }
 </style>
 </head>
 <body>
@@ -1018,17 +1044,17 @@
 <!-- ===== DÚVIDAS FREQUENTES ===== -->
 <section class="faq" id="faq">
   <div class="faq__head">
-    <span class="faq__kicker">A sua dúvida pode estar aqui</span>
-    <h2>Dúvidas frequentes</h2>
+    <span class="faq__kicker"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M9.6 9.5a2.4 2.4 0 1 1 3.3 2.2c-.6.3-.9.8-.9 1.4M12 16h.01"/></svg>Sua dúvida pode estar aqui</span>
+    <h2>FAQ - Perguntas frequentes</h2>
     <span class="faq__rule"></span>
   </div>
   <div class="faq__list">
-    <details class="faq__item" open><summary>A avaliação tem algum custo?<i></i></summary><p>Me chama no WhatsApp que eu te passo todas as informações da avaliação. Nela eu entendo o seu objetivo, avalio a pele, a musculatura e o corpo e monto o protocolo certo para você.</p></details>
-    <details class="faq__item" open><summary>O que é estética regenerativa?<i></i></summary><p>São tratamentos que estimulam o próprio corpo a se recuperar: colágeno, circulação e renovação dos tecidos. Em vez de só disfarçar o que incomoda, a gente trata a causa.</p></details>
-    <details class="faq__item" open><summary>Diástase tem tratamento sem cirurgia?<i></i></summary><p>Em muitos casos, sim. Com tecnologias de estética regenerativa e técnicas manuais é possível reaproximar e fortalecer a musculatura abdominal. Na avaliação eu vejo se o seu caso é indicado.</p></details>
-    <details class="faq__item" open><summary>Como funciona a drenagem Musa?<i></i></summary><p>É uma drenagem com protocolo próprio, que ajuda a reduzir o inchaço, melhorar o contorno e a circulação. O número de sessões depende do seu objetivo.</p></details>
-    <details class="faq__item" open><summary>A depilação a laser Hakon 4D dói?<i></i></summary><p>O Hakon 4D foi pensado para ser confortável: a maioria das clientes sente só um leve calor. As sessões são rápidas e seguras para diferentes tipos de pele.</p></details>
-    <details class="faq__item" open><summary>Em quanto tempo vejo resultado?<i></i></summary><p>Depende do tratamento e do seu corpo. Muitas clientes já percebem diferença nas primeiras sessões, mas o resultado que dura vem de seguir o protocolo do começo ao fim.</p></details>
+    <details class="faq__item" open><summary>A avaliação tem algum custo?<i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 7v10M8 13l4 4 4-4"/></svg></i></summary><p>Me chama no WhatsApp que eu te passo todas as informações da avaliação. Nela eu entendo o seu objetivo, avalio a pele, a musculatura e o corpo e monto o protocolo certo para você.</p></details>
+    <details class="faq__item"><summary>O que é estética regenerativa?<i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 7v10M8 13l4 4 4-4"/></svg></i></summary><p>São tratamentos que estimulam o próprio corpo a se recuperar: colágeno, circulação e renovação dos tecidos. Em vez de só disfarçar o que incomoda, a gente trata a causa.</p></details>
+    <details class="faq__item"><summary>Diástase tem tratamento sem cirurgia?<i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 7v10M8 13l4 4 4-4"/></svg></i></summary><p>Em muitos casos, sim. Com tecnologias de estética regenerativa e técnicas manuais é possível reaproximar e fortalecer a musculatura abdominal. Na avaliação eu vejo se o seu caso é indicado.</p></details>
+    <details class="faq__item"><summary>Como funciona a drenagem Musa?<i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 7v10M8 13l4 4 4-4"/></svg></i></summary><p>É uma drenagem com protocolo próprio, que ajuda a reduzir o inchaço, melhorar o contorno e a circulação. O número de sessões depende do seu objetivo.</p></details>
+    <details class="faq__item"><summary>A depilação a laser Hakon 4D dói?<i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 7v10M8 13l4 4 4-4"/></svg></i></summary><p>O Hakon 4D foi pensado para ser confortável: a maioria das clientes sente só um leve calor. As sessões são rápidas e seguras para diferentes tipos de pele.</p></details>
+    <details class="faq__item"><summary>Em quanto tempo vejo resultado?<i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 7v10M8 13l4 4 4-4"/></svg></i></summary><p>Depende do tratamento e do seu corpo. Muitas clientes já percebem diferença nas primeiras sessões, mas o resultado que dura vem de seguir o protocolo do começo ao fim.</p></details>
   </div>
   <a class="faq__cta" href="https://wa.me/message/PEHUWJUQMLFNI1" target="_blank" rel="noopener"><span>Falar agora no WhatsApp</span><i><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.8 14.03c-.25.69-1.44 1.32-1.98 1.37-.5.05-1.13.07-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.8-4.18-4.94-4.37-.14-.19-1.18-1.57-1.18-2.99s.75-2.12 1.01-2.41c.27-.29.58-.36.78-.36h.56c.18 0 .42-.07.66.5.25.59.84 2.04.91 2.19.07.15.12.32.02.51-.1.2-.15.32-.29.49-.15.17-.31.39-.44.52-.15.15-.3.31-.13.6.17.29.76 1.25 1.63 2.03 1.12 1 2.07 1.31 2.36 1.46.29.15.46.12.63-.07.17-.2.73-.85.92-1.14.19-.29.39-.24.66-.15.27.1 1.71.81 2 .96.29.15.49.22.56.34.07.12.07.69-.18 1.38z"/></svg></i></a>
 </section>
