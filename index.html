@@ -767,6 +767,80 @@
     .faq__item p{padding:18px!important;font-size:14.5px!important}
     .faq__item summary i,.faq__item summary i svg{width:26px!important;height:26px!important}
   }
+
+  /* ===== seções no modelo da Karine: tecnologias, depoimentos, como funciona ===== */
+  .tec,.dep,.como{position:relative;padding:110px 0;background:#fff}
+  .dep{background:#f8f4ef}
+  .tec__head,.dep__head,.como__head{text-align:center;max-width:820px;margin:0 auto 54px;padding:0 6vw}
+  .tec h2,.dep h2,.como h2{font-family:'Inter',sans-serif;font-weight:400;letter-spacing:-1px;color:#1f1a17;font-size:clamp(30px,3.2vw,46px);line-height:1.12;margin:18px 0 0}
+  .tec h2 em,.dep h2 em,.como h2 em{font-style:normal;font-weight:600;color:var(--btn)}
+  .tec__destaque,.tec__grid,.dep__wrap,.como__grid,.como__faixa{max-width:min(1200px,90vw);margin-left:auto;margin-right:auto}
+  .tec__destaque{border-radius:22px;padding:58px 60px;background:linear-gradient(110deg,#6e4b2c,#9b7046 50%,#c9a173);color:#fff;position:relative;overflow:hidden}
+  .tec__destaque::after{content:"4D";position:absolute;right:4%;top:50%;transform:translateY(-50%);font-family:'Cormorant Garamond',serif;font-size:min(320px,26vw);line-height:1;color:rgba(255,255,255,.12);font-weight:600;pointer-events:none}
+  .tec__dtxt{max-width:600px;position:relative;z-index:1}
+  .tec__tag{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:7px 16px;font-size:12px;letter-spacing:1.6px;text-transform:uppercase}
+  .tec__tag svg{width:16px;height:16px}
+  .tec__destaque h3{font-family:'Inter',sans-serif;font-weight:500;letter-spacing:-1px;font-size:clamp(30px,3vw,44px);margin:18px 0 12px;color:#fff}
+  .tec__destaque p{font-size:17px;line-height:1.65;color:rgba(255,255,255,.9);margin:0 0 28px}
+  .tec__cta{display:inline-flex;align-items:center;gap:10px;background:#fff;color:#7a5434;border-radius:999px;padding:14px 26px;font-weight:600;font-size:15px;text-decoration:none;transition:transform .2s}
+  .tec__cta:hover{transform:translateY(-2px)}
+  .tec__cta svg,.como__faixa a svg{width:18px;height:18px}
+  .tec__grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:26px}
+  .tec__card,.como__card{background:#fff;border:1px solid #efe6db;border-radius:18px;padding:30px 26px;box-shadow:0 18px 40px -26px rgba(110,75,44,.35)}
+  .tec__card i{display:grid;place-items:center;width:52px;height:52px;border-radius:14px;background:linear-gradient(135deg,#f3e6d6,#d9b68f);color:#7a5434;margin-bottom:22px}
+  .tec__card i svg{width:24px;height:24px}
+  .tec__card h4,.como__card h4{font-family:'Inter',sans-serif;font-size:15px;font-weight:600;text-transform:uppercase;letter-spacing:.4px;color:#1f1a17;margin:0 0 10px;line-height:1.35}
+  .tec__card p,.como__card p{font-size:15px;line-height:1.6;color:#6b5d52;margin:0}
+
+  .dep__selo{display:inline-flex;align-items:center;gap:12px;margin-top:24px;background:#fff;border-radius:999px;padding:10px 20px;box-shadow:0 10px 30px -18px rgba(110,75,44,.4);font-size:14px;color:#4a3f37}
+  .dep__stars{display:inline-flex;gap:2px;color:#d4a24c}
+  .dep__stars svg{width:16px;height:16px}
+  .dep__wrap{position:relative;padding:0 64px}
+  .dep__track{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:10px 4px 30px}
+  .dep__track::-webkit-scrollbar{display:none}
+  .dep__card{flex:0 0 calc((100% - 44px)/3);scroll-snap-align:start;background:#fff;border-radius:18px;padding:30px 28px;box-shadow:0 18px 40px -24px rgba(110,75,44,.35);display:flex;flex-direction:column;gap:16px}
+  .dep__card p{font-size:15.5px;line-height:1.65;color:#4a3f37;margin:0;flex:1}
+  .dep__autor{display:flex;align-items:center;gap:12px;border-top:1px solid #f0e7dc;padding-top:16px}
+  .dep__av{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,#9b7046,#c9a173);color:#fff;font-size:13px;font-weight:600}
+  .dep__autor b{display:block;font-size:15px;color:#1f1a17}
+  .dep__autor small{font-size:12.5px;color:#8a7a6d}
+  .dep__nav{position:absolute;top:50%;transform:translateY(-60%);width:46px;height:46px;border-radius:50%;border:1px solid #d9c2a6;background:#fff;color:#9b7046;display:grid;place-items:center;cursor:pointer;transition:background .2s,color .2s}
+  .dep__nav:hover{background:#9b7046;color:#fff}
+  .dep__nav svg{width:20px;height:20px}
+  .dep__nav--prev{left:0}.dep__nav--prev svg{transform:rotate(180deg)}
+  .dep__nav--next{right:0}
+
+  .como__grid{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:0;margin-bottom:0}
+  .como__card{position:relative}
+  .como__n{display:block;font-family:'Cormorant Garamond',serif;font-size:54px;line-height:1;font-weight:600;background:linear-gradient(135deg,#7a5434,#c9a173);-webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:18px}
+  .como__faixa{margin-top:46px;border-radius:18px;background:linear-gradient(90deg,#f3e8dc,#fff 60%);border:1px solid #efe2d2;padding:26px 34px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+  .como__faixa p{margin:0;font-size:18px;color:#3d332c}
+  .como__faixa b{color:#9b7046;font-weight:600}
+  .como__faixa a{flex:none;display:inline-flex;align-items:center;gap:10px;border-radius:999px;padding:15px 28px;color:#fff;font-weight:600;font-size:15px;text-decoration:none;background:linear-gradient(90deg,#6e4b2c,#9b7046 45%,#c9a173)}
+
+  @media (max-width:1000px){
+    .tec__grid,.como__grid{grid-template-columns:repeat(2,1fr)}
+    .dep__card{flex-basis:calc((100% - 22px)/2)}
+  }
+  @media (max-width:640px){
+    .tec,.dep,.como{padding:70px 0}
+    .tec__head,.dep__head,.como__head{margin-bottom:34px}
+    .tec h2,.dep h2,.como h2{font-size:28px}
+    .tec__destaque{padding:34px 24px;border-radius:18px}
+    .tec__destaque p{font-size:15.5px}
+    .tec__cta{font-size:14px;padding:12px 22px}
+    .tec__grid,.como__grid{grid-template-columns:1fr;gap:14px}
+    .tec__card,.como__card{padding:24px 22px}
+    .dep__wrap{padding:0 0 60px}
+    .dep__track{padding-left:5vw;padding-right:5vw;scroll-padding:0 5vw}
+    .dep__card{flex-basis:84%}
+    .dep__nav{top:auto;bottom:0;transform:none}
+    .dep__nav--prev{left:calc(50% - 54px)}.dep__nav--next{right:calc(50% - 54px)}
+    .como__n{font-size:44px;margin-bottom:10px}
+    .como__faixa{flex-direction:column;text-align:center;padding:24px 20px}
+    .como__faixa p{font-size:16px}
+    .como__faixa a{font-size:14px;padding:12px 24px}
+  }
 </style>
 </head>
 <body>
@@ -783,6 +857,7 @@
       <a href="#laser">Laser Hakon 4D</a>
       <a href="#sobre">Sobre</a>
       <a href="#resultados">Resultados</a>
+      <a href="#depoimentos">Depoimentos</a>
       <a href="#contato">Contato</a>
       <a class="nav__cta" href="https://wa.me/message/PEHUWJUQMLFNI1" target="_blank" rel="noopener">Agendar avaliação</a>
     </nav>
@@ -942,6 +1017,29 @@
   </div>
 </section>
 
+
+<!-- ===== TECNOLOGIAS (modelo Karine) ===== -->
+<section class="tec" id="laser">
+  <div class="tec__head">
+    <span class="pill">Tecnologia e diferenciais</span>
+    <h2>Tecnologia e cuidado <em>em cada sessão</em></h2>
+  </div>
+  <div class="tec__destaque">
+    <div class="tec__dtxt">
+      <span class="tec__tag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M18.4 5.6l-2.8 2.8M8.4 15.6l-2.8 2.8"/><circle cx="12" cy="12" r="2.6"/></svg>Depilação a laser</span>
+      <h3>Laser Hakon 4D</h3>
+      <p>Depilação a laser com a tecnologia Hakon 4D para reduzir os pelos de forma progressiva, em sessões rápidas e com conforto. Antes de começar, a Luana avalia a sua pele e define o número de sessões para cada área.</p>
+      <a class="tec__cta" href="https://wa.me/message/PEHUWJUQMLFNI1" target="_blank" rel="noopener">Quero saber sobre o laser <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+  <div class="tec__grid">
+    <article class="tec__card"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></i><h4>Conforto durante o tratamento</h4><p>Cada sessão é feita com calma, explicando cada etapa para você se sentir segura do início ao fim.</p></article>
+    <article class="tec__card"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="3.6"/><path d="M5 20a7 7 0 0 1 14 0"/></svg></i><h4>Avaliação personalizada</h4><p>Nada de pacote pronto: o protocolo é montado a partir do seu corpo, da sua pele e do seu objetivo.</p></article>
+    <article class="tec__card"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19c0-8 5-13 14-14 0 9-5 14-13 14z"/><path d="M5 19l7-7"/></svg></i><h4>Estética regenerativa</h4><p>Tratamentos que estimulam a própria pele e o próprio corpo a se recuperarem, com resultados naturais.</p></article>
+    <article class="tec__card"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16M7 16v-4M12 16V8M17 16v-7"/></svg></i><h4>Acompanhamento da evolução</h4><p>Você acompanha cada etapa do resultado junto com a Luana, com ajustes sempre que for preciso.</p></article>
+  </div>
+</section>
+
 <section class="resultados" id="resultados">
   <div class="resultados__head">
     <span class="pill">Resultados</span>
@@ -992,6 +1090,33 @@
         Quero agendar minha avaliação
       </a>
     <small>Os resultados variam de pessoa para pessoa.</small>
+  </div>
+</section>
+
+<!-- ===== DEPOIMENTOS (modelo Karine) ===== -->
+<section class="dep" id="depoimentos">
+  <div class="dep__head">
+    <span class="pill">Depoimentos</span>
+    <h2>Veja o que dizem as clientes <em>que já passaram pela clínica</em></h2>
+    <div class="dep__selo"><span class="dep__stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg></span><span>Avaliações de clientes reais</span></div>
+  </div>
+  <div class="dep__wrap">
+    <button class="dep__nav dep__nav--prev" aria-label="Depoimento anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+    <div class="dep__track"><article class="dep__card"><span class="dep__stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg></span><p>Espaço para o depoimento de uma cliente da clínica. Envie os prints das avaliações do Instagram ou do WhatsApp para entrar aqui.</p><div class="dep__autor"><span class="dep__av">C1</span><div><b>Nome da cliente</b><small>Cliente da Clínic Luana Barbalho</small></div></div></article><article class="dep__card"><span class="dep__stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg></span><p>Espaço para o depoimento de uma cliente da clínica. Envie os prints das avaliações do Instagram ou do WhatsApp para entrar aqui.</p><div class="dep__autor"><span class="dep__av">C2</span><div><b>Nome da cliente</b><small>Cliente da Clínic Luana Barbalho</small></div></div></article><article class="dep__card"><span class="dep__stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg></span><p>Espaço para o depoimento de uma cliente da clínica. Envie os prints das avaliações do Instagram ou do WhatsApp para entrar aqui.</p><div class="dep__autor"><span class="dep__av">C3</span><div><b>Nome da cliente</b><small>Cliente da Clínic Luana Barbalho</small></div></div></article><article class="dep__card"><span class="dep__stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg></span><p>Espaço para o depoimento de uma cliente da clínica. Envie os prints das avaliações do Instagram ou do WhatsApp para entrar aqui.</p><div class="dep__autor"><span class="dep__av">C4</span><div><b>Nome da cliente</b><small>Cliente da Clínic Luana Barbalho</small></div></div></article><article class="dep__card"><span class="dep__stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg></span><p>Espaço para o depoimento de uma cliente da clínica. Envie os prints das avaliações do Instagram ou do WhatsApp para entrar aqui.</p><div class="dep__autor"><span class="dep__av">C5</span><div><b>Nome da cliente</b><small>Cliente da Clínic Luana Barbalho</small></div></div></article><article class="dep__card"><span class="dep__stars"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg></span><p>Espaço para o depoimento de uma cliente da clínica. Envie os prints das avaliações do Instagram ou do WhatsApp para entrar aqui.</p><div class="dep__autor"><span class="dep__av">C6</span><div><b>Nome da cliente</b><small>Cliente da Clínic Luana Barbalho</small></div></div></article></div>
+    <button class="dep__nav dep__nav--next" aria-label="Próximo depoimento"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+  </div>
+</section>
+
+<!-- ===== COMO FUNCIONA (modelo Karine) ===== -->
+<section class="como" id="como-funciona">
+  <div class="como__head">
+    <span class="pill">Como funciona</span>
+    <h2>Do primeiro contato <em>ao resultado</em></h2>
+  </div>
+  <ol class="como__grid"><li class="como__card"><span class="como__n">01</span><h4>Chame no WhatsApp</h4><p>Me conte o que te incomoda e tire as suas dúvidas antes de marcar.</p></li><li class="como__card"><span class="como__n">02</span><h4>Avaliação na clínica</h4><p>Eu avalio a pele, a musculatura e o corpo com calma, sem pressa.</p></li><li class="como__card"><span class="como__n">03</span><h4>Plano sob medida</h4><p>Você recebe um protocolo pensado para o seu objetivo, com número de sessões e cuidados.</p></li><li class="como__card"><span class="como__n">04</span><h4>Início e acompanhamento</h4><p>Começamos o tratamento e eu acompanho a sua evolução em cada sessão.</p></li></ol>
+  <div class="como__faixa">
+    <p>Marque já a sua avaliação e descubra <b>o melhor tratamento para você</b>.</p>
+    <a href="https://wa.me/message/PEHUWJUQMLFNI1" target="_blank" rel="noopener">Agendar minha avaliação <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
   </div>
 </section>
 
@@ -1136,6 +1261,10 @@
   s.addEventListener('mouseenter',()=>clearInterval(timer)); s.addEventListener('mouseleave',auto);
   auto();
 })();
+</script>
+
+<script>
+  document.querySelectorAll('.dep__wrap').forEach(w=>{const t=w.querySelector('.dep__track');const go=d=>{const c=t.querySelector('.dep__card');t.scrollBy({left:d*(c.offsetWidth+22),behavior:'smooth'})};w.querySelector('.dep__nav--prev').onclick=()=>go(-1);w.querySelector('.dep__nav--next').onclick=()=>go(1)});
 </script>
 </body>
 </html>
