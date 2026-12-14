@@ -356,14 +356,11 @@
   .resultados h2{font-family:var(--serif);font-style:normal;font-weight:500;font-size:54px;line-height:1.1;color:var(--ink);margin:20px 0 14px}
   .resultados h2 span{color:var(--gold);font-style:italic;font-weight:400}
   .resultados__head p{font-size:16.5px;line-height:1.7;color:#555;font-weight:300}
-  .marquee{display:flex;flex-direction:column;gap:8px}
-  .marquee__row{display:flex;width:max-content;gap:8px;animation:slide 80s linear infinite}
+  .marquee{display:flex;flex-direction:column;gap:14px}
+  .marquee__row{display:flex;width:max-content;gap:14px;animation:slide 80s linear infinite}
   .marquee__row--rev{animation-direction:reverse;animation-duration:90s}
   .marquee:hover .marquee__row{animation-play-state:paused}
-  .marquee__row img{width:300px;height:400px;object-fit:cover;border-radius:4px;display:block;flex:none;transition:filter .35s}
-  .marquee__row img:nth-child(4n+2){width:350px}
-  .marquee__row img:nth-child(4n+3){width:270px}
-  .marquee__row img:nth-child(4n){width:390px}
+  .marquee__row img{width:340px;height:450px;object-fit:cover;border-radius:10px;display:block;flex:none;transition:filter .35s}
   .marquee__row img:hover{filter:brightness(1.06)}
   @keyframes slide{from{transform:translateX(0)}to{transform:translateX(calc(-50% - 4px))}}
   .resultados__foot{text-align:center;margin-top:44px;padding:0 24px}
@@ -375,10 +372,7 @@
     .resultados__head{margin-bottom:32px}
     .resultados__head p{font-size:15px}
     .marquee,.marquee__row{gap:6px}
-    .marquee__row img{width:165px;height:230px}
-    .marquee__row img:nth-child(4n+2){width:195px}
-    .marquee__row img:nth-child(4n+3){width:150px}
-    .marquee__row img:nth-child(4n){width:215px}
+    .marquee__row img{width:200px;height:265px}
     @keyframes slide{from{transform:translateX(0)}to{transform:translateX(calc(-50% - 3px))}}
   }
 
