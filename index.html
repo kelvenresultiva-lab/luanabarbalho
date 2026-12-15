@@ -1222,6 +1222,44 @@
     .tt__nav button{width:44px;height:44px}
     .pp{padding-bottom:44px}
   }
+
+  /* ===== linguagem de estetica: tons de pele, folhagem, seda e arcos ===== */
+  .hk__canto{fill:#fbf3ec}
+  .vc,.pp,.tt{background-color:#fbf3ec}
+  .vc{background-image:radial-gradient(40% 44% at 100% 50%,#f6e0cf 0,rgba(246,224,207,0) 100%)}
+  .pp{background-image:radial-gradient(40% 46% at 0 50%,#f7e2d2 0,rgba(247,226,210,0) 100%)}
+  .tt{background-image:radial-gradient(60% 48% at 50% 58%,#f5dcc8 0,rgba(245,220,200,0) 100%)}
+  .vc__card{box-shadow:0 40px 70px -45px rgba(140,90,50,.4)}
+  .vc__card,.vc__rola{z-index:1}.vc__rola{position:relative}
+  .folha{position:absolute;width:min(40vw,600px);aspect-ratio:1;background:url(img/folhagem.webp) center/contain no-repeat;opacity:.3;pointer-events:none}
+  .folha--a{left:0;top:10px}
+  .folha--b{right:0;bottom:10px;transform:rotate(180deg)}
+  .vc .folha--a{top:auto;bottom:10px;transform:scaleY(-1)}
+  .vc .folha--b{bottom:auto;top:20px;transform:scaleX(-1)}
+  .tt .folha--a{left:-9vw}
+  .tt__curva--d{right:0;top:30px;transform:scaleX(-1)}
+  .tt__curva--e{left:0;bottom:20px;transform:scaleY(-1)}
+  .tt__card,.tt__card::before,.tt__card img{box-sizing:border-box}
+  .tt__track{padding-top:12px;padding-bottom:44px;gap:26px}
+  .tt__card{flex-basis:clamp(240px,23vw,390px);aspect-ratio:3/4;overflow:visible;background:none}
+  .tt__card::before{content:"";position:absolute;inset:-9px;border:1.3px solid #cfa674;border-radius:50% 50% 34px 34px / 38% 38% 34px 34px;pointer-events:none}
+  .tt__card img{border-radius:50% 50% 26px 26px / 37.5% 37.5% 26px 26px;box-shadow:0 26px 44px -24px rgba(120,75,40,.5);transition:filter .4s}
+  .tt__card:hover img{transform:none;filter:brightness(1.07)}
+  .tt__card span{inset:auto 18px 18px;padding:9px 10px 9px 20px;border-radius:999px;background:rgba(255,250,245,.84);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.9);color:#6a4726;font-size:16px;font-weight:600;box-shadow:0 10px 20px -12px rgba(90,55,25,.6)}
+  .tt__card span svg{width:30px;height:30px;color:#b98c5e}
+  .tt__dots button.on::before{width:26px;border-radius:9px;transform:none}
+  .tt__dots button.on{width:34px}
+  @media (max-width:860px){
+    .folha{width:74vw;opacity:.24}
+    .tt__track{gap:24px;padding-bottom:34px}
+    .tt__card{flex-basis:min(66vw,290px)}
+    .tt__card span{inset:auto 12px 14px;font-size:15px;padding:7px 8px 7px 16px}
+    .tt__card span svg{width:27px;height:27px}
+  }
+
+  .tt__track{padding-bottom:90px;margin-bottom:-46px}
+  .tt__pes{z-index:1}
+  @media (max-width:860px){ .tt__track{padding-bottom:80px;margin-bottom:-46px} .tt .folha--a{opacity:.12;left:-24vw} }
 </style>
 </head>
 <body>
@@ -1260,7 +1298,8 @@
 
 <!-- ===== NAO E SO ESTETICA ===== -->
 <section class="vc" id="cuidado">
-  <span class="vc__deco" aria-hidden="true"></span>
+  <span class="folha folha--b" aria-hidden="true"></span>
+  <span class="folha folha--a" aria-hidden="true"></span>
   <svg class="vc__rola" viewBox="0 0 20 36" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1" y="1" width="18" height="34" rx="9"/><path d="M10 17v10M6.5 23.8L10 27.3l3.5-3.5"/></svg>
   <div class="vc__card">
     <div class="vc__foto">
@@ -1305,7 +1344,10 @@
 </section>
 
 <section class="tt" id="regenerativa">
-  <svg class="tt__moldura" viewBox="0 0 1536 1000" preserveAspectRatio="none" fill="none" stroke="#e6d9c8" aria-hidden="true"><path vector-effect="non-scaling-stroke" d="M-10 6H1110Q1126 6 1137 18L1242 152Q1252 165 1268 165H1546M-10 862H232Q248 862 260 872L368 968Q380 978 396 978H1546"/></svg>
+  <span class="folha folha--a" aria-hidden="true"></span>
+  <span class="folha folha--b" aria-hidden="true"></span>
+  <svg class="pp__fita tt__curva tt__curva--d" viewBox="0 0 128 470" fill="none" stroke="#e6d0ae" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M-4 8C44 28 74 78 74 138C74 206 40 262 -4 297"/><path d="M-4 86C20 116 20 182 -4 216"/><path d="M46 280C53 312 32 350 -4 356"/><path fill="#e6d0ae" stroke="none" d="M-4 190.500C10 183 24 181.500 36 182C80 184 111 224 112 278C113 344 66 402 -4 447L-4 443C62 399 107 342 107.500 279C107.500 227 78 187 36 184.500C24 184 10 186 -4 193Z"/></svg>
+  <svg class="pp__fita tt__curva tt__curva--e" viewBox="0 0 128 470" fill="none" stroke="#e6d0ae" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M-4 8C44 28 74 78 74 138C74 206 40 262 -4 297"/><path d="M-4 86C20 116 20 182 -4 216"/><path d="M46 280C53 312 32 350 -4 356"/><path fill="#e6d0ae" stroke="none" d="M-4 190.500C10 183 24 181.500 36 182C80 184 111 224 112 278C113 344 66 402 -4 447L-4 443C62 399 107 342 107.500 279C107.500 227 78 187 36 184.500C24 184 10 186 -4 193Z"/></svg>
   <div class="tt__head">
     <span class="vc__pill"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2c1 6 4 9 10 10-6 1-9 4-10 10-1-6-4-9-10-10 6-1 9-4 10-10z"/></svg>Nossos tratamentos</span>
     <h2><em>Estética regenerativa</em> feita para você</h2>
@@ -1313,9 +1355,9 @@
     <p>Tratamentos para corpo, rosto e cabelo que trabalham junto com o seu organismo. Tudo começa por uma avaliação, para montar o protocolo certo para o seu objetivo.</p>
   </div>
   <div class="tt__track" tabindex="0" role="region" aria-label="Lista de tratamentos">
-    <a class="tt__card" href="https://wa.me/message/PEHUWJUQMLFNI1" target="_blank" rel="noopener" aria-label="Diástase: falar no WhatsApp"><img src="img/resultados/r3.jpg" alt="" loading="lazy" style="object-position:50% 50%"><span>Diástase<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9 15l6-6M10 9h5v5"/></svg></span></a>
-    <a class="tt__card" href="https://wa.me/message/PEHUWJUQMLFNI1" target="_blank" rel="noopener" aria-label="Emagrecimento: falar no WhatsApp"><img src="img/resultados/r2.jpg" alt="" loading="lazy" style="object-position:50% 50%"><span>Emagrecimento<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9 15l6-6M10 9h5v5"/></svg></span></a>
-    <a class="tt__card" href="https://wa.me/message/PEHUWJUQMLFNI1" target="_blank" rel="noopener" aria-label="Drenagem Musa: falar no WhatsApp"><img src="img/resultados/r8.jpg" alt="" loading="lazy" style="object-position:50% 50%"><span>Drenagem Musa<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9 15l6-6M10 9h5v5"/></svg></span></a>
+    <a class="tt__card" href="https://wa.me/message/PEHUWJUQMLFNI1" target="_blank" rel="noopener" aria-label="Diástase: falar no WhatsApp"><img src="img/tratamentos/diastase.webp" alt="" loading="lazy" style="object-position:50% 50%"><span>Diástase<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9 15l6-6M10 9h5v5"/></svg></span></a>
+    <a class="tt__card" href="https://wa.me/message/PEHUWJUQMLFNI1" target="_blank" rel="noopener" aria-label="Emagrecimento: falar no WhatsApp"><img src="img/tratamentos/emagrecimento.webp" alt="" loading="lazy" style="object-position:50% 50%"><span>Emagrecimento<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9 15l6-6M10 9h5v5"/></svg></span></a>
+    <a class="tt__card" href="https://wa.me/message/PEHUWJUQMLFNI1" target="_blank" rel="noopener" aria-label="Drenagem Musa: falar no WhatsApp"><img src="img/tratamentos/drenagem.webp" alt="" loading="lazy" style="object-position:50% 50%"><span>Drenagem Musa<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9 15l6-6M10 9h5v5"/></svg></span></a>
     <a class="tt__card" href="https://wa.me/message/PEHUWJUQMLFNI1" target="_blank" rel="noopener" aria-label="Laser Hakon 4D: falar no WhatsApp"><img src="img/tratamentos/laser.webp" alt="" loading="lazy"><span>Laser Hakon 4D<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9 15l6-6M10 9h5v5"/></svg></span></a>
     <a class="tt__card" href="https://wa.me/message/PEHUWJUQMLFNI1" target="_blank" rel="noopener" aria-label="Estética facial: falar no WhatsApp"><img src="img/tratamentos/facial.webp" alt="" loading="lazy"><span>Estética facial<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9 15l6-6M10 9h5v5"/></svg></span></a>
     <a class="tt__card" href="https://wa.me/message/PEHUWJUQMLFNI1" target="_blank" rel="noopener" aria-label="Tratamento capilar: falar no WhatsApp"><img src="img/tratamentos/capilar.webp" alt="" loading="lazy"><span>Tratamento capilar<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9 15l6-6M10 9h5v5"/></svg></span></a>
