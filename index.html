@@ -901,6 +901,21 @@
     .header .nav a{border-bottom-color:#f0e6da!important}
     .header .nav .nav__cta{background:linear-gradient(90deg,#9b7046,#c9a173)!important;color:#fff!important}
   }
+
+  /* ===== serviços dentro da seção Estética regenerativa ===== */
+  .reg__serv{list-style:none;padding:0;margin:26px 0 28px;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .reg__serv li{display:flex;align-items:flex-start;gap:12px;background:rgba(255,255,255,.85);border:1px solid #efe2d2;border-radius:14px;padding:14px 14px;backdrop-filter:blur(4px)}
+  .reg__serv i{flex:none;display:grid;place-items:center;width:40px;height:40px;border-radius:11px;background:linear-gradient(135deg,#f3e6d6,#d9b68f);color:#7a5434}
+  .reg__serv i svg{width:21px;height:21px}
+  .reg__serv b{display:block;font-family:'Inter',sans-serif;font-size:14.5px;font-weight:600;color:#1f1a17;line-height:1.3;margin-bottom:3px}
+  .reg__serv span{display:block;font-size:13px;line-height:1.45;color:#6b5d52}
+  .reg__cta{display:inline-flex;align-items:center;gap:10px;border-radius:999px;padding:14px 26px;color:#fff;font-weight:600;font-size:15px;text-decoration:none;background:linear-gradient(90deg,#6e4b2c,#9b7046 45%,#c9a173);box-shadow:0 14px 26px -14px rgba(110,75,44,.7);transition:transform .2s}
+  .reg__cta:hover{transform:translateY(-2px)}
+  .reg__cta svg{width:18px;height:18px}
+  @media (max-width:640px){
+    .reg__serv{grid-template-columns:1fr;gap:10px}
+    .reg__cta{font-size:14px;padding:12px 22px}
+  }
 </style>
 </head>
 <body>
@@ -1017,13 +1032,17 @@
       <div class="reg__media"><picture><source media="(max-width:900px)" srcset="img/regenerativa-fundo-mobile.webp"><img class="reg__photo" src="img/regenerativa-fundo.webp" alt="Abdômen definido após tratamento de estética regenerativa" loading="lazy"></picture></div>
       <div class="reg__text">
         <span class="reg__pill">Estética regenerativa</span>
-        <h2>O problema não é o seu corpo ser difícil. É a <em>ordem</em> do tratamento.</h2>
-        <p>A estética regenerativa trabalha junto com o seu corpo: estimula colágeno, circulação e a renovação dos tecidos, em vez de só disfarçar o que incomoda. Quando a pele ou a musculatura estão fragilizadas, começar pelo procedimento errado atrasa o resultado.</p>
-        <p>Por isso cada protocolo começa por uma avaliação. Primeiro preparamos e fortalecemos, depois estimulamos. O ritmo do tratamento importa tanto quanto a técnica.</p>
-        <div class="reg__mini">
-          <figure><img src="img/resultados/r1.jpg" alt="" loading="lazy"><span>Sem protocolo</span><figcaption>Procedimentos soltos: o corpo responde menos.</figcaption></figure>
-          <figure><img src="img/resultados/r3.jpg" alt="" loading="lazy"><span>Com protocolo</span><figcaption>Cada etapa no tempo certo: resultado que dura.</figcaption></figure>
-        </div>
+        <h2>Os serviços da <em>Clínic Luana Barbalho</em></h2>
+        <p>A estética regenerativa trabalha junto com o seu corpo: estimula colágeno, circulação e a renovação dos tecidos. Cada protocolo começa por uma avaliação, e os tratamentos são combinados no tempo certo para o seu objetivo.</p>
+        <ul class="reg__serv">
+          <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16"/><path d="M8 7c-2 1.5-3 3-3 5s1 3.5 3 5M16 7c2 1.5 3 3 3 5s-1 3.5-3 5"/></svg></i><div><b>Tratamento de diástase</b><span>Fortalece e reaproxima a musculatura do abdômen.</span></div></li>
+          <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16"/><path d="M7 20V9M12 20V5M17 20v-7"/></svg></i><div><b>Emagrecimento</b><span>Protocolos para reduzir medidas e melhorar o contorno.</span></div></li>
+          <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c3 4 5 6.6 5 9.5A5 5 0 0 1 7 12.5C7 9.6 9 7 12 3z"/></svg></i><div><b>Drenagem Musa</b><span>Desincha, ativa a circulação e define o corpo.</span></div></li>
+          <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M18.4 5.6l-2.8 2.8M8.4 15.6l-2.8 2.8"/><circle cx="12" cy="12" r="2.6"/></svg></i><div><b>Depilação a laser Hakon 4D</b><span>Redução dos pelos com conforto e sessões rápidas.</span></div></li>
+          <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c4 0 6.5 3 6.5 7.5S15.5 21 12 21s-6.5-6-6.5-10.5S8 3 12 3z"/><path d="M9.5 10.5h.01M14.5 10.5h.01M10 15c1.2.8 2.8.8 4 0"/></svg></i><div><b>Estética facial</b><span>Cuidados regenerativos para a pele do rosto.</span></div></li>
+          <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 21c0-9 1-15 6-15s6 6 6 15"/><path d="M9 21c0-6 .8-10 3-12M15 21c0-6-.8-10-3-12"/></svg></i><div><b>Tratamento capilar</b><span>Fortalecimento e cuidado do couro cabeludo e dos fios.</span></div></li>
+        </ul>
+        <a class="reg__cta" href="https://wa.me/message/PEHUWJUQMLFNI1" target="_blank" rel="noopener">Quero agendar minha avaliação <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </div>
     </div>
     <div class="reg__ribbons" aria-hidden="true">
