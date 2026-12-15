@@ -1059,6 +1059,14 @@
   .hk__palco{top:0}
   @media (min-width:861px){ .hk{height:min(clamp(620px,100vh,max(900px,42vw)),56.25vw)} .hk__palco{top:0} .hk__inner{padding-top:0} }
   @media (max-width:860px){ .hk{padding-top:0} }
+
+  /* hero: texto centralizado no celular */
+  @media (max-width:860px){
+    .hk__text,.hk h1{text-align:center!important}
+    .hk__perfil{display:flex;width:fit-content;margin-left:auto;margin-right:auto;text-align:left}
+    .hk__linha{margin-left:auto;margin-right:auto;background:linear-gradient(90deg,rgba(185,140,94,0),#b98c5e,rgba(185,140,94,0))}
+    .hk__text p{margin-left:auto;margin-right:auto;text-wrap:balance}
+  }
 </style>
 </head>
 <body>
