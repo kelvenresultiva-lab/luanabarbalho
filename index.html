@@ -916,6 +916,32 @@
     .reg__serv{grid-template-columns:1fr;gap:10px}
     .reg__cta{font-size:14px;padding:12px 22px}
   }
+
+  /* ===== Estética regenerativa: sem foto de fundo, serviços em galeria ===== */
+  .reg .reg__card{display:block!important;background:#fff!important;min-height:0!important}
+  .reg .reg__text{padding:70px max(24px,calc((100vw - min(1180px,90vw))/2)) 190px!important;text-align:center;max-width:none!important}
+  .reg .reg__text>p{max-width:680px;margin-left:auto;margin-right:auto}
+  .reg .reg__text h2{max-width:none!important}
+  .reg__gal{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:38px 0 34px;text-align:left}
+  .reg__item{position:relative;margin:0;aspect-ratio:4/5;border-radius:18px;overflow:hidden;background:#efe4d8;box-shadow:0 20px 40px -28px rgba(80,55,30,.55)}
+  .reg__item img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s ease}
+  .reg__item:hover img{transform:scale(1.05)}
+  .reg__item figcaption{position:absolute;left:0;right:0;bottom:0;padding:70px 22px 22px;background:linear-gradient(180deg,rgba(43,30,19,0),rgba(43,30,19,.82));color:#fff}
+  .reg__item b{display:block;font-family:'Inter',sans-serif;font-size:19px;font-weight:600;letter-spacing:-.3px;margin-bottom:4px}
+  .reg__item figcaption span{display:block;font-size:13.5px;line-height:1.45;color:rgba(255,255,255,.85)}
+  .reg__item--sem{background:linear-gradient(150deg,#e9d4b9,#b98c5e 60%,#7a5434)}
+  .reg__ico{position:absolute;inset:0 0 30%;display:grid;place-items:center;color:rgba(255,255,255,.75)}
+  .reg__ico svg{width:96px;height:96px}
+  @media (max-width:900px){
+    .reg .reg__card{background:#fff!important}
+    .reg .reg__text{padding:40px 20px 130px!important;margin-top:0!important}
+    .reg__gal{grid-template-columns:1fr 1fr;gap:12px}
+    .reg__item{border-radius:14px}
+    .reg__item figcaption{padding:50px 14px 14px}
+    .reg__item b{font-size:15px}
+    .reg__item figcaption span{font-size:12px}
+    .reg__ico svg{width:64px;height:64px}
+  }
 </style>
 </head>
 <body>
@@ -1029,19 +1055,18 @@
   <div class="reg__folder">
     <div class="reg__back" aria-hidden="true"></div>
     <div class="reg__card">
-      <div class="reg__media"><picture><source media="(max-width:900px)" srcset="img/regenerativa-fundo-mobile.webp"><img class="reg__photo" src="img/regenerativa-fundo.webp" alt="Abdômen definido após tratamento de estética regenerativa" loading="lazy"></picture></div>
       <div class="reg__text">
         <span class="reg__pill">Estética regenerativa</span>
         <h2>Os serviços da <em>Clínic Luana Barbalho</em></h2>
         <p>A estética regenerativa trabalha junto com o seu corpo: estimula colágeno, circulação e a renovação dos tecidos. Cada protocolo começa por uma avaliação, e os tratamentos são combinados no tempo certo para o seu objetivo.</p>
-        <ul class="reg__serv">
-          <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16"/><path d="M8 7c-2 1.5-3 3-3 5s1 3.5 3 5M16 7c2 1.5 3 3 3 5s-1 3.5-3 5"/></svg></i><div><b>Tratamento de diástase</b><span>Fortalece e reaproxima a musculatura do abdômen.</span></div></li>
-          <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16"/><path d="M7 20V9M12 20V5M17 20v-7"/></svg></i><div><b>Emagrecimento</b><span>Protocolos para reduzir medidas e melhorar o contorno.</span></div></li>
-          <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c3 4 5 6.6 5 9.5A5 5 0 0 1 7 12.5C7 9.6 9 7 12 3z"/></svg></i><div><b>Drenagem Musa</b><span>Desincha, ativa a circulação e define o corpo.</span></div></li>
-          <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M18.4 5.6l-2.8 2.8M8.4 15.6l-2.8 2.8"/><circle cx="12" cy="12" r="2.6"/></svg></i><div><b>Depilação a laser Hakon 4D</b><span>Redução dos pelos com conforto e sessões rápidas.</span></div></li>
-          <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c4 0 6.5 3 6.5 7.5S15.5 21 12 21s-6.5-6-6.5-10.5S8 3 12 3z"/><path d="M9.5 10.5h.01M14.5 10.5h.01M10 15c1.2.8 2.8.8 4 0"/></svg></i><div><b>Estética facial</b><span>Cuidados regenerativos para a pele do rosto.</span></div></li>
-          <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 21c0-9 1-15 6-15s6 6 6 15"/><path d="M9 21c0-6 .8-10 3-12M15 21c0-6-.8-10-3-12"/></svg></i><div><b>Tratamento capilar</b><span>Fortalecimento e cuidado do couro cabeludo e dos fios.</span></div></li>
-        </ul>
+        <div class="reg__gal">
+          <figure class="reg__item"><img src="img/resultados/r3.jpg" alt="Tratamento de diástase na Clínic Luana Barbalho" loading="lazy"><figcaption><b>Tratamento de diástase</b><span>Fortalece e reaproxima a musculatura do abdômen.</span></figcaption></figure>
+          <figure class="reg__item"><img src="img/procedimentos/corpo.jpg" alt="Emagrecimento na Clínic Luana Barbalho" loading="lazy"><figcaption><b>Emagrecimento</b><span>Protocolos para reduzir medidas e melhorar o contorno.</span></figcaption></figure>
+          <figure class="reg__item"><img src="img/resultados/r8.jpg" alt="Drenagem Musa na Clínic Luana Barbalho" loading="lazy"><figcaption><b>Drenagem Musa</b><span>Desincha, ativa a circulação e define o corpo.</span></figcaption></figure>
+          <figure class="reg__item reg__item--sem"><span class="reg__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M18.4 5.6l-2.8 2.8M8.4 15.6l-2.8 2.8"/><circle cx="12" cy="12" r="2.6"/></svg></span><figcaption><b>Depilação a laser Hakon 4D</b><span>Redução dos pelos com conforto e sessões rápidas.</span></figcaption></figure>
+          <figure class="reg__item reg__item--sem"><span class="reg__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c4 0 6.5 3 6.5 7.5S15.5 21 12 21s-6.5-6-6.5-10.5S8 3 12 3z"/><path d="M9.5 10.5h.01M14.5 10.5h.01M10 15c1.2.8 2.8.8 4 0"/></svg></span><figcaption><b>Estética facial</b><span>Cuidados regenerativos para a pele do rosto.</span></figcaption></figure>
+          <figure class="reg__item reg__item--sem"><span class="reg__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 21c0-9 1-15 6-15s6 6 6 15"/><path d="M9 21c0-6 .8-10 3-12M15 21c0-6-.8-10-3-12"/></svg></span><figcaption><b>Tratamento capilar</b><span>Fortalecimento do couro cabeludo e dos fios.</span></figcaption></figure>
+        </div>
         <a class="reg__cta" href="https://wa.me/message/PEHUWJUQMLFNI1" target="_blank" rel="noopener">Quero agendar minha avaliação <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </div>
     </div>
