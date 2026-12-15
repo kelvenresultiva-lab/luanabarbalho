@@ -1260,6 +1260,51 @@
   .tt__track{padding-bottom:90px;margin-bottom:-46px}
   .tt__pes{z-index:1}
   @media (max-width:860px){ .tt__track{padding-bottom:80px;margin-bottom:-46px} .tt .folha--a{opacity:.12;left:-24vw} }
+
+  /* ===== o que voce recebe ===== */
+  .rc.tt{position:relative;overflow:hidden;background:#fbf3ec radial-gradient(44% 46% at 100% 55%,#f6dfcc 0,rgba(246,223,204,0) 100%);padding:30px 0 0;font-family:'Inter',sans-serif}
+  .rc__curva{left:0;top:30px}
+  .rc__folha{right:-13vw;top:34%;transform:scaleX(-1);opacity:.24}
+  .rc .vc__rola{margin-bottom:26px}
+  .rc .rc__head{z-index:1;margin-bottom:56px}
+  .rc h2 em{display:block}
+  .rc__grid{position:relative;z-index:2;max-width:min(1060px,84vw);margin:0 auto;display:grid;grid-template-columns:minmax(0,.94fr) minmax(0,1fr);gap:44px;align-items:center}
+  .rc__foto{position:relative;aspect-ratio:307/402}
+  .rc__foto>img{position:relative;width:100%;height:100%;object-fit:cover;display:block;clip-path:url(#rcCorte)}
+  .rc__contorno{position:absolute;right:-13px;top:-13px;width:38%;height:29%;border:1.3px solid #d9b98d;border-radius:22px}
+  .rc__selo{position:absolute;left:0;top:0;width:23.5%;aspect-ratio:1;border-radius:50%;background:rgba(255,253,250,.85);box-shadow:0 8px 18px -8px rgba(80,55,30,.4)}
+  .rc__selo text{font:500 10.5px 'Inter',sans-serif;fill:#a8763f}
+  .rc__selo g{transform-origin:60px 60px;animation:hkgira 22s linear infinite}
+  .rc__lb{position:absolute;right:0;bottom:0;width:23.4%;height:11.600%;border-radius:14px;display:grid;place-items:center;background:linear-gradient(120deg,#d3ac7b,#9b7046);color:#fff;font-family:'Josefin Sans',sans-serif;font-weight:200;font-size:30px;letter-spacing:-1px;padding-top:4px;box-sizing:border-box}
+  .rc__lado ul{list-style:none;margin:0 0 28px;padding:0}
+  .rc__lado li{position:relative;display:flex;align-items:center;gap:18px;padding:13px 0}
+  .rc__lado li+li::before{content:"";position:absolute;left:0;right:0;top:0;height:1.3px;background:linear-gradient(90deg,#d3ac7b,rgba(211,172,123,0))}
+  .rc__lado li i{position:relative;z-index:0;flex:none;display:grid;place-items:center;width:54px;height:54px;border-radius:50%;background:#fff;border:1.5px solid #cfab7f;box-sizing:border-box;color:#fff}
+  .rc__lado li i::before{content:"";position:absolute;inset:4px;border-radius:50%;background:linear-gradient(135deg,#c39763,#966a3f);z-index:-1}
+  .rc__lado li svg{width:24px;height:24px;display:block}
+  .rc__lado li p{margin:0;font-size:16px;line-height:1.42;color:#2b2622}
+  .rc__lado li b{font-weight:600;color:#1f1a17}
+  .rc__nome{position:relative;display:block;width:min(1180px,84vw);margin:54px auto 0;height:auto}
+  .rc__nome text{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:215px}
+  .rc__canto{position:absolute;left:0;bottom:-1px;width:27.5vw;height:auto;fill:#fff;z-index:2}
+  .rc__canto--d{left:auto;right:0;transform:scaleX(-1)}
+  .tt:not(.rc){padding-bottom:60px}
+  @media (max-width:1100px) and (min-width:861px){ .rc__grid{gap:30px} .rc__lado li{padding:9px 0;gap:13px} .rc__lado li i{width:46px;height:46px} .rc__lado li p{font-size:14.5px} }
+  @media (max-width:860px){
+    .rc.tt{padding-top:14px}
+    .rc__curva{display:none}
+    .rc__folha{top:8%;right:-30vw;opacity:.14}
+    .rc .rc__head{margin-bottom:36px}
+    .rc__grid{grid-template-columns:1fr;max-width:480px;padding:0 20px;gap:26px;text-align:center}
+    .rc__contorno{right:-9px;top:-9px}
+    .rc__lado li{flex-direction:column;gap:10px;padding:18px 0}
+    .rc__lado li+li::before{left:15%;right:15%;background:linear-gradient(90deg,rgba(211,172,123,0),#d3ac7b,rgba(211,172,123,0))}
+    .rc__lado li p{text-wrap:balance}
+    .rc__lado ul{margin-bottom:18px}
+    .rc__nome{margin-top:36px;width:92vw}
+    .rc__lb{font-size:24px}
+  }
+  @media (prefers-reduced-motion:reduce){.rc__selo g{animation:none}}
 </style>
 </head>
 <body>
@@ -1370,6 +1415,43 @@
     <div class="tt__dots"><button type="button" aria-label="Ver tratamento 1"></button><button type="button" aria-label="Ver tratamento 2"></button><button type="button" aria-label="Ver tratamento 3"></button><button type="button" aria-label="Ver tratamento 4"></button><button type="button" aria-label="Ver tratamento 5"></button><button type="button" aria-label="Ver tratamento 6"></button></div>
   </div>
 </section>
+
+<!-- ===== O QUE VOCE RECEBE ===== -->
+<section class="rc tt" id="recebe">
+  <svg class="pp__fita rc__curva" viewBox="0 0 128 470" fill="none" stroke="#e6d0ae" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M-4 8C44 28 74 78 74 138C74 206 40 262 -4 297"/><path d="M-4 86C20 116 20 182 -4 216"/><path d="M46 280C53 312 32 350 -4 356"/><path fill="#e6d0ae" stroke="none" d="M-4 190.500C10 183 24 181.500 36 182C80 184 111 224 112 278C113 344 66 402 -4 447L-4 443C62 399 107 342 107.500 279C107.500 227 78 187 36 184.500C24 184 10 186 -4 193Z"/></svg>
+  <span class="folha rc__folha" aria-hidden="true"></span>
+  <svg class="vc__rola" viewBox="0 0 20 36" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1" y="1" width="18" height="34" rx="9"/><path d="M10 17v10M6.5 23.8L10 27.3l3.5-3.5"/></svg>
+  <div class="tt__head rc__head">
+    <span class="vc__pill"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2c1 6 4 9 10 10-6 1-9 4-10 10-1-6-4-9-10-10 6-1 9-4 10-10z"/></svg>Seu atendimento</span>
+    <h2>O que você recebe <em>além do procedimento</em></h2>
+    <span class="tt__linha"></span>
+    <p>O cuidado começa antes da primeira sessão e continua até o fim do tratamento, com atenção em cada etapa.</p>
+  </div>
+  <div class="rc__grid">
+    <div class="rc__foto">
+      <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><clipPath id="rcCorte" clipPathUnits="objectBoundingBox"><path transform="scale(.00325733 .00248756)" d="M90 0H295Q307 0 307 12V336Q307 348 295 348H241Q229 348 229 360V390Q229 402 217 402H12Q0 402 0 390V90Q0 78 12 78H66Q78 78 78 66V12Q78 0 90 0Z"/></clipPath></defs></svg>
+      <span class="rc__contorno" aria-hidden="true"></span>
+      <img src="img/luana-close.webp" alt="Retrato de Luana Barbalho" width="820" height="1074" loading="lazy">
+      <svg class="rc__selo" viewBox="0 0 120 120" aria-hidden="true"><defs><path id="rcR" d="M60 60m-47 0a47 47 0 1 1 94 0a47 47 0 1 1-94 0"/></defs><g><text><textPath href="#rcR" textLength="288">LUANA BARBALHO • LUANA BARBALHO • </textPath></text></g></svg>
+      <span class="rc__lb" aria-hidden="true">LB</span>
+    </div>
+    <div class="rc__lado">
+      <ul>
+        <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10.500" cy="10.500" r="6"/><path d="M15 15l5 5M8 10.500h5M10.500 8v5"/></svg></i><p><b>Avaliação individual:</b> a Luana olha a pele, a musculatura e o corpo antes de indicar qualquer tratamento.</p></li>
+        <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4h8v3H8zM8 5.500H6V20h12V5.500h-2M9 12l2 2 4-4M9 17h6"/></svg></i><p><b>Protocolo personalizado:</b> um plano montado para o seu corpo, o seu objetivo e a sua rotina.</p></li>
+        <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.400-7-10a4 4 0 0 1 7-2.600A4 4 0 0 1 19 10c0 5.600-7 10-7 10z"/></svg></i><p><b>Atendimento com a Luana:</b> cada tratamento é feito pessoalmente por ela, na clínica.</p></li>
+        <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5.500" width="16" height="14.500" rx="2.500"/><path d="M4 10h16M8.500 3.500v4M15.500 3.500v4M12 13v2.500l1.800 1"/></svg></i><p><b>Hora marcada:</b> um tempo reservado só para você, sem pressa.</p></li>
+        <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.500 19.500l1.200-4A7.800 7.800 0 1 1 8.600 18.400z"/><path d="M9 11h.01M12 11h.01M15 11h.01"/></svg></i><p><b>Contato pelo WhatsApp:</b> você tira as suas dúvidas antes de começar e durante o tratamento.</p></li>
+        <li><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 18l5-5 3.500 3L20 8M15 8h5v5"/></svg></i><p><b>Acompanhamento:</b> a sua evolução é acompanhada do começo ao fim.</p></li>
+      </ul>
+      <a class="hk__cta rc__cta" href="https://wa.me/message/PEHUWJUQMLFNI1" target="_blank" rel="noopener">Quero agendar minha avaliação <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></i></a>
+    </div>
+  </div>
+  <svg class="rc__nome" viewBox="0 0 1000 150" aria-hidden="true"><defs><linearGradient id="rcG" x1="0" x2="1"><stop offset="0" stop-color="#f8e9d9"/><stop offset=".25" stop-color="#e8cfae"/><stop offset=".5" stop-color="#f3e0ca"/><stop offset=".75" stop-color="#e8cfae"/><stop offset="1" stop-color="#f8ebdd"/></linearGradient></defs><text x="10" y="146" textLength="980" fill="url(#rcG)">LUANA</text></svg>
+  <svg class="rc__canto" viewBox="0 0 428 86" aria-hidden="true"><path d="M0 86V20Q0 0 20 0H284Q300 0 312 9L398 76Q411 86 428 86Z"/></svg>
+  <svg class="rc__canto rc__canto--d" viewBox="0 0 428 86" aria-hidden="true"><path d="M0 86V20Q0 0 20 0H284Q300 0 312 9L398 76Q411 86 428 86Z"/></svg>
+</section>
+
 
 <section class="sobre" id="sobre">
   <div class="sobre__card">
