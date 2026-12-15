@@ -1182,6 +1182,46 @@
     .atd__card,.atd__card h2,.atd__card p{text-align:center!important}
     .atd__card .atd__cta{margin-left:auto;margin-right:auto}
   }
+
+  /* ===== nossos tratamentos: carrossel desencontrado ===== */
+  .tt{position:relative;overflow:hidden;background:#f7f4f0;padding:84px 0 96px;font-family:'Inter',sans-serif}
+  .tt__moldura{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+  .tt__head{position:relative;max-width:820px;margin:0 auto 58px;padding:0 20px;text-align:center}
+  .tt h2{font-family:'Inter',sans-serif!important;font-weight:400!important;text-transform:none!important;letter-spacing:-1px!important;font-size:clamp(27px,2.7vw,42px)!important;line-height:1.15!important;color:#1f1a17!important;margin:20px 0 0!important;text-wrap:balance}
+  .tt h2 em{font-style:italic;font-weight:600;color:#a8763f}
+  .tt__linha{display:block;width:min(480px,80%);height:1.5px;margin:18px auto 20px;background:linear-gradient(90deg,rgba(185,140,94,0),#c9a173,rgba(185,140,94,0))}
+  .tt__head p{font-size:17px;line-height:1.45;color:#2b2622;margin:0;text-wrap:balance}
+  .tt__track{position:relative;display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:0 0 30px;outline-offset:-3px}
+  .tt__track::-webkit-scrollbar{display:none}
+  .tt__card{position:relative;flex:0 0 clamp(250px,25vw,420px);aspect-ratio:291/338;border-radius:16px;overflow:hidden;scroll-snap-align:center;text-decoration:none;background:#e9dfd3}
+  .tt__card:nth-child(even){transform:translateY(28px)}
+  .tt__card img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
+  .tt__card:hover img{transform:scale(1.04)}
+  .tt__card span{position:absolute;inset:auto 0 0;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:70px 24px 22px;color:#fff;font-size:19px;font-weight:600;letter-spacing:-.3px;background:linear-gradient(180deg,rgba(43,30,19,0),rgba(43,30,19,.78))}
+  .tt__card span svg{width:27px;height:27px;flex:none}
+  .tt__pes{position:relative;max-width:min(1120px,84vw);margin:4px auto 0;min-height:44px;display:flex;align-items:center;justify-content:center}
+  .tt__nav{position:absolute;left:0;top:8px;display:flex;gap:8px}
+  .tt__nav button{width:40px;height:40px;border-radius:50%;border:1px solid #ece2d6;background:#fff;color:#7a5434;display:grid;place-items:center;cursor:pointer;box-shadow:0 5px 12px -6px rgba(90,60,30,.4);transition:background .2s,color .2s}
+  .tt__nav button:hover{background:#b98c5e;color:#fff}
+  .tt__nav svg{width:19px;height:19px}
+  .tt__dots{display:flex}
+  .tt__dots button{width:20px;height:24px;padding:0;border:0;background:none;cursor:pointer;display:grid;place-items:center}
+  .tt__dots button::before{content:"";width:11px;height:11px;border-radius:50%;background:#dfc39d;transition:background .2s,transform .2s}
+  .tt__dots button.on::before{background:#9b7046;transform:scale(1.12)}
+  .pp{padding-bottom:70px}
+  @media (max-width:860px){
+    .tt{padding:56px 0 64px}
+    .tt__moldura{display:none}
+    .tt__head{margin-bottom:34px}
+    .tt__head p{font-size:16px}
+    .tt__track{gap:12px;padding-bottom:22px}
+    .tt__card{flex-basis:min(70vw,300px)}
+    .tt__card:nth-child(even){transform:translateY(18px)}
+    .tt__pes{flex-direction:column;gap:16px;margin-top:14px}
+    .tt__nav{position:static;order:2}
+    .tt__nav button{width:44px;height:44px}
+    .pp{padding-bottom:44px}
+  }
 </style>
 </head>
 <body>
@@ -1264,27 +1304,28 @@
   <a class="hk__cta pp__cta" href="https://wa.me/message/PEHUWJUQMLFNI1" target="_blank" rel="noopener">Quero agendar minha avaliação <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></i></a>
 </section>
 
-<section class="trat" id="regenerativa">
-  <div class="trat__head">
-    <div>
-      <span class="trat__pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19c0-8 5-13 14-14 0 9-5 14-13 14z"/><path d="M5 19l7-7"/></svg>Nossos tratamentos</span>
-      <h2>Tratamentos de estética regenerativa personalizados para você!</h2>
-    </div>
-    <div class="trat__lado">
-      <p>Tratamentos para corpo, rosto e cabelo que trabalham junto com o seu organismo. Tudo começa por uma avaliação, para montar o protocolo certo para o seu objetivo.</p>
-      <div class="trat__nav">
-        <button type="button" data-d="-1" aria-label="Tratamentos anteriores"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 5l-7 7 7 7"/></svg></button>
-        <button type="button" data-d="1" aria-label="Próximos tratamentos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 5l7 7-7 7"/></svg></button>
-      </div>
-    </div>
+<section class="tt" id="regenerativa">
+  <svg class="tt__moldura" viewBox="0 0 1536 1000" preserveAspectRatio="none" fill="none" stroke="#e6d9c8" aria-hidden="true"><path vector-effect="non-scaling-stroke" d="M-10 6H1110Q1126 6 1137 18L1242 152Q1252 165 1268 165H1546M-10 862H232Q248 862 260 872L368 968Q380 978 396 978H1546"/></svg>
+  <div class="tt__head">
+    <span class="vc__pill"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2c1 6 4 9 10 10-6 1-9 4-10 10-1-6-4-9-10-10 6-1 9-4 10-10z"/></svg>Nossos tratamentos</span>
+    <h2><em>Estética regenerativa</em> feita para você</h2>
+    <span class="tt__linha"></span>
+    <p>Tratamentos para corpo, rosto e cabelo que trabalham junto com o seu organismo. Tudo começa por uma avaliação, para montar o protocolo certo para o seu objetivo.</p>
   </div>
-  <div class="trat__track" tabindex="0" role="region" aria-label="Lista de tratamentos">
-    <a class="trat__card" href="https://wa.me/message/PEHUWJUQMLFNI1" target="_blank" rel="noopener" aria-label="Diástase: falar no WhatsApp"><img src="img/resultados/r3.jpg" alt="" loading="lazy" style="object-position:50% 50%"><span>Diástase<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9 15l6-6M10 9h5v5"/></svg></span></a>
-    <a class="trat__card" href="https://wa.me/message/PEHUWJUQMLFNI1" target="_blank" rel="noopener" aria-label="Emagrecimento: falar no WhatsApp"><img src="img/resultados/r2.jpg" alt="" loading="lazy" style="object-position:50% 50%"><span>Emagrecimento<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9 15l6-6M10 9h5v5"/></svg></span></a>
-    <a class="trat__card" href="https://wa.me/message/PEHUWJUQMLFNI1" target="_blank" rel="noopener" aria-label="Drenagem Musa: falar no WhatsApp"><img src="img/resultados/r8.jpg" alt="" loading="lazy" style="object-position:50% 50%"><span>Drenagem Musa<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9 15l6-6M10 9h5v5"/></svg></span></a>
-    <a class="trat__card" href="https://wa.me/message/PEHUWJUQMLFNI1" target="_blank" rel="noopener" aria-label="Laser Hakon 4D: falar no WhatsApp"><img src="img/tratamentos/laser.webp" alt="" loading="lazy"><span>Laser Hakon 4D<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9 15l6-6M10 9h5v5"/></svg></span></a>
-    <a class="trat__card" href="https://wa.me/message/PEHUWJUQMLFNI1" target="_blank" rel="noopener" aria-label="Estética facial: falar no WhatsApp"><img src="img/tratamentos/facial.webp" alt="" loading="lazy"><span>Estética facial<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9 15l6-6M10 9h5v5"/></svg></span></a>
-    <a class="trat__card" href="https://wa.me/message/PEHUWJUQMLFNI1" target="_blank" rel="noopener" aria-label="Tratamento capilar: falar no WhatsApp"><img src="img/tratamentos/capilar.webp" alt="" loading="lazy"><span>Tratamento capilar<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9 15l6-6M10 9h5v5"/></svg></span></a>
+  <div class="tt__track" tabindex="0" role="region" aria-label="Lista de tratamentos">
+    <a class="tt__card" href="https://wa.me/message/PEHUWJUQMLFNI1" target="_blank" rel="noopener" aria-label="Diástase: falar no WhatsApp"><img src="img/resultados/r3.jpg" alt="" loading="lazy" style="object-position:50% 50%"><span>Diástase<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9 15l6-6M10 9h5v5"/></svg></span></a>
+    <a class="tt__card" href="https://wa.me/message/PEHUWJUQMLFNI1" target="_blank" rel="noopener" aria-label="Emagrecimento: falar no WhatsApp"><img src="img/resultados/r2.jpg" alt="" loading="lazy" style="object-position:50% 50%"><span>Emagrecimento<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9 15l6-6M10 9h5v5"/></svg></span></a>
+    <a class="tt__card" href="https://wa.me/message/PEHUWJUQMLFNI1" target="_blank" rel="noopener" aria-label="Drenagem Musa: falar no WhatsApp"><img src="img/resultados/r8.jpg" alt="" loading="lazy" style="object-position:50% 50%"><span>Drenagem Musa<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9 15l6-6M10 9h5v5"/></svg></span></a>
+    <a class="tt__card" href="https://wa.me/message/PEHUWJUQMLFNI1" target="_blank" rel="noopener" aria-label="Laser Hakon 4D: falar no WhatsApp"><img src="img/tratamentos/laser.webp" alt="" loading="lazy"><span>Laser Hakon 4D<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9 15l6-6M10 9h5v5"/></svg></span></a>
+    <a class="tt__card" href="https://wa.me/message/PEHUWJUQMLFNI1" target="_blank" rel="noopener" aria-label="Estética facial: falar no WhatsApp"><img src="img/tratamentos/facial.webp" alt="" loading="lazy"><span>Estética facial<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9 15l6-6M10 9h5v5"/></svg></span></a>
+    <a class="tt__card" href="https://wa.me/message/PEHUWJUQMLFNI1" target="_blank" rel="noopener" aria-label="Tratamento capilar: falar no WhatsApp"><img src="img/tratamentos/capilar.webp" alt="" loading="lazy"><span>Tratamento capilar<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9 15l6-6M10 9h5v5"/></svg></span></a>
+  </div>
+  <div class="tt__pes">
+    <div class="tt__nav">
+      <button type="button" data-d="-1" aria-label="Tratamento anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.500 6l-6 6 6 6"/></svg></button>
+      <button type="button" data-d="1" aria-label="Próximo tratamento"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.500 6l6 6-6 6"/></svg></button>
+    </div>
+    <div class="tt__dots"><button type="button" aria-label="Ver tratamento 1"></button><button type="button" aria-label="Ver tratamento 2"></button><button type="button" aria-label="Ver tratamento 3"></button><button type="button" aria-label="Ver tratamento 4"></button><button type="button" aria-label="Ver tratamento 5"></button><button type="button" aria-label="Ver tratamento 6"></button></div>
   </div>
 </section>
 
@@ -1497,10 +1538,22 @@
   document.querySelectorAll('.dep__wrap').forEach(w=>{const t=w.querySelector('.dep__track');const go=d=>{const c=t.querySelector('.dep__card');t.scrollBy({left:d*(c.offsetWidth+22),behavior:'smooth'})};w.querySelector('.dep__nav--prev').onclick=()=>go(-1);w.querySelector('.dep__nav--next').onclick=()=>go(1)});
 </script>
 <script>
-  (()=>{const t=document.querySelector('.trat__track'),b=[...document.querySelectorAll('.trat__nav button')];
-    const up=()=>{b[0].disabled=t.scrollLeft<5;b[1].disabled=t.scrollLeft>t.scrollWidth-t.clientWidth-5};
-    b.forEach(x=>x.addEventListener('click',()=>t.scrollBy({left:x.dataset.d*(t.firstElementChild.offsetWidth+16),behavior:'smooth'})));
-    t.addEventListener('scroll',up,{passive:true});addEventListener('resize',up);up()})();
+(()=>{ // carrossel de tratamentos: repete a lista para rodar sem fim
+  const s=document.querySelector('.tt'),t=s.querySelector('.tt__track'),o=[...t.children],n=o.length,dots=[...s.querySelectorAll('.tt__dots button')];
+  const copia=()=>o.map(c=>{const k=c.cloneNode(true);k.setAttribute('aria-hidden','true');k.tabIndex=-1;return k});
+  t.prepend(...copia());t.append(...copia());
+  const c=[...t.children],meio=i=>c[i].offsetLeft+c[i].offsetWidth/2-t.clientWidth/2,volta=()=>c[n].offsetLeft-c[0].offsetLeft;
+  const atual=()=>{const x=t.scrollLeft;let b=0;for(let i=1;i<c.length;i++)if(Math.abs(meio(i)-x)<Math.abs(meio(b)-x))b=i;return b};
+  const marca=()=>{const k=atual()%n;dots.forEach((d,i)=>{d.classList.toggle('on',i===k);d.setAttribute('aria-current',i===k)})};
+  const ajusta=()=>{const i=atual();if(i<n)t.scrollLeft+=volta();else if(i>=2*n)t.scrollLeft-=volta()};
+  const calmo=matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth';
+  const ir=i=>t.scrollTo({left:meio(i),behavior:calmo});
+  s.querySelectorAll('.tt__nav button').forEach(b=>b.addEventListener('click',()=>{ajusta();ir(atual()+ +b.dataset.d)}));
+  dots.forEach((d,i)=>d.addEventListener('click',()=>{ajusta();ir(n+i)}));
+  let z;t.addEventListener('scroll',()=>{marca();clearTimeout(z);z=setTimeout(ajusta,140)},{passive:true});
+  let w=t.clientWidth;addEventListener('resize',()=>{if(t.clientWidth!==w){w=t.clientWidth;t.scrollLeft=meio(n+atual()%n)}});
+  t.scrollLeft=meio(n);marca();
+})();
 </script>
 </body>
 </html>
