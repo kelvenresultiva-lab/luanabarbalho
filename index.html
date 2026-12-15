@@ -971,7 +971,7 @@
   }
 
   /* ===== hero v4 (perfil, fitas douradas e recorte branco) ===== */
-  .hk{position:relative;overflow:hidden;background:#f3ede6 url(img/hero-fundo.webp) center/cover no-repeat;font-family:'Inter',sans-serif;height:clamp(660px,100vh,900px)}
+  .hk{position:relative;overflow:hidden;background:#f3ede6;font-family:'Inter',sans-serif;height:clamp(660px,100vh,900px)}
   .hk__inner{position:relative;height:100%;max-width:min(1320px,92vw);margin:0 auto;padding:76px 34px 0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:30px}
   .hk__text{align-self:center;max-width:590px;padding-bottom:70px;position:relative;z-index:3}
   .hk__perfil{display:inline-flex;align-items:center;gap:13px;text-decoration:none;margin-bottom:18px}
@@ -1042,6 +1042,18 @@
     .hk__text p{font-size:14px;margin-bottom:16px}.hk__cta{padding:13px 22px;font-size:14px}.hk__nota{font-size:13px;margin-top:13px}
     .hk__selo{width:84px;height:84px}
   }
+
+  /* ===== hero v6: imagem enviada para o celular ===== */
+  @media (max-width:860px){
+    .hk{display:flex;flex-direction:column;height:auto;background:#faf2eb;padding-top:62px}
+    .hk__palco{display:block;order:-1}
+    .hk__cena{position:relative;width:100%;height:min(113vw,640px)}
+    .hk__foto{position:absolute;inset:0;width:100%;height:100%;max-height:none;object-fit:cover;object-position:top;-webkit-mask-image:linear-gradient(180deg,#000 80%,transparent);mask-image:linear-gradient(180deg,#000 80%,transparent)}
+    .hk__inner{width:100%;box-sizing:border-box;padding:0 20px 52px;margin-top:-34px;z-index:3}
+    .hk__selo{left:3%;top:34%;transform:none}
+    .hk__tag--a{right:4%;top:50%}
+    .hk__tag--b{left:5%;top:68%}
+  }
 </style>
 </head>
 <body>
@@ -1079,28 +1091,14 @@
       <a class="hk__cta" href="https://wa.me/message/PEHUWJUQMLFNI1" target="_blank" rel="noopener">Quero agendar minha avaliação <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></i></a>
       <a class="hk__nota" href="https://www.instagram.com/_laccosmetics/" target="_blank" rel="noopener">Acompanhe os resultados no Instagram <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17 7h.01"/></svg></i></a>
     </div>
-    <div class="hk__media">
-      <svg class="hk__fitas" viewBox="0 0 620 725" preserveAspectRatio="none" aria-hidden="true">
-        <defs><linearGradient id="hkA" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3e2c8"/><stop offset=".5" stop-color="#cfa46d"/><stop offset="1" stop-color="#b98c5e"/></linearGradient>
-        <linearGradient id="hkB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbf3e6"/><stop offset="1" stop-color="#c2935a"/></linearGradient></defs>
-        <path fill="url(#hkA)" d="M385 -10C235 35 88 130 86 270C85 325 98 362 118 388C110 350 106 312 111 272C124 165 225 65 345 -10Z"/>
-        <path fill="none" stroke="#c9a173" stroke-width="3" d="M118 386C58 424 4 512 6 612C7 662 14 696 24 730"/>
-        <path fill="url(#hkB)" d="M545 -10C503 60 500 132 508 232C516 332 518 402 498 484L534 484C550 384 541 302 528 222C516 132 520 62 545 -10Z"/>
-        <path fill="none" stroke="#c9a173" stroke-width="3" d="M460 381C545 374 616 440 612 545C610 596 604 630 592 660"/>
-      </svg>
-      <img class="hk__foto" src="img/luana-hero.webp" alt="Luana Barbalho, da Clínic Luana Barbalho" width="840" height="910" loading="lazy">
-      <svg class="hk__selo" viewBox="0 0 120 120" aria-hidden="true"><defs><path id="hkR" d="M60 60m-45 0a45 45 0 1 1 90 0a45 45 0 1 1-90 0"/></defs><g><text><textPath href="#hkR" textLength="276">LUANA BARBALHO • LUANA BARBALHO • </textPath></text></g></svg>
-      <span class="hk__tag hk__tag--a"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M18.4 5.6l-2.8 2.8M8.4 15.6l-2.8 2.8"/></svg></i>Laser Hakon 4D</span>
-      <span class="hk__tag hk__tag--b"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4l8 4-8 4-8-4zM4 12l8 4 8-4M4 16l8 4 8-4"/></svg></i>Protocolos personalizados</span>
-    </div>
   </div>
   <div class="hk__palco">
     <div class="hk__cena">
       <picture>
-        <source media="(max-width:860px)" srcset="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==">
+        <source media="(max-width:860px)" srcset="img/hero-luana-mobile.webp">
         <img class="hk__foto" src="img/hero-luana.webp" alt="Luana Barbalho, da Clínic Luana Barbalho" fetchpriority="high">
       </picture>
-      <svg class="hk__selo" viewBox="0 0 120 120" aria-hidden="true"><defs><path id="hkR2" d="M60 60m-45 0a45 45 0 1 1 90 0a45 45 0 1 1-90 0"/></defs><g><text><textPath href="#hkR2" textLength="276">LUANA BARBALHO • LUANA BARBALHO • </textPath></text></g></svg>
+      <svg class="hk__selo" viewBox="0 0 120 120" aria-hidden="true"><defs><path id="hkR" d="M60 60m-45 0a45 45 0 1 1 90 0a45 45 0 1 1-90 0"/></defs><g><text><textPath href="#hkR" textLength="276">LUANA BARBALHO • LUANA BARBALHO • </textPath></text></g></svg>
       <span class="hk__tag hk__tag--a"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M18.4 5.6l-2.8 2.8M8.4 15.6l-2.8 2.8"/></svg></i>Laser Hakon 4D</span>
       <span class="hk__tag hk__tag--b"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4l8 4-8 4-8-4zM4 12l8 4 8-4M4 16l8 4 8-4"/></svg></i>Protocolos personalizados</span>
     </div>
