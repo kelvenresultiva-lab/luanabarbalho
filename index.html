@@ -884,12 +884,6 @@
     .dep2__cta i{width:32px;height:32px}
   }
   @media (prefers-reduced-motion:reduce){.dep2__row{animation:none}.dep2__viewport{overflow-x:auto}}
-
-  /* ===== sem cabeçalho em cima da hero: aparece só depois dela ===== */
-  .header{transition:transform .45s ease,opacity .35s ease!important}
-  .header:not(.is-shown){transform:translateY(-110%)!important;opacity:0!important;pointer-events:none}
-  .hero__inner{padding-top:40px!important}
-  @media (max-width:900px){.hero__inner{padding-top:22px!important}}
 </style>
 </head>
 <body>
@@ -1249,7 +1243,7 @@
 
 <script>
   const header=document.querySelector('.header'), burger=document.querySelector('.burger');
-  const hero=document.querySelector('.hero');const onScroll=()=>{header.classList.toggle('is-scrolled',scrollY>10);const s=scrollY>hero.offsetHeight-90;header.classList.toggle('is-shown',s);if(!s)header.classList.remove('is-open')};
+  const onScroll=()=>header.classList.toggle('is-scrolled',scrollY>10);
   addEventListener('scroll',onScroll,{passive:true});onScroll();
   burger.addEventListener('click',()=>{const o=header.classList.toggle('is-open');burger.setAttribute('aria-expanded',o)});
   document.querySelectorAll('.nav a').forEach(a=>a.addEventListener('click',()=>{header.classList.remove('is-open');burger.setAttribute('aria-expanded',false)}));
