@@ -942,6 +942,33 @@
     .reg__item figcaption span{font-size:12px}
     .reg__ico svg{width:64px;height:64px}
   }
+
+  /* ===== tratamentos em carrossel (no lugar da antiga Estética regenerativa) ===== */
+  .trat{--lado:max(24px,calc((100vw - 1180px)/2));position:relative;background:#fbfaf9;padding:100px 0;overflow:hidden}
+  .trat__head{padding:0 var(--lado);display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:40px 90px;align-items:end;margin-bottom:54px}
+  .trat__pill{display:inline-flex;align-items:center;gap:8px;padding:8px 17px;border-radius:999px;border:1px solid #ecd9c2;background:#faf3ea;color:#9b7046;font-size:13px;font-weight:500;text-transform:uppercase}
+  .trat__pill svg{width:17px;height:17px}
+  .trat h2{font-family:'Inter',sans-serif;font-weight:500;font-size:clamp(30px,3.1vw,44px);line-height:1.22;letter-spacing:-.6px;color:#3b2f25;margin:20px 0 0;max-width:620px}
+  .trat__lado p{font-size:15px;line-height:1.65;color:#6b5d52;margin:0 0 20px}
+  .trat__nav{display:flex;gap:12px}
+  .trat__nav button{width:46px;height:46px;border:0;border-radius:50%;background:#b98c5e;color:#fff;display:grid;place-items:center;cursor:pointer;transition:background .2s,opacity .2s}
+  .trat__nav button:hover{background:#9b7046}
+  .trat__nav button:disabled{opacity:.4;cursor:default}
+  .trat__nav svg{width:22px;height:22px}
+  .trat__track{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x proximity;scroll-padding-left:var(--lado);padding:0 var(--lado);scrollbar-width:none}
+  .trat__track::-webkit-scrollbar{display:none}
+  .trat__card{position:relative;flex:0 0 clamp(270px,26vw,364px);aspect-ratio:364/475;border-radius:22px;overflow:hidden;scroll-snap-align:start;text-decoration:none;background:#efe4d8}
+  .trat__card img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
+  .trat__card:hover img{transform:scale(1.04)}
+  .trat__card span{position:absolute;inset:auto 0 0;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:80px 32px 36px;color:#fff;font-size:22px;font-weight:600;letter-spacing:-.4px;background:linear-gradient(180deg,rgba(43,30,19,0),rgba(43,30,19,.82))}
+  .trat__card span svg{width:30px;height:30px;flex:none}
+  @media (max-width:860px){
+    .trat{padding:64px 0}
+    .trat__head{grid-template-columns:1fr;gap:18px;margin-bottom:30px}
+    .trat h2{font-size:28px}
+    .trat__card{flex-basis:72vw;max-width:300px}
+    .trat__card span{padding:70px 20px 22px;font-size:19px}
+  }
 </style>
 </head>
 <body>
@@ -1050,30 +1077,27 @@
   </div>
 </section>
 
-<section class="reg" id="regenerativa">
-  <div class="reg__ghost" aria-hidden="true">Estética Regenerativa</div>
-  <div class="reg__folder">
-    <div class="reg__back" aria-hidden="true"></div>
-    <div class="reg__card">
-      <div class="reg__text">
-        <span class="reg__pill">Estética regenerativa</span>
-        <h2>Os serviços da <em>Clínic Luana Barbalho</em></h2>
-        <p>A estética regenerativa trabalha junto com o seu corpo: estimula colágeno, circulação e a renovação dos tecidos. Cada protocolo começa por uma avaliação, e os tratamentos são combinados no tempo certo para o seu objetivo.</p>
-        <div class="reg__gal">
-          <figure class="reg__item"><img src="img/resultados/r3.jpg" alt="Tratamento de diástase na Clínic Luana Barbalho" loading="lazy"><figcaption><b>Tratamento de diástase</b><span>Fortalece e reaproxima a musculatura do abdômen.</span></figcaption></figure>
-          <figure class="reg__item"><img src="img/procedimentos/corpo.jpg" alt="Emagrecimento na Clínic Luana Barbalho" loading="lazy"><figcaption><b>Emagrecimento</b><span>Protocolos para reduzir medidas e melhorar o contorno.</span></figcaption></figure>
-          <figure class="reg__item"><img src="img/resultados/r8.jpg" alt="Drenagem Musa na Clínic Luana Barbalho" loading="lazy"><figcaption><b>Drenagem Musa</b><span>Desincha, ativa a circulação e define o corpo.</span></figcaption></figure>
-          <figure class="reg__item reg__item--sem"><span class="reg__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M18.4 5.6l-2.8 2.8M8.4 15.6l-2.8 2.8"/><circle cx="12" cy="12" r="2.6"/></svg></span><figcaption><b>Depilação a laser Hakon 4D</b><span>Redução dos pelos com conforto e sessões rápidas.</span></figcaption></figure>
-          <figure class="reg__item reg__item--sem"><span class="reg__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c4 0 6.5 3 6.5 7.5S15.5 21 12 21s-6.5-6-6.5-10.5S8 3 12 3z"/><path d="M9.5 10.5h.01M14.5 10.5h.01M10 15c1.2.8 2.8.8 4 0"/></svg></span><figcaption><b>Estética facial</b><span>Cuidados regenerativos para a pele do rosto.</span></figcaption></figure>
-          <figure class="reg__item reg__item--sem"><span class="reg__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 21c0-9 1-15 6-15s6 6 6 15"/><path d="M9 21c0-6 .8-10 3-12M15 21c0-6-.8-10-3-12"/></svg></span><figcaption><b>Tratamento capilar</b><span>Fortalecimento do couro cabeludo e dos fios.</span></figcaption></figure>
-        </div>
-        <a class="reg__cta" href="https://wa.me/message/PEHUWJUQMLFNI1" target="_blank" rel="noopener">Quero agendar minha avaliação <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+<section class="trat" id="regenerativa">
+  <div class="trat__head">
+    <div>
+      <span class="trat__pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19c0-8 5-13 14-14 0 9-5 14-13 14z"/><path d="M5 19l7-7"/></svg>Nossos tratamentos</span>
+      <h2>Tratamentos de estética regenerativa personalizados para você!</h2>
+    </div>
+    <div class="trat__lado">
+      <p>Tratamentos para corpo, rosto e cabelo que trabalham junto com o seu organismo. Tudo começa por uma avaliação, para montar o protocolo certo para o seu objetivo.</p>
+      <div class="trat__nav">
+        <button type="button" data-d="-1" aria-label="Tratamentos anteriores"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 5l-7 7 7 7"/></svg></button>
+        <button type="button" data-d="1" aria-label="Próximos tratamentos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.5 5l7 7-7 7"/></svg></button>
       </div>
     </div>
-    <div class="reg__ribbons" aria-hidden="true">
-      <div class="ribbon ribbon--a"><div class="ribbon__track"><span>Estética regenerativa <i>✧</i></span><span>Laser Hakon 4D <i>✧</i></span><span>Clínic Luana Barbalho <i>✧</i></span><span>Drenagem Musa <i>✧</i></span><span>Diástase <i>✧</i></span><span>Corpo, rosto e cabelo <i>✧</i></span><span>Estética regenerativa <i>✧</i></span><span>Laser Hakon 4D <i>✧</i></span><span>Clínic Luana Barbalho <i>✧</i></span><span>Drenagem Musa <i>✧</i></span><span>Diástase <i>✧</i></span><span>Corpo, rosto e cabelo <i>✧</i></span><span>Estética regenerativa <i>✧</i></span><span>Laser Hakon 4D <i>✧</i></span><span>Clínic Luana Barbalho <i>✧</i></span><span>Drenagem Musa <i>✧</i></span><span>Diástase <i>✧</i></span><span>Corpo, rosto e cabelo <i>✧</i></span><span>Estética regenerativa <i>✧</i></span><span>Laser Hakon 4D <i>✧</i></span><span>Clínic Luana Barbalho <i>✧</i></span><span>Drenagem Musa <i>✧</i></span><span>Diástase <i>✧</i></span><span>Corpo, rosto e cabelo <i>✧</i></span></div></div>
-      <div class="ribbon ribbon--b"><div class="ribbon__track"><span>Estética regenerativa <i>✧</i></span><span>Laser Hakon 4D <i>✧</i></span><span>Clínic Luana Barbalho <i>✧</i></span><span>Drenagem Musa <i>✧</i></span><span>Diástase <i>✧</i></span><span>Corpo, rosto e cabelo <i>✧</i></span><span>Estética regenerativa <i>✧</i></span><span>Laser Hakon 4D <i>✧</i></span><span>Clínic Luana Barbalho <i>✧</i></span><span>Drenagem Musa <i>✧</i></span><span>Diástase <i>✧</i></span><span>Corpo, rosto e cabelo <i>✧</i></span><span>Estética regenerativa <i>✧</i></span><span>Laser Hakon 4D <i>✧</i></span><span>Clínic Luana Barbalho <i>✧</i></span><span>Drenagem Musa <i>✧</i></span><span>Diástase <i>✧</i></span><span>Corpo, rosto e cabelo <i>✧</i></span><span>Estética regenerativa <i>✧</i></span><span>Laser Hakon 4D <i>✧</i></span><span>Clínic Luana Barbalho <i>✧</i></span><span>Drenagem Musa <i>✧</i></span><span>Diástase <i>✧</i></span><span>Corpo, rosto e cabelo <i>✧</i></span></div></div>
-    </div>
+  </div>
+  <div class="trat__track" tabindex="0" role="region" aria-label="Lista de tratamentos">
+    <a class="trat__card" href="https://wa.me/message/PEHUWJUQMLFNI1" target="_blank" rel="noopener" aria-label="Diástase: falar no WhatsApp"><img src="img/resultados/r3.jpg" alt="" loading="lazy" style="object-position:50% 50%"><span>Diástase<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9 15l6-6M10 9h5v5"/></svg></span></a>
+    <a class="trat__card" href="https://wa.me/message/PEHUWJUQMLFNI1" target="_blank" rel="noopener" aria-label="Emagrecimento: falar no WhatsApp"><img src="img/resultados/r2.jpg" alt="" loading="lazy" style="object-position:50% 50%"><span>Emagrecimento<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9 15l6-6M10 9h5v5"/></svg></span></a>
+    <a class="trat__card" href="https://wa.me/message/PEHUWJUQMLFNI1" target="_blank" rel="noopener" aria-label="Drenagem Musa: falar no WhatsApp"><img src="img/resultados/r8.jpg" alt="" loading="lazy" style="object-position:50% 50%"><span>Drenagem Musa<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9 15l6-6M10 9h5v5"/></svg></span></a>
+    <a class="trat__card" href="https://wa.me/message/PEHUWJUQMLFNI1" target="_blank" rel="noopener" aria-label="Laser Hakon 4D: falar no WhatsApp"><img src="img/procedimentos/corpo.jpg" alt="" loading="lazy" style="object-position:50% 50%"><span>Laser Hakon 4D<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9 15l6-6M10 9h5v5"/></svg></span></a>
+    <a class="trat__card" href="https://wa.me/message/PEHUWJUQMLFNI1" target="_blank" rel="noopener" aria-label="Estética facial: falar no WhatsApp"><img src="img/sobre-2.jpg" alt="" loading="lazy" style="object-position:50% 30%"><span>Estética facial<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9 15l6-6M10 9h5v5"/></svg></span></a>
+    <a class="trat__card" href="https://wa.me/message/PEHUWJUQMLFNI1" target="_blank" rel="noopener" aria-label="Tratamento capilar: falar no WhatsApp"><img src="img/sobre-1.jpg" alt="" loading="lazy" style="object-position:50% 20%"><span>Tratamento capilar<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9 15l6-6M10 9h5v5"/></svg></span></a>
   </div>
 </section>
 
@@ -1356,6 +1380,12 @@
 
 <script>
   document.querySelectorAll('.dep__wrap').forEach(w=>{const t=w.querySelector('.dep__track');const go=d=>{const c=t.querySelector('.dep__card');t.scrollBy({left:d*(c.offsetWidth+22),behavior:'smooth'})};w.querySelector('.dep__nav--prev').onclick=()=>go(-1);w.querySelector('.dep__nav--next').onclick=()=>go(1)});
+</script>
+<script>
+  (()=>{const t=document.querySelector('.trat__track'),b=[...document.querySelectorAll('.trat__nav button')];
+    const up=()=>{b[0].disabled=t.scrollLeft<5;b[1].disabled=t.scrollLeft>t.scrollWidth-t.clientWidth-5};
+    b.forEach(x=>x.addEventListener('click',()=>t.scrollBy({left:x.dataset.d*(t.firstElementChild.offsetWidth+16),behavior:'smooth'})));
+    t.addEventListener('scroll',up,{passive:true});addEventListener('resize',up);up()})();
 </script>
 </body>
 </html>
