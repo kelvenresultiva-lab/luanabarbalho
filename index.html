@@ -1160,6 +1160,28 @@
   .pp__fita--e{top:40px}
   .pp__fita--d{bottom:20px}
   @media (max-width:1100px) and (min-width:861px){ .pp__fita{width:84px;height:308px;opacity:.8} }
+
+  /* ===== celular: elementos centralizados ===== */
+  @media (max-width:860px){
+    .vc__txt,.vc h2,.pp__card{text-align:center}
+    .vc__linha{margin-left:auto;margin-right:auto;background:linear-gradient(90deg,rgba(185,140,94,0),#b98c5e,rgba(185,140,94,0))}
+    .vc__perfil{left:50%;transform:translateX(-50%);white-space:nowrap}
+    .vc__txt p,.vc__txt li,.pp__card p{text-wrap:balance}
+    .vc__txt li{padding-left:0}
+    .vc__txt li+li{margin-top:12px}
+    .vc__txt li::before{position:static;display:block;margin:0 auto 7px}
+    .pp__card i{margin-left:auto;margin-right:auto}
+    .pp__card::before{left:50%;transform:translateX(-50%)}
+  }
+
+  @media (max-width:860px){
+    .trat__head,.trat__head h2,.trat__head p{text-align:center}
+    .trat__head p{margin-left:auto;margin-right:auto}
+    .trat__head h2,.atd h2,.atd p{text-wrap:balance}
+    .trat__nav{justify-content:center}
+    .atd__card,.atd__card h2,.atd__card p{text-align:center!important}
+    .atd__card .atd__cta{margin-left:auto;margin-right:auto}
+  }
 </style>
 </head>
 <body>
