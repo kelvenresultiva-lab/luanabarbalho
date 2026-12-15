@@ -969,6 +969,57 @@
     .trat__card{flex-basis:72vw;max-width:300px}
     .trat__card span{padding:70px 20px 22px;font-size:19px}
   }
+
+  /* ===== hero v4 (perfil, fitas douradas e recorte branco) ===== */
+  .hk{position:relative;overflow:hidden;background:#f3ede6 url(img/hero-fundo.webp) center/cover no-repeat;font-family:'Inter',sans-serif;height:clamp(660px,100vh,900px)}
+  .hk__inner{position:relative;height:100%;max-width:min(1320px,92vw);margin:0 auto;padding:76px 34px 0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:30px}
+  .hk__text{align-self:center;max-width:590px;padding-bottom:70px;position:relative;z-index:3}
+  .hk__perfil{display:inline-flex;align-items:center;gap:13px;text-decoration:none;margin-bottom:18px}
+  .hk__perfil img{width:60px;height:60px;border-radius:50%;object-fit:cover;border:1.5px solid #b98c5e;padding:3px;background:#fff}
+  .hk__perfil strong{display:block;font-size:16px;font-weight:600;color:#9b7046}
+  .hk__perfil small{display:block;font-size:13px;color:#3d332c;margin-top:2px}
+  .hk h1{font-family:'Inter',sans-serif!important;font-weight:400!important;text-transform:none!important;white-space:normal!important;letter-spacing:-.9px!important;font-size:clamp(28px,min(2.5vw,4.8vh),38px)!important;line-height:1.18!important;color:#1f1a17!important;margin:0!important;text-align:left}
+  .hk h1{text-wrap:balance}
+  .hk h1 em{font-style:normal;font-weight:600;color:#a8763f}
+  .hk__linha{display:block;width:320px;max-width:70%;height:1.5px;margin:22px 0;background:linear-gradient(90deg,#b98c5e,rgba(185,140,94,0))}
+  .hk__text p{font-size:17px;line-height:1.55;color:#2b2622;margin:0 0 26px;max-width:520px}
+  .hk__cta{display:inline-flex;align-items:center;justify-content:center;gap:16px;padding:21px 50px;border-radius:999px;color:#fff;font-size:17.5px;font-weight:500;text-decoration:none;background:linear-gradient(100deg,#c9a173,#9b7046);border:1.5px solid #e2c8a6;box-shadow:0 10px 22px -10px rgba(90,60,30,.6);transition:transform .2s,filter .2s}
+  .hk__cta:hover{transform:translateY(-2px);filter:brightness(1.05)}
+  .hk__cta i{display:grid;place-items:center;width:27px;height:27px;border-radius:50%;background:#fff;color:#9b7046;flex:none}
+  .hk__cta svg{width:16px;height:16px}
+  .hk__nota{display:flex;width:fit-content;align-items:center;gap:9px;margin-top:22px;font-size:16px;font-weight:600;color:#1f1a17;text-decoration:none}
+  .hk__nota i{display:grid;color:#a8763f}.hk__nota svg{width:24px;height:24px}
+  .hk__media{position:relative;height:100%;aspect-ratio:840/910;max-width:min(48vw,690px);align-self:end}
+  .hk__fitas{position:absolute;left:-3%;top:0;width:106%;height:100%;overflow:visible}
+  .hk__foto{position:absolute;left:0;bottom:0;width:100%;height:auto;max-height:96%;object-fit:contain;object-position:bottom;display:block}
+  .hk__selo{position:absolute;left:4%;top:47%;width:104px;height:104px;border-radius:50%;background:radial-gradient(circle,rgba(185,140,94,.8) 0 14%,rgba(240,226,208,.55) 46%);-webkit-backdrop-filter:blur(7px);backdrop-filter:blur(7px);border:1px solid #fff;box-shadow:0 8px 20px -10px rgba(90,60,30,.5)}
+  .hk__selo text{font:600 10.5px 'Inter',sans-serif;letter-spacing:.5px;fill:#7a5434}
+  .hk__selo g{transform-origin:60px 60px;animation:hkgira 22s linear infinite}
+  @keyframes hkgira{to{transform:rotate(360deg)}}
+  .hk__tag{position:absolute;display:inline-flex;align-items:center;gap:9px;padding:7px 18px 7px 8px;border-radius:999px;font-size:14.5px;font-weight:500;color:#5f4124;white-space:nowrap;background:rgba(255,250,244,.8);-webkit-backdrop-filter:blur(9px);backdrop-filter:blur(9px);border:1px solid rgba(255,255,255,.85);box-shadow:0 8px 18px -8px rgba(70,45,20,.5)}
+  .hk__tag i{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:rgba(201,161,115,.35);color:#7a5434}
+  .hk__tag svg{width:19px;height:19px}
+  .hk__tag--a{right:-4%;top:62%}
+  .hk__tag--b{left:12%;top:77%}
+  .hk__canto{position:absolute;left:0;bottom:-1px;width:27.5vw;height:auto;fill:#fff;z-index:2}
+  .hk__canto--d{left:auto;right:0;transform:scaleX(-1)}
+  @media (max-width:1100px) and (min-width:861px){ .hk__inner{padding-left:10px;padding-right:10px;gap:10px} .hk__cta{padding:17px 28px;font-size:15.5px} .hk__text p{font-size:15.5px} .hk__nota{font-size:14.5px} .hk__tag{font-size:13px} }
+  @media (max-width:860px){
+    .hk{height:auto;background-position:30% center}
+    .hk__inner{display:block;padding:92px 20px 0;max-width:100%;height:auto}
+    .hk__text{max-width:560px;margin:0 auto;padding:0}
+    .hk h1{font-size:clamp(25px,7.4vw,34px)!important;letter-spacing:-.6px!important}
+    .hk__linha{margin:18px 0}
+    .hk__text p{font-size:16px}
+    .hk__cta{width:100%;padding:17px 14px;font-size:clamp(14px,4.2vw,16.5px);gap:10px}
+    .hk__nota{font-size:clamp(12.5px,3.7vw,15px);margin:18px auto 0}
+    .hk__media{height:auto;width:100%;max-width:440px;margin:26px auto 0}
+    .hk__foto{max-height:none}
+    .hk__selo{width:78px;height:78px;left:0;top:44%}
+    .hk__tag{font-size:12.5px;padding:5px 13px 5px 6px}.hk__tag i{width:27px;height:27px}.hk__tag svg{width:16px;height:16px}
+    .hk__tag--a{right:-1%;top:58%}.hk__tag--b{left:6%;top:75%}
+  }
+  @media (prefers-reduced-motion:reduce){.hk__selo g{animation:none}}
 </style>
 </head>
 <body>
@@ -993,50 +1044,36 @@
   </div>
 </header>
 
-<section class="hero">
-  <svg class="hero__deco" viewBox="0 0 720 900" fill="none" stroke="#ecdfd1" stroke-width="1.2">
-    <rect x="120" y="60" width="300" height="300" rx="70" transform="rotate(45 270 210)"/>
-    <rect x="70" y="420" width="360" height="360" rx="80" transform="rotate(45 250 600)"/>
-    <rect x="420" y="420" width="240" height="240" rx="60" transform="rotate(45 540 540)"/>
-  </svg>
-  <div class="hero__ghost"></div>
-  <div class="hero__slash"></div>
-
-  <div class="hero__mono" aria-hidden="true"><span>L</span><span>B</span></div>
-  <div class="hero__inner">
-    <div class="hero__text">
-      <div class="brand">
-        <div class="brand__name">Clínic Luana<br>Barbalho</div>
-        <span class="brand__dot"></span>
-        <div class="brand__tag">Estética<br> Regenerativa<br><i> • </i>Corpo, Rosto<br> e Cabelo</div>
-      </div>
-
-      <h1 class="hero__title">A estética que vai <b>transformar o seu corpo</b> com <em>regeneração</em> e <b>laser</b> para corpo, rosto e cabelo</h1>
-
-      <p class="lead">Você quer resultado, mas <b>não sabe por onde começar?</b> Na Clínic Luana Barbalho eu cuido de diástase, emagrecimento, drenagem Musa e depilação a laser Hakon 4D com protocolos personalizados, ética e resultados reais.</p>
-
-      <a class="btn hero__cta" href="https://wa.me/message/PEHUWJUQMLFNI1" target="_blank" rel="noopener">
-        <span>Quero agendar minha avaliação</span>
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7l10 10"/><path d="M17 8v9H8"/></svg>
+<section class="hk">
+  <div class="hk__inner">
+    <div class="hk__text">
+      <a class="hk__perfil" href="https://www.instagram.com/_laccosmetics/" target="_blank" rel="noopener">
+        <img src="img/luana-avatar.jpg" alt="" width="60" height="60">
+        <span><strong>Clínic Luana Barbalho</strong><small>@_laccosmetics</small></span>
       </a>
+      <h1>A estética que vai <em>transformar o seu corpo</em> com <em>regeneração e laser</em> para corpo, rosto e cabelo</h1>
+      <span class="hk__linha"></span>
+      <p>Você quer resultado, mas não sabe por onde começar? Eu cuido de diástase, emagrecimento, drenagem Musa e depilação a laser Hakon 4D com protocolos personalizados.</p>
+      <a class="hk__cta" href="https://wa.me/message/PEHUWJUQMLFNI1" target="_blank" rel="noopener">Quero agendar minha avaliação <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></i></a>
+      <a class="hk__nota" href="https://www.instagram.com/_laccosmetics/" target="_blank" rel="noopener">Acompanhe os resultados no Instagram <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17 7h.01"/></svg></i></a>
     </div>
-
-    <div class="hero__media">
-      <a class="ig" href="https://www.instagram.com/_laccosmetics/" target="_blank" rel="noopener">
-        <img src="img/luana-avatar.jpg" alt="">@_laccosmetics
-      </a>
-
-      <svg class="seal" viewBox="0 0 160 160" aria-hidden="true">
-        <defs><path id="ring" d="M80,80 m-60,0 a60,60 0 1,1 120,0 a60,60 0 1,1 -120,0"/></defs>
-        <circle cx="80" cy="80" r="76" stroke-width="1"/>
-        <circle cx="80" cy="80" r="46" fill="none" stroke-width=".8"/>
-        <text><textPath href="#ring">CLÍNIC LUANA BARBALHO • ESTÉTICA REGENERATIVA •</textPath></text>
-        <text class="mono" x="80" y="98" text-anchor="middle">LB</text>
+    <div class="hk__media">
+      <svg class="hk__fitas" viewBox="0 0 620 725" preserveAspectRatio="none" aria-hidden="true">
+        <defs><linearGradient id="hkA" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3e2c8"/><stop offset=".5" stop-color="#cfa46d"/><stop offset="1" stop-color="#b98c5e"/></linearGradient>
+        <linearGradient id="hkB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fbf3e6"/><stop offset="1" stop-color="#c2935a"/></linearGradient></defs>
+        <path fill="url(#hkA)" d="M385 -10C235 35 88 130 86 270C85 325 98 362 118 388C110 350 106 312 111 272C124 165 225 65 345 -10Z"/>
+        <path fill="none" stroke="#c9a173" stroke-width="3" d="M118 386C58 424 4 512 6 612C7 662 14 696 24 730"/>
+        <path fill="url(#hkB)" d="M545 -10C503 60 500 132 508 232C516 332 518 402 498 484L534 484C550 384 541 302 528 222C516 132 520 62 545 -10Z"/>
+        <path fill="none" stroke="#c9a173" stroke-width="3" d="M460 381C545 374 616 440 612 545C610 596 604 630 592 660"/>
       </svg>
-
-      <img class="hero__photo" src="img/luana-recorte.webp" alt="Luana Barbalho, Clínic Luana Barbalho">
+      <img class="hk__foto" src="img/luana-hero.webp" alt="Luana Barbalho, da Clínic Luana Barbalho" width="840" height="910" fetchpriority="high">
+      <svg class="hk__selo" viewBox="0 0 120 120" aria-hidden="true"><defs><path id="hkR" d="M60 60m-45 0a45 45 0 1 1 90 0a45 45 0 1 1-90 0"/></defs><g><text><textPath href="#hkR" textLength="276">LUANA BARBALHO • LUANA BARBALHO • </textPath></text></g></svg>
+      <span class="hk__tag hk__tag--a"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M18.4 5.6l-2.8 2.8M8.4 15.6l-2.8 2.8"/></svg></i>Laser Hakon 4D</span>
+      <span class="hk__tag hk__tag--b"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4l8 4-8 4-8-4zM4 12l8 4 8-4M4 16l8 4 8-4"/></svg></i>Protocolos personalizados</span>
     </div>
   </div>
+  <svg class="hk__canto" viewBox="0 0 428 86" aria-hidden="true"><path d="M0 86V20Q0 0 20 0H284Q300 0 312 9L398 76Q411 86 428 86Z"/></svg>
+  <svg class="hk__canto hk__canto--d" viewBox="0 0 428 86" aria-hidden="true"><path d="M0 86V20Q0 0 20 0H284Q300 0 312 9L398 76Q411 86 428 86Z"/></svg>
 </section>
 
 
