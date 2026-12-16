@@ -488,7 +488,7 @@
   .rodape__badge{position:absolute;left:50%;top:-58px;transform:translateX(-50%);width:120px;height:120px;border-radius:50%;z-index:2;
     background:radial-gradient(circle,#574331 0%,#3a2d21 100%);border:2px solid #845a2a;display:grid;place-items:center;color:#eadccb}
   .rodape__badge svg{position:absolute;inset:0;width:100%;height:100%}
-  .rodape__badge text{font-size:8.2px;letter-spacing:1.5px;fill:#eadccb;font-family:'Inter',sans-serif}
+  .rodape__badge text{font-size:7.6px;letter-spacing:0;fill:#eadccb;font-family:'Inter',sans-serif}
   .rodape__badge span{width:50px;height:50px;border-radius:50%;border:1.5px solid var(--btn);display:grid;place-items:center;font-family:'Josefin Sans',sans-serif;font-weight:200;font-size:22px;color:#fff}
   .rodape-wrap{position:relative}
   .rodape__inner{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1.1fr 1.3fr 1fr;gap:50px;align-items:start}
@@ -1362,6 +1362,32 @@
   @media (max-width:640px){.local__fone{margin-top:14px;min-height:0}}
   .local__fone a{color:inherit;text-decoration:none}
   .local__fone a:hover{text-decoration:underline}
+
+  /* ===== duvidas frequentes ===== */
+  .fq.tt{position:relative;overflow:hidden;background:#fff;padding:20px 0 190px;text-align:center;font-family:'Inter',sans-serif}
+  .fq__curva{left:auto;right:0;top:130px;transform:scaleX(-1);opacity:.6}
+  .fq .vc__rola{margin-bottom:26px}
+  .fq .fq__head{margin-bottom:48px}
+  .fq__lista{position:relative;z-index:1;width:min(860px,88vw);margin:0 auto;display:grid;gap:16px;text-align:left}
+  .fq__item{background:linear-gradient(100deg,#fbf5ef,#fff 75%);border:1.3px solid #f0e2d3;border-radius:20px;transition:border-color .25s,box-shadow .25s}
+  .fq__item:hover,.fq__item[open]{border-color:#dcc3a2;box-shadow:0 16px 30px -24px rgba(130,85,45,.5)}
+  .fq__item summary{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:23px 60px 23px 76px;cursor:pointer;list-style:none;font-size:18.5px;font-weight:500;line-height:1.35;color:#1f1a17;border-radius:20px}
+  .fq__item summary::-webkit-details-marker{display:none}
+  .fq__item summary svg{flex:none;width:34px;height:34px;color:#a8763f;transition:transform .3s}
+  .fq__item[open] summary svg{transform:rotate(180deg)}
+  .fq__item p{margin:0;padding:0 130px 26px 76px;font-size:16px;line-height:1.6;color:#4a4039}
+  .fq .fq__cta{margin:52px auto 0}
+  @media (max-width:860px){
+    .fq.tt{padding:10px 0 170px}
+    .fq__curva{display:none}
+    .fq .fq__head{margin-bottom:30px}
+    .fq__lista{gap:12px}
+    .fq__item summary{padding:18px 16px 18px 20px;font-size:16px;gap:14px}
+    .fq__item summary svg{width:30px;height:30px}
+    .fq__item p{padding:0 20px 20px;font-size:15px}
+    .fq .fq__cta{margin-top:36px}
+  }
+  @media (prefers-reduced-motion:reduce){.fq__item summary svg{transition:none}}
 </style>
 </head>
 <body>
@@ -1546,175 +1572,28 @@
 </section>
 
 
-<section class="sobre" id="sobre">
-  <div class="sobre__card">
-    <svg class="sobre__ribbon" viewBox="0 0 820 760" fill="none" aria-hidden="true">
-      <defs><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
-        <stop offset="0" stop-color="#e7d7c4"/><stop offset=".45" stop-color="#cc9b63"/><stop offset=".7" stop-color="#ebddce"/><stop offset="1" stop-color="#c48c4b"/>
-      </linearGradient></defs>
-      <path d="M800 40 C 640 10, 470 60, 420 170 C 360 300, 600 330, 640 450 C 690 600, 470 720, 300 690 C 170 665, 120 560, 210 500"
-        stroke="url(#gold)" stroke-width="16" stroke-linecap="round" opacity=".75"/>
-      <path d="M820 120 C 700 110, 560 160, 540 250" stroke="url(#gold)" stroke-width="5" stroke-linecap="round" opacity=".5"/>
-    </svg>
-
-    <div class="sobre__text">
-      <span class="pill">Sobre mim</span>
-      <h2>Luana <span>Barbalho</span></h2>
-      <p>À frente da <strong>Clínic Luana Barbalho</strong>, Luana trabalha com <strong>estética regenerativa</strong>: cuidados que estimulam a recuperação natural da pele e do corpo, com técnica, tecnologia e um olhar atento para cada pessoa.</p>
-      <p>O atendimento cobre <strong>corpo, rosto e cabelo</strong>, com protocolos para <strong>diástase, emagrecimento e drenagem Musa</strong>, sempre pensados de acordo com o objetivo e a rotina de cada cliente.</p>
-      <p>Na clínica, a <em>depilação a laser é feita com o Hakon 4D</em>, tecnologia que une conforto e eficiência para resultados duradouros, com segurança em cada sessão.</p>
-
-      <div class="facts">
-        <div class="fact"><svg viewBox="0 0 24 24"><path d="M12 2l2.4 5.6L20 10l-5.6 2.4L12 18l-2.4-5.6L4 10l5.6-2.4z"/></svg>Estética regenerativa</div>
-        <div class="fact"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg>Corpo, rosto e cabelo</div>
-        <div class="fact"><svg viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>Depilação a laser Hakon 4D</div>
-        <div class="fact"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>Protocolos personalizados</div>
-      </div>
-    </div>
-
-    <div class="sobre__media">
-      <div class="collage">
-        <img src="img/sobre-1.jpg" alt="Luana Barbalho" loading="lazy">
-        <img src="img/sobre-2.jpg" alt="Retrato de Luana Barbalho" loading="lazy">
-        <img src="img/sobre-3.jpg" alt="Luana Barbalho em atendimento" loading="lazy">
-        <svg class="wax" viewBox="0 0 100 100" aria-hidden="true">
-          <defs><radialGradient id="waxg" cx=".38" cy=".32" r=".75">
-            <stop offset="0" stop-color="#ddbb94"/><stop offset=".55" stop-color="#c38844"/><stop offset="1" stop-color="#865c2b"/>
-          </radialGradient></defs>
-          <path fill="url(#waxg)" d="M50 3c6 0 8 4 13 5s10-1 13 4 1 9 4 13 8 6 8 12-5 8-5 13 4 9 1 14-9 3-13 6-5 9-11 10-9-4-14-4-9 4-14 1-3-9-6-13-10-5-11-11 4-9 4-14-5-8-3-13 8-6 11-10 2-10 7-12 9 2 13 0 6-5 13-5z"/>
-          <circle cx="50" cy="50" r="29" fill="none" stroke="#e7d7c4" stroke-opacity=".7" stroke-width="1.2"/>
-          <text x="50" y="61" text-anchor="middle" font-family="Josefin Sans, sans-serif" font-weight="200" font-size="30" letter-spacing="-3" fill="#f0e7dd">LB</text>
-        </svg>
-      </div>
-    </div>
-  </div>
-</section>
-
-
-<section class="resultados" id="resultados">
-  <div class="resultados__head">
-    <span class="pill">Resultados</span>
-    <h2>Resultados <span>reais</span></h2>
-    <p>Alguns dos resultados das nossas clientes com os protocolos de corpo, como Musa, drenagem e tratamento de diástase.</p>
-  </div>
-  <div class="marquee">
-      <div class="marquee__row">
-        <img src="img/resultados/r1.jpg" alt="Resultado de tratamento na Clínic Luana Barbalho" loading="lazy">
-        <img src="img/resultados/r2.jpg" alt="Resultado de tratamento na Clínic Luana Barbalho" loading="lazy">
-        <img src="img/resultados/r3.jpg" alt="Resultado de tratamento na Clínic Luana Barbalho" loading="lazy">
-        <img src="img/resultados/r5.jpg" alt="Resultado de tratamento na Clínic Luana Barbalho" loading="lazy">
-        <img src="img/resultados/r6.jpg" alt="Resultado de tratamento na Clínic Luana Barbalho" loading="lazy">
-        <img src="img/resultados/r8.jpg" alt="Resultado de tratamento na Clínic Luana Barbalho" loading="lazy">
-        <img src="img/resultados/r9.jpg" alt="Resultado de tratamento na Clínic Luana Barbalho" loading="lazy">
-        <img src="img/resultados/r10.jpg" alt="Resultado de tratamento na Clínic Luana Barbalho" loading="lazy">
-        <img src="img/resultados/r1.jpg" alt="" aria-hidden="true" loading="lazy">
-        <img src="img/resultados/r2.jpg" alt="" aria-hidden="true" loading="lazy">
-        <img src="img/resultados/r3.jpg" alt="" aria-hidden="true" loading="lazy">
-        <img src="img/resultados/r5.jpg" alt="" aria-hidden="true" loading="lazy">
-        <img src="img/resultados/r6.jpg" alt="" aria-hidden="true" loading="lazy">
-        <img src="img/resultados/r8.jpg" alt="" aria-hidden="true" loading="lazy">
-        <img src="img/resultados/r9.jpg" alt="" aria-hidden="true" loading="lazy">
-        <img src="img/resultados/r10.jpg" alt="" aria-hidden="true" loading="lazy">
-      </div>
-      <div class="marquee__row marquee__row--rev">
-        <img src="img/resultados/r6.jpg" alt="Resultado de tratamento na Clínic Luana Barbalho" loading="lazy">
-        <img src="img/resultados/r8.jpg" alt="Resultado de tratamento na Clínic Luana Barbalho" loading="lazy">
-        <img src="img/resultados/r9.jpg" alt="Resultado de tratamento na Clínic Luana Barbalho" loading="lazy">
-        <img src="img/resultados/r10.jpg" alt="Resultado de tratamento na Clínic Luana Barbalho" loading="lazy">
-        <img src="img/resultados/r1.jpg" alt="Resultado de tratamento na Clínic Luana Barbalho" loading="lazy">
-        <img src="img/resultados/r2.jpg" alt="Resultado de tratamento na Clínic Luana Barbalho" loading="lazy">
-        <img src="img/resultados/r3.jpg" alt="Resultado de tratamento na Clínic Luana Barbalho" loading="lazy">
-        <img src="img/resultados/r5.jpg" alt="Resultado de tratamento na Clínic Luana Barbalho" loading="lazy">
-        <img src="img/resultados/r6.jpg" alt="" aria-hidden="true" loading="lazy">
-        <img src="img/resultados/r8.jpg" alt="" aria-hidden="true" loading="lazy">
-        <img src="img/resultados/r9.jpg" alt="" aria-hidden="true" loading="lazy">
-        <img src="img/resultados/r10.jpg" alt="" aria-hidden="true" loading="lazy">
-        <img src="img/resultados/r1.jpg" alt="" aria-hidden="true" loading="lazy">
-        <img src="img/resultados/r2.jpg" alt="" aria-hidden="true" loading="lazy">
-        <img src="img/resultados/r3.jpg" alt="" aria-hidden="true" loading="lazy">
-        <img src="img/resultados/r5.jpg" alt="" aria-hidden="true" loading="lazy">
-      </div>
-  </div>
-  <div class="resultados__foot">
-    <a class="btn" href="https://wa.me/message/PEHUWJUQMLFNI1" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm0 18.15a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24s8.24 3.7 8.24 8.24-3.7 8.24-8.24 8.24Zm4.52-6.17c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.15.17-.25.25-.42.08-.16.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.24 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.29Z"/></svg>
-        Quero agendar minha avaliação
-      </a>
-    <small>Os resultados variam de pessoa para pessoa.</small>
-  </div>
-</section>
-
-<!-- ===== ATENDIMENTO ===== -->
-<section class="atd" id="atendimento">
-  <div class="atd__card">
-    <div class="atd__seal"><span>LB</span></div>
-    <div class="atd__map">
-      <img src="img/mapa-brasil.webp" alt="Mapa do Brasil" width="900" height="825" loading="lazy">
-      <div class="atd__tag"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></i>Clínic Luana Barbalho</div>
-    </div>
-    <div class="atd__txt">
-      <span class="atd__pill">Atendimento</span>
-      <h2>Atendimento presencial <em>e contato pelo WhatsApp</em></h2>
-      <p>Cada tratamento é feito pessoalmente pela Luana, na clínica, com hora marcada e tempo dedicado só para você.</p>
-      <p>Antes da primeira sessão você pode tirar as suas dúvidas pelo WhatsApp: me conta o que te incomoda e eu te explico como funciona a avaliação.</p>
-      <p>Na avaliação eu olho a pele, a musculatura e o corpo e monto um protocolo para o seu objetivo, seja diástase, emagrecimento, drenagem Musa, laser Hakon 4D ou cuidados para rosto e cabelo.</p>
-      <p>Durante o tratamento o contato continua: você acompanha a sua evolução comigo do começo ao fim.</p>
-      <a class="atd__cta" href="https://wa.me/message/PEHUWJUQMLFNI1" target="_blank" rel="noopener"><span>Agendar minha avaliação</span><i><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.8 14.03c-.25.69-1.44 1.32-1.98 1.37-.5.05-1.13.07-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.8-4.18-4.94-4.37-.14-.19-1.18-1.57-1.18-2.99s.75-2.12 1.01-2.41c.27-.29.58-.36.78-.36h.56c.18 0 .42-.07.66.5.25.59.84 2.04.91 2.19.07.15.12.32.02.51-.1.2-.15.32-.29.49-.15.17-.31.39-.44.52-.15.15-.3.31-.13.6.17.29.76 1.25 1.63 2.03 1.12 1 2.07 1.31 2.36 1.46.29.15.46.12.63-.07.17-.2.73-.85.92-1.14.19-.29.39-.24.66-.15.27.1 1.71.81 2 .96.29.15.49.22.56.34.07.12.07.69-.18 1.38z"/></svg></i></a>
-    </div>
-  </div>
-  <div class="atd__ghost" aria-hidden="true">Atendimento</div>
-</section>
-
-<!-- ===== NOSSA CLÍNICA / CONTATO ===== -->
-<section class="local" id="contato">
-  <div class="local__head">
-    <span class="pill">Nossa clínica</span>
-    <h2>Nossas portas estão <em>abertas para você</em></h2>
-    <span class="local__rule"></span>
-    <p>Venha nos visitar. Estamos prontas para te receber.</p>
-    <div class="local__addr">
-      <span class="local__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span>
-      <span>R. Natal, 57 – Jardim Canadá<br>Nova Lima – MG</span>
-    </div>
-    <div class="local__addr local__fone">
-      <span class="local__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6.500 3.500h3l1.500 4-2 1.500a12 12 0 0 0 6 6l1.500-2 4 1.500v3a2 2 0 0 1-2.200 2A16.500 16.500 0 0 1 4.500 5.700a2 2 0 0 1 2-2.200z"/></svg></span>
-      <a href="tel:+553136659334">(31) 3665-9334</a>
-    </div>
-  </div>
-  <div class="local__gal"><div class="local__track">
-    <figure><img src="img/sobre-3.jpg" alt="Clínic Luana Barbalho" loading="lazy"></figure>
-    <figure><img src="img/luana.jpg" alt="Clínic Luana Barbalho" loading="lazy"></figure>
-    <figure><img src="img/sobre-1.jpg" alt="Clínic Luana Barbalho" loading="lazy"></figure>
-    <figure><img src="img/sobre-2.jpg" alt="Clínic Luana Barbalho" loading="lazy"></figure>
-    <figure><img src="img/sobre-3.jpg" alt="Clínic Luana Barbalho" loading="lazy"></figure>
-    <figure><img src="img/luana.jpg" alt="Clínic Luana Barbalho" loading="lazy"></figure>
-    <figure><img src="img/sobre-1.jpg" alt="Clínic Luana Barbalho" loading="lazy"></figure>
-    <figure><img src="img/sobre-2.jpg" alt="Clínic Luana Barbalho" loading="lazy"></figure>
-  </div></div>
-  <a class="local__cta" href="https://www.google.com/maps/search/?api=1&amp;query=Lac+Cosmetics+Nova+Lima&amp;query_place_id=ChIJU2xvuzO7pgARJuiHX0Ru--Y" target="_blank" rel="noopener"><span>Ver a localização da clínica</span><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 3 10 14"/><path d="M21 3l-7 18-4-7-7-4z"/></svg></i></a>
-</section>
-
 <!-- ===== DÚVIDAS FREQUENTES ===== -->
-<section class="faq" id="faq">
-  <div class="faq__head">
-    <span class="faq__kicker"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M9.6 9.5a2.4 2.4 0 1 1 3.3 2.2c-.6.3-.9.8-.9 1.4M12 16h.01"/></svg>Sua dúvida pode estar aqui</span>
-    <h2>FAQ - Perguntas frequentes</h2>
-    <span class="faq__rule"></span>
+<section class="fq tt" id="faq">
+  <svg class="pp__fita fq__curva" viewBox="0 0 128 470" fill="none" stroke="#e6d0ae" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M-4 8C44 28 74 78 74 138C74 206 40 262 -4 297"/><path d="M-4 86C20 116 20 182 -4 216"/><path d="M46 280C53 312 32 350 -4 356"/><path fill="#e6d0ae" stroke="none" d="M-4 190.500C10 183 24 181.500 36 182C80 184 111 224 112 278C113 344 66 402 -4 447L-4 443C62 399 107 342 107.500 279C107.500 227 78 187 36 184.500C24 184 10 186 -4 193Z"/></svg>
+  <svg class="vc__rola" viewBox="0 0 20 36" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1" y="1" width="18" height="34" rx="9"/><path d="M10 17v10M6.5 23.8L10 27.3l3.5-3.5"/></svg>
+  <div class="tt__head fq__head">
+    <span class="vc__pill"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2c1 6 4 9 10 10-6 1-9 4-10 10-1-6-4-9-10-10 6-1 9-4 10-10z"/></svg>Tire suas dúvidas</span>
+    <h2>Dúvidas Frequentes</h2>
   </div>
-  <div class="faq__list">
-    <details class="faq__item" open><summary>A avaliação tem algum custo?<i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 7v10M8 13l4 4 4-4"/></svg></i></summary><p>Me chama no WhatsApp que eu te passo todas as informações da avaliação. Nela eu entendo o seu objetivo, avalio a pele, a musculatura e o corpo e monto o protocolo certo para você.</p></details>
-    <details class="faq__item"><summary>O que é estética regenerativa?<i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 7v10M8 13l4 4 4-4"/></svg></i></summary><p>São tratamentos que estimulam o próprio corpo a se recuperar: colágeno, circulação e renovação dos tecidos. Em vez de só disfarçar o que incomoda, a gente trata a causa.</p></details>
-    <details class="faq__item"><summary>Diástase tem tratamento sem cirurgia?<i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 7v10M8 13l4 4 4-4"/></svg></i></summary><p>Em muitos casos, sim. Com tecnologias de estética regenerativa e técnicas manuais é possível reaproximar e fortalecer a musculatura abdominal. Na avaliação eu vejo se o seu caso é indicado.</p></details>
-    <details class="faq__item"><summary>Como funciona a drenagem Musa?<i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 7v10M8 13l4 4 4-4"/></svg></i></summary><p>É uma drenagem com protocolo próprio, que ajuda a reduzir o inchaço, melhorar o contorno e a circulação. O número de sessões depende do seu objetivo.</p></details>
-    <details class="faq__item"><summary>A depilação a laser Hakon 4D dói?<i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 7v10M8 13l4 4 4-4"/></svg></i></summary><p>O Hakon 4D foi pensado para ser confortável: a maioria das clientes sente só um leve calor. As sessões são rápidas e seguras para diferentes tipos de pele.</p></details>
-    <details class="faq__item"><summary>Em quanto tempo vejo resultado?<i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 7v10M8 13l4 4 4-4"/></svg></i></summary><p>Depende do tratamento e do seu corpo. Muitas clientes já percebem diferença nas primeiras sessões, mas o resultado que dura vem de seguir o protocolo do começo ao fim.</p></details>
+  <div class="fq__lista">
+    <details class="fq__item" name="duvidas"><summary><span>01 - A avaliação tem algum custo?</span><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="16" cy="16" r="14" pathLength="100" stroke-dasharray="86 5 1 8" transform="rotate(150 16 16)"/><path d="M10.5 13.800l5.500 5.200 5.500-5.200"/></svg></summary><p>Me chama no WhatsApp que eu te passo todas as informações da avaliação. Nela eu entendo o seu objetivo, avalio a pele, a musculatura e o corpo e monto o protocolo certo para você.</p></details>
+    <details class="fq__item" name="duvidas"><summary><span>02 - O que é estética regenerativa?</span><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="16" cy="16" r="14" pathLength="100" stroke-dasharray="86 5 1 8" transform="rotate(150 16 16)"/><path d="M10.5 13.800l5.500 5.200 5.500-5.200"/></svg></summary><p>São tratamentos que estimulam o próprio corpo a se recuperar: colágeno, circulação e renovação dos tecidos. Em vez de só disfarçar o que incomoda, a gente trata a causa.</p></details>
+    <details class="fq__item" name="duvidas"><summary><span>03 - Diástase tem tratamento sem cirurgia?</span><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="16" cy="16" r="14" pathLength="100" stroke-dasharray="86 5 1 8" transform="rotate(150 16 16)"/><path d="M10.5 13.800l5.500 5.200 5.500-5.200"/></svg></summary><p>Em muitos casos, sim. Com tecnologias de estética regenerativa e técnicas manuais é possível reaproximar e fortalecer a musculatura abdominal. Na avaliação eu vejo se o seu caso é indicado.</p></details>
+    <details class="fq__item" name="duvidas"><summary><span>04 - Como funciona a drenagem Musa?</span><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="16" cy="16" r="14" pathLength="100" stroke-dasharray="86 5 1 8" transform="rotate(150 16 16)"/><path d="M10.5 13.800l5.500 5.200 5.500-5.200"/></svg></summary><p>É uma drenagem com protocolo próprio, que ajuda a reduzir o inchaço, melhorar o contorno e a circulação. O número de sessões depende do seu objetivo.</p></details>
+    <details class="fq__item" name="duvidas"><summary><span>05 - A depilação a laser Hakon 4D dói?</span><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="16" cy="16" r="14" pathLength="100" stroke-dasharray="86 5 1 8" transform="rotate(150 16 16)"/><path d="M10.5 13.800l5.500 5.200 5.500-5.200"/></svg></summary><p>O Hakon 4D foi pensado para ser confortável: a maioria das clientes sente só um leve calor. As sessões são rápidas e seguras para diferentes tipos de pele.</p></details>
+    <details class="fq__item" name="duvidas"><summary><span>06 - Em quanto tempo vejo resultado?</span><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="16" cy="16" r="14" pathLength="100" stroke-dasharray="86 5 1 8" transform="rotate(150 16 16)"/><path d="M10.5 13.800l5.500 5.200 5.500-5.200"/></svg></summary><p>Depende do tratamento e do seu corpo. Muitas clientes já percebem diferença nas primeiras sessões, mas o resultado que dura vem de seguir o protocolo do começo ao fim.</p></details>
   </div>
-  <a class="faq__cta" href="https://wa.me/message/PEHUWJUQMLFNI1" target="_blank" rel="noopener"><span>Falar agora no WhatsApp</span><i><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.8 14.03c-.25.69-1.44 1.32-1.98 1.37-.5.05-1.13.07-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.8-4.18-4.94-4.37-.14-.19-1.18-1.57-1.18-2.99s.75-2.12 1.01-2.41c.27-.29.58-.36.78-.36h.56c.18 0 .42-.07.66.5.25.59.84 2.04.91 2.19.07.15.12.32.02.51-.1.2-.15.32-.29.49-.15.17-.31.39-.44.52-.15.15-.3.31-.13.6.17.29.76 1.25 1.63 2.03 1.12 1 2.07 1.31 2.36 1.46.29.15.46.12.63-.07.17-.2.73-.85.92-1.14.19-.29.39-.24.66-.15.27.1 1.71.81 2 .96.29.15.49.22.56.34.07.12.07.69-.18 1.38z"/></svg></i></a>
+  <a class="hk__cta fq__cta" href="https://wa.me/message/PEHUWJUQMLFNI1" target="_blank" rel="noopener">Quero tirar minhas dúvidas agora <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></i></a>
 </section>
 
 <!-- ===== RODAPÉ ===== -->
 <footer class="rodape">
-  <div class="rodape__badge"><svg viewBox="0 0 120 120"><defs><path id="rbc" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/></defs><text><textPath href="#rbc">CLÍNIC LUANA BARBALHO • ESTÉTICA REGENERATIVA •</textPath></text></svg><span>LB</span></div>
+  <div class="rodape__badge"><svg viewBox="0 0 120 120"><defs><path id="rbc" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/></defs><text><textPath href="#rbc" textLength="272">CLÍNIC LUANA BARBALHO • ESTÉTICA REGENERATIVA •</textPath></text></svg><span>LB</span></div>
   <div class="rodape__inner">
     <div class="rodape__col rodape__brand">
       <span class="rodape__logo">LB</span>
@@ -1742,9 +1621,6 @@
 
 
 
-<script>
-  document.querySelectorAll('.dep__wrap').forEach(w=>{const t=w.querySelector('.dep__track');const go=d=>{const c=t.querySelector('.dep__card');t.scrollBy({left:d*(c.offsetWidth+22),behavior:'smooth'})};w.querySelector('.dep__nav--prev').onclick=()=>go(-1);w.querySelector('.dep__nav--next').onclick=()=>go(1)});
-</script>
 <script>
 (()=>{ // carrossel de tratamentos: repete a lista para rodar sem fim
   const s=document.querySelector('.tt'),t=s.querySelector('.tt__track'),o=[...t.children],n=o.length,dots=[...s.querySelectorAll('.tt__dots button')];
