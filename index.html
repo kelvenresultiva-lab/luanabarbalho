@@ -278,6 +278,23 @@
     .cl__info ul{justify-items:start}
     .cl__prova{margin:22px auto 0;justify-content:center}
   }
+  /* clínica: blocos mais juntos */
+  .cl{padding-top:clamp(48px,5vw,80px)}
+  .cl__grade{max-width:1180px;grid-template-columns:1fr 1.08fr;row-gap:0!important;column-gap:clamp(28px,3vw,48px)!important;align-items:start}
+  .cl__desc{max-width:470px;font-size:16.5px}
+  .cl__desc+.cl__desc{margin-top:14px}
+  .cl__titulo{margin-bottom:22px}
+  .cl__foto{z-index:2;align-self:end;transform:translateY(70px)}
+  .cl__mapa{position:relative;z-index:1;margin:36px -110px 0 -60px}
+  .cl__mapa iframe{height:340px}
+  .cl__info{padding:118px 0 0 clamp(70px,8vw,130px)}
+  .cl__info ul{margin-bottom:28px}
+  @media (max-width:860px){
+    .cl__foto{transform:none}
+    .cl__mapa{margin:0}
+    .cl__info{padding:0}
+    .cl__grade{row-gap:30px!important}
+  }
 </style>
 </head>
 <body>
@@ -317,7 +334,8 @@
     <div class="cl__texto">
       <p class="cl__kicker">Nossa clínica de atendimento</p>
       <h2 class="cl__titulo">Um espaço pensado <b>para cuidar de você</b></h2>
-      <p class="cl__desc">Da estética facial à depilação a laser Hakon 4D, cada atendimento acontece em um ambiente reservado, com protocolos pensados para o seu caso.</p>
+      <p class="cl__desc">Cada atendimento começa com uma avaliação individual: a Luana entende sua pele, seu corpo e seus objetivos antes de indicar qualquer protocolo.</p>
+      <p class="cl__desc">Da estética facial à depilação a laser Hakon 4D, passando por diástase, emagrecimento e drenagem Musa, tudo acontece em um ambiente reservado e acolhedor, no Jardim Canadá, em Nova Lima.</p>
     </div>
     <figure class="cl__foto">
       <!-- FOTO PROVISÓRIA (banco de imagens): trocar por uma foto do consultório da Luana -->
