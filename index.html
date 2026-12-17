@@ -313,6 +313,37 @@
     .cl .hx__cta{justify-content:center}
     .cl__prova{margin:20px auto 0}
   }
+  /* ===== perguntas frequentes ===== */
+  .pf{background:#fff;padding:clamp(64px,6vw,100px) 22px clamp(70px,6.5vw,104px);font-family:'Inter',sans-serif;color:var(--tx,#3a2730)}
+  .pf__wrap{max-width:640px;margin:0 auto;text-align:center}
+  .pf__kicker{margin:0 0 18px;font-size:12px;font-weight:600;letter-spacing:2.2px;text-transform:uppercase;color:var(--rs2,#8a4459)}
+  .pf__titulo{margin:0 auto 20px;max-width:520px;font:300 clamp(32px,3vw,48px)/1.06 'Inter',sans-serif;letter-spacing:-.045em;color:var(--tx,#3a2730);text-transform:none}
+  .pf__titulo b{font-weight:700;color:var(--rs,#ac5c72);letter-spacing:-.05em}
+  .pf__sub{margin:0 auto 44px;max-width:420px;font-size:15px;line-height:1.55;color:#4a3d44}
+  .pf__lista{display:grid;gap:14px;text-align:left}
+  .pf__item{background:#fff;border:1px solid #eee7ea;border-radius:10px;box-shadow:0 14px 30px -22px rgba(58,39,48,.45);transition:box-shadow .25s}
+  .pf__item[open]{box-shadow:0 18px 36px -22px rgba(58,39,48,.55)}
+  .pf__item summary{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:19px 24px 19px 28px;cursor:pointer;list-style:none;font-size:15.5px;line-height:1.4;color:#2c2025}
+  .pf__item summary::-webkit-details-marker{display:none}
+  .pf__item summary em{font-style:normal;color:var(--rs,#ac5c72);margin-right:8px;padding-right:8px;border-right:1.5px solid var(--rs3,#d6a3b1)}
+  .pf__item i{position:relative;flex:none;width:14px;height:14px;transition:transform .3s}
+  .pf__item i::before,.pf__item i::after{content:"";position:absolute;left:50%;top:50%;width:13px;height:2px;margin:-1px 0 0 -6.5px;border-radius:2px;background:var(--rs,#ac5c72)}
+  .pf__item i::after{transform:rotate(90deg)}
+  .pf__item[open] i{transform:rotate(45deg)}
+  .pf__item p{margin:0;padding:0 28px 22px 28px;font-size:15px;line-height:1.6;color:#4a3d44}
+  .pf__fecho{margin:56px -60px 26px;font-size:clamp(19px,1.4vw,22px);letter-spacing:-.02em;color:#2c2025}
+  .pf__fecho b{font-weight:700;color:var(--rs,#ac5c72)}
+  .pf__prova{justify-content:center;margin:22px auto 0}
+  @media (max-width:860px){
+    .pf{padding:52px 20px 60px}
+    .pf__titulo{font-size:clamp(28px,8.4vw,36px)}
+    .pf__sub{margin-bottom:28px;font-size:15px}
+    .pf__lista{gap:12px}
+    .pf__item summary{padding:17px 18px 17px 18px;font-size:15.5px}
+    .pf__item p{padding:0 18px 18px}
+    .pf__fecho{margin:40px 0 22px;font-size:20px;line-height:1.35}
+    .pf .hx__cta{justify-content:center;width:100%}
+  }
 </style>
 </head>
 <body>
@@ -373,6 +404,26 @@
     </div>
   </div>
 </section>
+
+<!-- ===== PERGUNTAS FREQUENTES ===== -->
+<section class="pf" id="perguntas">
+  <div class="pf__wrap">
+    <p class="pf__kicker">Perguntas frequentes</p>
+    <h2 class="pf__titulo">Perguntas que minhas clientes <b>sempre fazem</b></h2>
+    <p class="pf__sub">Antes da primeira avaliação, é normal ter dúvidas. Aqui estão as respostas para as perguntas que mais recebo.</p>
+    <div class="pf__lista">
+      <details class="pf__item" name="pf"><summary><span><em>01</em>O que é estética regenerativa?</span><i aria-hidden="true"></i></summary><p>São tratamentos que estimulam o próprio corpo a se recuperar: colágeno, circulação e renovação dos tecidos. Em vez de só disfarçar o que incomoda, a gente trata a causa.</p></details>
+      <details class="pf__item" name="pf"><summary><span><em>02</em>Diástase tem tratamento sem cirurgia?</span><i aria-hidden="true"></i></summary><p>Em muitos casos, sim. Com tecnologias de estética regenerativa e técnicas manuais é possível reaproximar e fortalecer a musculatura abdominal. Na avaliação eu vejo se o seu caso é indicado.</p></details>
+      <details class="pf__item" name="pf"><summary><span><em>03</em>Como funciona a drenagem Musa?</span><i aria-hidden="true"></i></summary><p>É uma drenagem com protocolo próprio, que ajuda a reduzir o inchaço, melhorar o contorno e a circulação. O número de sessões depende do seu objetivo.</p></details>
+      <details class="pf__item" name="pf"><summary><span><em>04</em>A depilação a laser Hakon 4D dói?</span><i aria-hidden="true"></i></summary><p>O Hakon 4D foi pensado para ser confortável: a maioria das clientes sente só um leve calor. As sessões são rápidas e seguras para diferentes tipos de pele.</p></details>
+      <details class="pf__item" name="pf"><summary><span><em>05</em>Em quanto tempo vejo resultado?</span><i aria-hidden="true"></i></summary><p>Depende do tratamento e do seu corpo. Muitas clientes já percebem diferença nas primeiras sessões, mas o resultado que dura vem de seguir o protocolo do começo ao fim.</p></details>
+    </div>
+    <p class="pf__fecho">Agende sua avaliação <b>e cuide de você com quem entende.</b></p>
+    <a class="hx__cta" href="https://wa.me/message/PEHUWJUQMLFNI1" target="_blank" rel="noopener">Agendar avaliação com a Luana <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></i></a>
+    <a class="hx__prova pf__prova" href="https://www.google.com/maps/search/?api=1&amp;query=Lac+Cosmetics+Nova+Lima&amp;query_place_id=ChIJU2xvuzO7pgARJuiHX0Ru--Y" target="_blank" rel="noopener"><span class="hx__caras"><img src="img/clientes/thaynara.webp" alt="" width="72" height="72"><img src="img/clientes/vitoria.webp" alt="" width="72" height="72"><span>C</span></span>Nota 4,8 em 73 avaliações no Google<span class="hx__est" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.800l2.850 5.900 6.450.9-4.700 4.500 1.150 6.400L12 17.400l-5.750 3.100 1.150-6.400-4.700-4.500 6.450-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.800l2.850 5.900 6.450.9-4.700 4.500 1.150 6.400L12 17.400l-5.750 3.100 1.150-6.400-4.700-4.500 6.450-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.800l2.850 5.900 6.450.9-4.700 4.500 1.150 6.400L12 17.400l-5.750 3.100 1.150-6.400-4.700-4.500 6.450-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.800l2.850 5.900 6.450.9-4.700 4.500 1.150 6.400L12 17.400l-5.750 3.100 1.150-6.400-4.700-4.500 6.450-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.800l2.850 5.900 6.450.9-4.700 4.500 1.150 6.400L12 17.400l-5.750 3.100 1.150-6.400-4.700-4.500 6.450-.9z"/></svg></span></a>
+  </div>
+</section>
+
 
 
 
