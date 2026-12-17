@@ -244,6 +244,40 @@
   .hx__marca{gap:14px!important}
   .hx__marca b{font:300 clamp(23px,1.75vw,32px)/1.05 Inter,sans-serif!important;letter-spacing:-.03em!important;text-transform:none!important}
   .hx__marca b strong{font-weight:700;color:var(--rs)}
+  /* ===== nossa clínica ===== */
+  .cl{position:relative;background:linear-gradient(180deg,#f6f7fa 0%,#f1f2f6 100%);padding:clamp(56px,6vw,96px) 24px clamp(70px,7vw,110px);font-family:'Inter',sans-serif;color:var(--tx,#3a2730)}
+  .cl__grade{max-width:1120px;margin:0 auto;display:grid;grid-template-columns:1fr 1.05fr;grid-template-areas:"texto foto" "mapa info";gap:clamp(24px,2.6vw,40px) clamp(36px,4.5vw,72px);align-items:center}
+  .cl__texto{grid-area:texto;align-self:start;padding-top:6px}
+  .cl__kicker{margin:0 0 22px;font-size:13px;font-weight:600;letter-spacing:2.2px;text-transform:uppercase;color:var(--rs2,#8a4459)}
+  .cl__titulo{margin:0 0 26px;font:300 clamp(34px,3.3vw,54px)/1.04 'Inter',sans-serif;letter-spacing:-.045em;color:var(--tx,#3a2730);text-transform:none}
+  .cl__titulo b{display:block;font-weight:700;color:var(--rs,#ac5c72);letter-spacing:-.05em}
+  .cl__desc{margin:0;max-width:440px;font-size:16.5px;line-height:1.6;color:#4a3d44}
+  .cl__foto{grid-area:foto;position:relative;margin:0}
+  .cl__foto>img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:18px;box-shadow:0 30px 60px -34px rgba(58,39,48,.55)}
+  .cl__selo{position:absolute;right:-38px;top:-48px;width:clamp(100px,8vw,128px);aspect-ratio:1;border-radius:50%;background:rgba(255,255,255,.8);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);box-shadow:0 12px 28px -16px rgba(58,39,48,.5)}
+  .cl__selo img{position:absolute;inset:4%;width:92%;height:92%}
+  .cl__mapa{grid-area:mapa;margin-left:-40px;border-radius:16px;overflow:hidden;box-shadow:0 26px 50px -30px rgba(58,39,48,.45);background:#e9eaf0}
+  .cl__mapa iframe{display:block;width:100%;height:330px;border:0}
+  .cl__info{grid-area:info;padding-left:clamp(0px,3vw,48px)}
+  .cl__info ul{list-style:none;margin:0 0 34px;padding:0;display:grid;gap:18px}
+  .cl__info li{display:flex;gap:14px;font-size:16.5px;line-height:1.45}
+  .cl__info li svg{flex:none;width:22px;height:22px;color:var(--rs,#ac5c72);margin-top:1px}
+  .cl__info li a{color:inherit;text-decoration:none}
+  .cl__info li a:hover{color:var(--rs,#ac5c72)}
+  .cl__prova{margin:24px 0 0 18px}
+  @media (max-width:860px){
+    .cl{padding:56px 20px 64px}
+    .cl__grade{grid-template-columns:1fr;grid-template-areas:"texto" "foto" "info" "mapa";gap:34px}
+    .cl__texto{text-align:center}
+    .cl__desc{margin:0 auto}
+    .cl__titulo{font-size:clamp(32px,9.6vw,44px)}
+    .cl__selo{right:-8px;top:-36px;width:92px}
+    .cl__mapa{margin:0}
+    .cl__mapa iframe{height:280px}
+    .cl__info{padding:0;display:flex;flex-direction:column;align-items:center}
+    .cl__info ul{justify-items:start}
+    .cl__prova{margin:22px auto 0;justify-content:center}
+  }
 </style>
 </head>
 <body>
@@ -274,8 +308,36 @@
       <a class="hx__prova" href="https://www.google.com/maps/search/?api=1&amp;query=Lac+Cosmetics+Nova+Lima&amp;query_place_id=ChIJU2xvuzO7pgARJuiHX0Ru--Y" target="_blank" rel="noopener"><span class="hx__caras"><img src="img/clientes/thaynara.webp" alt="" width="72" height="72"><img src="img/clientes/vitoria.webp" alt="" width="72" height="72"><span>C</span></span>Nota 4,8 em 73 avaliações no Google<span class="hx__est" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.800l2.850 5.900 6.450.9-4.700 4.500 1.150 6.400L12 17.400l-5.750 3.100 1.150-6.400-4.700-4.500 6.450-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.800l2.850 5.900 6.450.9-4.700 4.500 1.150 6.400L12 17.400l-5.750 3.100 1.150-6.400-4.700-4.500 6.450-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.800l2.850 5.900 6.450.9-4.700 4.500 1.150 6.400L12 17.400l-5.750 3.100 1.150-6.400-4.700-4.500 6.450-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.800l2.850 5.900 6.450.9-4.700 4.500 1.150 6.400L12 17.400l-5.750 3.100 1.150-6.400-4.700-4.500 6.450-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.800l2.850 5.900 6.450.9-4.700 4.500 1.150 6.400L12 17.400l-5.750 3.100 1.150-6.400-4.700-4.500 6.450-.9z"/></svg></span></a>
     </div>
   </div>
-  <a class="hx__aba" href="#contato" aria-label="Ir para os contatos"><svg viewBox="0 0 240 52" preserveAspectRatio="none" aria-hidden="true"><path d="M0 52C34 52 46 46 60 30 78 9 92 2 120 2s42 7 60 28c14 16 26 22 60 22z"/></svg><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round"><path d="M6.500 9.500 12 15l5.500-5.500"/></svg></i></a>
+  <a class="hx__aba" href="#clinica" aria-label="Ver a clínica"><svg viewBox="0 0 240 52" preserveAspectRatio="none" aria-hidden="true"><path d="M0 52C34 52 46 46 60 30 78 9 92 2 120 2s42 7 60 28c14 16 26 22 60 22z"/></svg><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round"><path d="M6.500 9.500 12 15l5.500-5.500"/></svg></i></a>
 </section>
+
+<!-- ===== NOSSA CLÍNICA ===== -->
+<section class="cl" id="clinica">
+  <div class="cl__grade">
+    <div class="cl__texto">
+      <p class="cl__kicker">Nossa clínica de atendimento</p>
+      <h2 class="cl__titulo">Um espaço pensado <b>para cuidar de você</b></h2>
+      <p class="cl__desc">Da estética facial à depilação a laser Hakon 4D, cada atendimento acontece em um ambiente reservado, com protocolos pensados para o seu caso.</p>
+    </div>
+    <figure class="cl__foto">
+      <!-- FOTO PROVISÓRIA (banco de imagens): trocar por uma foto do consultório da Luana -->
+      <img src="img/clinica.webp" alt="Atendimento de estética facial" width="1100" height="620" loading="lazy" decoding="async">
+      <span class="cl__selo" aria-hidden="true"><img class="hx__selo-anel" src="img/logo-anel.webp" alt="" width="300" height="300" loading="lazy"><img src="img/logo-mono.webp" alt="" width="300" height="300" loading="lazy"></span>
+    </figure>
+    <div class="cl__mapa">
+      <iframe title="Mapa: Clínic Luana Barbalho, R. Natal, 57 – Jardim Canadá, Nova Lima – MG" src="https://maps.google.com/maps?q=R.%20Natal%2C%2057%20-%20Jardim%20Canad%C3%A1%2C%20Nova%20Lima%20-%20MG&z=15&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+    <div class="cl__info">
+      <ul>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.6"/></svg><a href="https://www.google.com/maps/search/?api=1&amp;query=Lac+Cosmetics+Nova+Lima&amp;query_place_id=ChIJU2xvuzO7pgARJuiHX0Ru--Y" target="_blank" rel="noopener">R. Natal, 57 – Jardim Canadá<br>Nova Lima – MG</a></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3.5h3.2l1.6 4.2-2.1 1.4a11.5 11.5 0 0 0 7.2 7.2l1.4-2.1 4.2 1.6V19a1.6 1.6 0 0 1-1.7 1.6C10.4 20.1 3.9 13.6 3.4 5.2A1.6 1.6 0 0 1 5 3.5z"/></svg><a href="tel:+553136659334">(31) 3665-9334</a></li>
+      </ul>
+      <a class="hx__cta" href="https://wa.me/message/PEHUWJUQMLFNI1" target="_blank" rel="noopener">Agendar avaliação com a Luana <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></i></a>
+      <a class="hx__prova cl__prova" href="https://www.google.com/maps/search/?api=1&amp;query=Lac+Cosmetics+Nova+Lima&amp;query_place_id=ChIJU2xvuzO7pgARJuiHX0Ru--Y" target="_blank" rel="noopener"><span class="hx__caras"><img src="img/clientes/thaynara.webp" alt="" width="72" height="72"><img src="img/clientes/vitoria.webp" alt="" width="72" height="72"><span>C</span></span>Nota 4,8 em 73 avaliações no Google<span class="hx__est" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.800l2.850 5.900 6.450.9-4.700 4.500 1.150 6.400L12 17.400l-5.750 3.100 1.150-6.400-4.700-4.500 6.450-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.800l2.850 5.900 6.450.9-4.700 4.500 1.150 6.400L12 17.400l-5.750 3.100 1.150-6.400-4.700-4.500 6.450-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.800l2.850 5.900 6.450.9-4.700 4.500 1.150 6.400L12 17.400l-5.750 3.100 1.150-6.400-4.700-4.500 6.450-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.800l2.850 5.900 6.450.9-4.700 4.500 1.150 6.400L12 17.400l-5.750 3.100 1.150-6.400-4.700-4.500 6.450-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.800l2.850 5.900 6.450.9-4.700 4.500 1.150 6.400L12 17.400l-5.750 3.100 1.150-6.400-4.700-4.500 6.450-.9z"/></svg></span></a>
+    </div>
+  </div>
+</section>
+
 
 
 <!-- ===== RODAPÉ ===== -->
