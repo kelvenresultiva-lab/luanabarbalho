@@ -1505,6 +1505,27 @@
   .hx__marca{gap:6px}
   .rodape__logoimg{display:block;width:120px;height:auto;margin:0 auto 4px}
   @media (max-width:860px){.hx__logo{width:84px}}
+
+  /* selo com a logo + detalhes no rosa-vinho da logo */
+  .hx__selo--logo{display:block;width:clamp(110px,8.4vw,150px)}
+  .hx__selo--logo img{position:absolute;inset:4%;width:92%;height:92%}
+  .hx__selo-anel{animation:hkgira 28s linear infinite}
+  @media (prefers-reduced-motion:reduce){.hx__selo-anel{animation:none}}
+  :root{--rs:#ac5c72;--rs2:#8a4459;--rs3:#d6a3b1;--tx:#3a2730}
+  .hk.hx{--nv:#3a2730}
+  .hk.hx h1 b{color:var(--rs)}
+  .hx__kicker{color:var(--rs2)}.hx__kicker::before{background:var(--rs3)}
+  .hx__tag svg{color:var(--rs)!important}
+  .hx__cta{background:linear-gradient(100deg,#7a3a4e,var(--rs) 60%,#c88497)!important;box-shadow:0 0 0 8px rgba(172,92,114,.18),0 18px 30px -16px rgba(122,58,78,.75)!important}
+  .hx__cta i{color:var(--rs2)!important}
+  .hx__est{color:var(--rs)!important}
+  .hx__caras>span{background:var(--rs)!important;color:#fff!important}
+  .hx__aba{color:var(--rs)}
+  .rodape__brand strong{color:var(--rs)}
+  .rodape__brand small{color:var(--rs2)}
+  .rodape li svg{color:var(--rs)}
+  .rodape__ig svg{background:var(--rs)}
+  .rodape__bottom{border-top-color:#e0c6ce}
 </style>
 </head>
 <body>
@@ -1520,7 +1541,7 @@
     <span class="hx__tag hx__tag--a"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1.800l2.300 1.700 2.900-.1.900 2.700 2.300 1.700-.9 2.700.9 2.700-2.300 1.700-.9 2.700-2.900-.1L12 22.200l-2.300-1.700-2.900.1-.9-2.700-2.300-1.700.9-2.700-.9-2.700 2.300-1.700.9-2.700 2.900.1z"/><path d="M8.300 12.200l2.500 2.400 4.900-5" fill="none" stroke="#fff" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round"/></svg>Atendimento em Nova Lima – MG</span>
     <span class="hx__tag hx__tag--b"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1.800l2.300 1.700 2.900-.1.900 2.700 2.300 1.700-.9 2.700.9 2.700-2.300 1.700-.9 2.700-2.900-.1L12 22.200l-2.300-1.700-2.900.1-.9-2.700-2.300-1.700.9-2.700-.9-2.700 2.300-1.700.9-2.700 2.900.1z"/><path d="M8.300 12.200l2.500 2.400 4.900-5" fill="none" stroke="#fff" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round"/></svg>Depilação a laser Hakon 4D</span>
     <span class="hx__tag hx__tag--c"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1.800l2.300 1.700 2.900-.1.900 2.700 2.300 1.700-.9 2.700.9 2.700-2.300 1.700-.9 2.700-2.900-.1L12 22.200l-2.300-1.700-2.900.1-.9-2.700-2.300-1.700.9-2.700-.9-2.700 2.300-1.700.9-2.700 2.900.1z"/><path d="M8.300 12.200l2.500 2.400 4.900-5" fill="none" stroke="#fff" stroke-width="1.900" stroke-linecap="round" stroke-linejoin="round"/></svg>Protocolos personalizados</span>
-    <svg class="hx__selo" viewBox="0 0 120 120" aria-hidden="true"><defs><path id="hxR" d="M60 60m-45 0a45 45 0 1 1 90 0a45 45 0 1 1-90 0"/></defs><g><text><textPath href="#hxR" textLength="280">CLÍNIC LUANA BARBALHO • ESTÉTICA REGENERATIVA • </textPath></text></g><circle cx="60" cy="60" r="24" fill="none" stroke="#6c78ab" stroke-width="1.200"/><text x="60" y="68.500" text-anchor="middle" class="hx__lb">LB</text></svg>
+    <span class="hx__selo hx__selo--logo" aria-hidden="true"><img class="hx__selo-anel" src="img/logo-anel.webp" alt=""><img src="img/logo-mono.webp" alt=""></span>
   </div>
   <div class="hx__inner">
     <div class="hx__texto">
