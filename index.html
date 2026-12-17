@@ -1461,7 +1461,20 @@
   .hx__selo g text{fill:var(--nv)}
   .hx__selo circle{stroke:var(--lv2)}
   .hx__lb{fill:var(--lv3)}
-  @media (max-width:860px){ .hk.hx{background:#f1f1f5} }
+  @media (max-width:860px){ .hk.hx{background:#e7e9f1} }
+
+  /* aba central no pe da hero */
+  .hx__aba{position:absolute;left:50%;bottom:-1px;width:240px;height:52px;transform:translateX(-50%);z-index:4;display:block;color:var(--nv,#1f2747)}
+  .hx__aba>svg{position:absolute;inset:0;width:100%;height:100%;fill:var(--aba)}
+  .hx__aba i{position:absolute;left:50%;top:15px;width:30px;height:30px;margin-left:-15px;display:grid;place-items:center;transition:transform .3s}
+  .hx__aba i svg{width:26px;height:26px}
+  .hx__aba:hover i{transform:translateY(3px)}
+  @media (prefers-reduced-motion:no-preference){.hx__aba i{animation:hxdesce 2.400s ease-in-out infinite}}
+  @keyframes hxdesce{0%,100%{transform:translateY(0)}50%{transform:translateY(4px)}}
+  .hx{--aba:#eff1f8}
+  .vc>.vc__rola{display:none}
+  .vc{padding-top:70px}
+  @media (max-width:860px){.hx__aba{width:200px;height:44px}.hx__aba i{top:12px}}
 </style>
 </head>
 <body>
@@ -1492,8 +1505,7 @@
       <a class="hx__prova" href="#depoimentos"><span class="hx__caras"><img src="img/clientes/thaynara.webp" alt="" width="240" height="240"><img src="img/clientes/vitoria.webp" alt="" width="240" height="240"><span>C</span></span>Nota 4,8 em 73 avaliações no Google<span class="hx__est" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.800l2.850 5.900 6.450.9-4.700 4.500 1.150 6.400L12 17.400l-5.750 3.100 1.150-6.400-4.700-4.500 6.450-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.800l2.850 5.900 6.450.9-4.700 4.500 1.150 6.400L12 17.400l-5.750 3.100 1.150-6.400-4.700-4.500 6.450-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.800l2.850 5.900 6.450.9-4.700 4.500 1.150 6.400L12 17.400l-5.750 3.100 1.150-6.400-4.700-4.500 6.450-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.800l2.850 5.900 6.450.9-4.700 4.500 1.150 6.400L12 17.400l-5.750 3.100 1.150-6.400-4.700-4.500 6.450-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.800l2.850 5.900 6.450.9-4.700 4.500 1.150 6.400L12 17.400l-5.750 3.100 1.150-6.400-4.700-4.500 6.450-.9z"/></svg></span></a>
     </div>
   </div>
-  <svg class="hk__canto" viewBox="0 0 428 86" aria-hidden="true"><path d="M0 86V20Q0 0 20 0H284Q300 0 312 9L398 76Q411 86 428 86Z"/></svg>
-  <svg class="hk__canto hk__canto--d" viewBox="0 0 428 86" aria-hidden="true"><path d="M0 86V20Q0 0 20 0H284Q300 0 312 9L398 76Q411 86 428 86Z"/></svg>
+  <a class="hx__aba" href="#cuidado" aria-label="Rolar para a próxima seção"><svg viewBox="0 0 240 52" preserveAspectRatio="none" aria-hidden="true"><path d="M0 52C34 52 46 46 60 30 78 9 92 2 120 2s42 7 60 28c14 16 26 22 60 22z"/></svg><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round"><path d="M6.500 9.500 12 15l5.500-5.500"/></svg></i></a>
 </section>
 
 
