@@ -375,6 +375,50 @@
     .pr__prova{margin:20px auto 0;justify-content:center}
   }
   .pr~.cl{background:linear-gradient(180deg,#fff 0%,#f1f2f6 100%)}
+
+/* ===== depoimentos (volta, no visual atual) ===== */
+.dp{position:relative;padding:96px 20px 100px;background:linear-gradient(180deg,#f1f2f6 0%,#fff 100%);text-align:center;font-family:'Inter',sans-serif}
+.dp__head{max-width:640px;margin:0 auto 46px}
+.dp .pf__titulo{max-width:560px}
+.dp .pf__titulo b{display:block;font-weight:700;color:var(--rs)}
+.dp .pf__sub{margin-bottom:0}
+.dp__caixa{position:relative;max-width:min(1160px,88vw);margin:0 auto}
+.dp__trilho{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:6px 2px 44px;margin-bottom:-34px;outline-offset:6px}
+.dp__trilho::-webkit-scrollbar{display:none}
+.dp__card{flex:0 0 calc((100% - 36px)/3);box-sizing:border-box;scroll-snap-align:center;text-align:left;background:#fff;border:1px solid #eee7ea;border-radius:14px;padding:30px 28px 32px;box-shadow:0 18px 36px -26px rgba(58,39,48,.5)}
+.dp__topo{display:flex;align-items:center;gap:14px;margin-bottom:16px}
+.dp__topo>div{flex:1;min-width:0}
+.dp__topo img,.dp__ini{flex:none;width:56px;height:56px;border-radius:50%;object-fit:cover}
+.dp__ini{display:grid;place-items:center;background:linear-gradient(135deg,var(--rs3),var(--rs2));color:#fff;font-weight:500;font-size:24px}
+.dp__topo b{display:block;font-size:16.5px;font-weight:600;color:var(--tx);line-height:1.25}
+.dp__topo small{font-size:14px;color:#6b5d64}
+.dp__g{flex:none;width:24px;height:24px;align-self:flex-start}
+.dp__est{display:inline-flex;gap:2px;color:#f5b400}
+.dp__est svg{width:20px;height:20px;display:block}
+.dp__card p{margin:12px 0 0;font-size:15px;line-height:1.6;color:#4a3d44}
+.dp__seta{position:absolute;z-index:1;top:calc(50% - 4px);left:-22px;width:44px;height:44px;margin-top:-22px;border-radius:50%;border:1.3px solid var(--rs3);background:#fff;color:var(--rs2);display:none;place-items:center;cursor:pointer;box-shadow:0 8px 20px -12px rgba(58,39,48,.5)}
+.dp__seta:hover{background:var(--rs);color:#fff;border-color:var(--rs)}
+.dp__seta svg{width:20px;height:20px}
+.dp__seta--d{left:auto;right:-22px}
+.dp--rola .dp__seta{display:grid}
+.dp__pontos{position:relative;z-index:1;display:none;justify-content:center;gap:2px;margin-top:10px}
+.dp--rola .dp__pontos{display:flex}
+.dp__pontos button{width:24px;height:24px;padding:0;border:0;background:none;cursor:pointer;display:grid;place-items:center}
+.dp__pontos button::before{content:"";width:10px;height:10px;border-radius:9px;background:var(--rs3);transition:width .25s,background .25s}
+.dp__pontos button.on::before{width:26px;background:var(--rs)}
+.dp__acao{position:relative;z-index:1;margin-top:40px}
+.dp__prova{justify-content:center;margin:22px auto 0}
+@media (max-width:1100px){.dp__card{flex-basis:calc((100% - 18px)/2)}}
+@media (max-width:860px){
+  .dp{padding:64px 0 70px}
+  .dp__head{margin-bottom:30px;padding:0 20px}
+  .dp .pf__titulo{font-size:clamp(28px,8.4vw,36px)}
+  .dp__caixa{max-width:none}
+  .dp__trilho{padding:6px 24px 44px;margin-bottom:-32px;gap:14px;scroll-padding:0 24px}
+  .dp__card{flex-basis:min(100%,420px);padding:24px 22px 26px}
+  .dp__seta{display:none!important}
+  .dp__acao{margin-top:30px;padding:0 20px}
+}
 </style>
 </head>
 <body>
@@ -460,6 +504,39 @@
 </section>
 
 <!-- ===== PERGUNTAS FREQUENTES ===== -->
+<section class="dp" id="depoimentos">
+  <div class="dp__head">
+    <p class="pf__kicker">Depoimentos</p>
+    <h2 class="pf__titulo">Veja a experiência de quem já <b>passou pelo tratamento</b></h2>
+    <p class="pf__sub">Avaliações publicadas no Google por clientes atendidas pela Luana.</p>
+  </div>
+  <div class="dp__caixa">
+    <div class="dp__trilho" tabindex="0" aria-label="Depoimentos de clientes">
+      <article class="dp__card">
+        <div class="dp__topo"><img src="img/clientes/thaynara.webp" alt="Thaynara Dantas Soares" width="240" height="240" loading="lazy"><div><b>Thaynara Dantas Soares</b><small>Avaliação no Google</small></div><svg class="dp__g" viewBox="0 0 48 48" role="img" aria-label="Google"><path fill="#EA4335" d="M24 9.500c3.540 0 6.710 1.220 9.210 3.600l6.850-6.850C35.900 2.380 30.470 0 24 0 14.620 0 6.510 5.380 2.560 13.220l7.980 6.190C12.430 13.720 17.740 9.500 24 9.500z"/><path fill="#4285F4" d="M46.980 24.550c0-1.570-.15-3.090-.38-4.550H24v9.020h12.940c-.58 2.960-2.260 5.480-4.780 7.180l7.730 6c4.510-4.180 7.090-10.360 7.090-17.650z"/><path fill="#FBBC05" d="M10.530 28.590c-.48-1.450-.76-2.990-.76-4.590s.27-3.140.76-4.590l-7.980-6.190C.92 16.460 0 20.120 0 24c0 3.880.92 7.540 2.560 10.780l7.970-6.190z"/><path fill="#34A853" d="M24 48c6.480 0 11.930-2.130 15.890-5.810l-7.730-6c-2.150 1.450-4.920 2.300-8.160 2.300-6.260 0-11.570-4.220-13.470-9.910l-7.980 6.190C6.510 42.620 14.620 48 24 48z"/></svg></div>
+        <span class="dp__est" role="img" aria-label="5 de 5 estrelas"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.800l2.850 5.900 6.450.9-4.700 4.500 1.150 6.400L12 17.400l-5.750 3.100 1.150-6.400-4.700-4.500 6.450-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.800l2.850 5.900 6.450.9-4.700 4.500 1.150 6.400L12 17.400l-5.750 3.100 1.150-6.400-4.700-4.500 6.450-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.800l2.850 5.900 6.450.9-4.700 4.500 1.150 6.400L12 17.400l-5.750 3.100 1.150-6.400-4.700-4.500 6.450-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.800l2.850 5.900 6.450.9-4.700 4.500 1.150 6.400L12 17.400l-5.750 3.100 1.150-6.400-4.700-4.500 6.450-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.800l2.850 5.900 6.450.9-4.700 4.500 1.150 6.400L12 17.400l-5.750 3.100 1.150-6.400-4.700-4.500 6.450-.9z"/></svg></span>
+        <p>Eu sou cliente da Dra. Luana há alguns anos, ela é um amor, super atenciosa e uma profissional brilhante. […] Indico muito, você não vai se arrepender de passar por ela.</p>
+      </article>
+      <article class="dp__card">
+        <div class="dp__topo"><img src="img/clientes/vitoria.webp" alt="Vitória Alves" width="240" height="240" loading="lazy"><div><b>Vitória Alves</b><small>Avaliação no Google</small></div><svg class="dp__g" viewBox="0 0 48 48" role="img" aria-label="Google"><path fill="#EA4335" d="M24 9.500c3.540 0 6.710 1.220 9.210 3.600l6.850-6.850C35.900 2.380 30.470 0 24 0 14.620 0 6.510 5.380 2.560 13.220l7.980 6.190C12.430 13.720 17.740 9.500 24 9.500z"/><path fill="#4285F4" d="M46.980 24.550c0-1.570-.15-3.090-.38-4.550H24v9.020h12.940c-.58 2.960-2.260 5.480-4.780 7.180l7.730 6c4.510-4.180 7.090-10.360 7.090-17.650z"/><path fill="#FBBC05" d="M10.530 28.590c-.48-1.450-.76-2.990-.76-4.590s.27-3.140.76-4.590l-7.980-6.190C.92 16.460 0 20.120 0 24c0 3.880.92 7.540 2.560 10.780l7.970-6.190z"/><path fill="#34A853" d="M24 48c6.480 0 11.930-2.130 15.890-5.810l-7.730-6c-2.150 1.450-4.920 2.300-8.160 2.300-6.260 0-11.570-4.220-13.470-9.910l-7.980 6.190C6.510 42.620 14.620 48 24 48z"/></svg></div>
+        <span class="dp__est" role="img" aria-label="5 de 5 estrelas"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.800l2.850 5.900 6.450.9-4.700 4.500 1.150 6.400L12 17.400l-5.750 3.100 1.150-6.400-4.700-4.500 6.450-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.800l2.850 5.900 6.450.9-4.700 4.500 1.150 6.400L12 17.400l-5.750 3.100 1.150-6.400-4.700-4.500 6.450-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.800l2.850 5.900 6.450.9-4.700 4.500 1.150 6.400L12 17.400l-5.750 3.100 1.150-6.400-4.700-4.500 6.450-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.800l2.850 5.900 6.450.9-4.700 4.500 1.150 6.400L12 17.400l-5.750 3.100 1.150-6.400-4.700-4.500 6.450-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.800l2.850 5.900 6.450.9-4.700 4.500 1.150 6.400L12 17.400l-5.750 3.100 1.150-6.400-4.700-4.500 6.450-.9z"/></svg></span>
+        <p>[…] Um espaço leve, agradável e acolhedor, onde a gente se sente bem desde a chegada. Quero destacar também a Luana, que é uma profissional excelente, extremamente atenciosa, cuidadosa e dedicada. […]</p>
+      </article>
+      <article class="dp__card">
+        <div class="dp__topo"><span class="dp__ini" aria-hidden="true">C</span><div><b>Carla Costa</b><small>Avaliação no Google</small></div><svg class="dp__g" viewBox="0 0 48 48" role="img" aria-label="Google"><path fill="#EA4335" d="M24 9.500c3.540 0 6.710 1.220 9.210 3.600l6.850-6.850C35.900 2.380 30.470 0 24 0 14.620 0 6.510 5.380 2.560 13.220l7.980 6.190C12.430 13.720 17.740 9.500 24 9.500z"/><path fill="#4285F4" d="M46.980 24.550c0-1.570-.15-3.090-.38-4.550H24v9.020h12.940c-.58 2.960-2.260 5.480-4.780 7.180l7.730 6c4.510-4.180 7.090-10.360 7.090-17.650z"/><path fill="#FBBC05" d="M10.530 28.590c-.48-1.450-.76-2.990-.76-4.590s.27-3.140.76-4.590l-7.980-6.190C.92 16.460 0 20.120 0 24c0 3.880.92 7.540 2.560 10.780l7.970-6.190z"/><path fill="#34A853" d="M24 48c6.480 0 11.930-2.130 15.890-5.810l-7.730-6c-2.150 1.450-4.920 2.300-8.160 2.300-6.260 0-11.570-4.220-13.470-9.910l-7.980 6.190C6.510 42.620 14.620 48 24 48z"/></svg></div>
+        <span class="dp__est" role="img" aria-label="5 de 5 estrelas"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.800l2.850 5.900 6.450.9-4.700 4.500 1.150 6.400L12 17.400l-5.750 3.100 1.150-6.400-4.700-4.500 6.450-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.800l2.850 5.900 6.450.9-4.700 4.500 1.150 6.400L12 17.400l-5.750 3.100 1.150-6.400-4.700-4.500 6.450-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.800l2.850 5.900 6.450.9-4.700 4.500 1.150 6.400L12 17.400l-5.750 3.100 1.150-6.400-4.700-4.500 6.450-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.800l2.850 5.900 6.450.9-4.700 4.500 1.150 6.400L12 17.400l-5.750 3.100 1.150-6.400-4.700-4.500 6.450-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.800l2.850 5.900 6.450.9-4.700 4.500 1.150 6.400L12 17.400l-5.750 3.100 1.150-6.400-4.700-4.500 6.450-.9z"/></svg></span>
+        <p>Excelente profissional, altamente capacitada, dedicada, trabalha com produtos de altíssima qualidade! […] Luana é apaixonada com o que faz […]. Outros procedimentos oferecidos pela clínica, são perfeitos!</p>
+      </article>
+    </div>
+    <button class="dp__seta" data-d="-1" aria-label="Depoimento anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <button class="dp__seta dp__seta--d" data-d="1" aria-label="Próximo depoimento"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
+  </div>
+  <div class="dp__pontos"></div>
+  <div class="dp__acao">
+    <a class="hx__cta" href="https://wa.me/message/PEHUWJUQMLFNI1" target="_blank" rel="noopener">Quero viver essa experiência <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></i></a>
+    <a class="hx__prova dp__prova" href="https://www.google.com/maps/search/?api=1&amp;query=Lac+Cosmetics+Nova+Lima&amp;query_place_id=ChIJU2xvuzO7pgARJuiHX0Ru--Y" target="_blank" rel="noopener"><span class="hx__caras"><img src="img/clientes/thaynara.webp" alt="" width="72" height="72"><img src="img/clientes/vitoria.webp" alt="" width="72" height="72"><span>C</span></span>Nota 4,8 em 73 avaliações no Google<span class="hx__est" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.800l2.850 5.900 6.450.9-4.700 4.500 1.150 6.400L12 17.400l-5.750 3.100 1.150-6.400-4.700-4.500 6.450-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.800l2.850 5.900 6.450.9-4.700 4.500 1.150 6.400L12 17.400l-5.750 3.100 1.150-6.400-4.700-4.500 6.450-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.800l2.850 5.900 6.450.9-4.700 4.500 1.150 6.400L12 17.400l-5.750 3.100 1.150-6.400-4.700-4.500 6.450-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.800l2.850 5.900 6.450.9-4.700 4.500 1.150 6.400L12 17.400l-5.750 3.100 1.150-6.400-4.700-4.500 6.450-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.800l2.850 5.900 6.450.9-4.700 4.500 1.150 6.400L12 17.400l-5.750 3.100 1.150-6.400-4.700-4.500 6.450-.9z"/></svg></span></a>
+  </div>
+</section>
 <section class="pf" id="perguntas">
   <div class="pf__wrap">
     <p class="pf__kicker">Perguntas frequentes</p>
@@ -511,5 +588,25 @@
 
 
 
+<script>
+(()=>{
+  const s=document.querySelector('.dp'),t=s.querySelector('.dp__trilho'),c=[...t.children],p=s.querySelector('.dp__pontos');
+  const calmo=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  const pos=e=>e.offsetLeft-t.offsetLeft+e.offsetWidth/2-t.clientWidth/2,max=()=>t.scrollWidth-t.clientWidth;
+  const alvo=i=>Math.max(0,Math.min(max(),pos(c[i])));
+  let paradas=[];
+  const atual=()=>paradas.reduce((m,x,i)=>Math.abs(x-t.scrollLeft)<Math.abs(paradas[m]-t.scrollLeft)?i:m,0);
+  const marca=()=>{const a=atual();[...p.children].forEach((b,i)=>b.className=i===a?'on':'')};
+  const ir=i=>t.scrollTo({left:paradas[(i+paradas.length)%paradas.length],behavior:calmo?'auto':'smooth'});
+  const monta=()=>{
+    paradas=c.map((e,i)=>alvo(i)).filter((x,i,l)=>!i||x-l[i-1]>4);
+    s.classList.toggle('dp--rola',max()>4);
+    p.innerHTML=paradas.map((x,i)=>'<button aria-label="Ir para o depoimento '+(i+1)+'"></button>').join('');
+    [...p.children].forEach((b,i)=>b.onclick=()=>ir(i));marca();
+  };
+  s.querySelectorAll('.dp__seta').forEach(b=>b.onclick=()=>ir(atual()+ +b.dataset.d));
+  t.addEventListener('scroll',marca,{passive:true});addEventListener('resize',monta);addEventListener('load',monta);monta();
+})();
+</script>
 </body>
 </html>
