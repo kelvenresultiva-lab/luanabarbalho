@@ -65,45 +65,13 @@
   @media (max-width:560px){  h1{font-size:30px!important}
 }
   @keyframes localRun{to{transform:translateX(calc(-50% - 7px))}}
-  .rodape{position:relative;isolation:isolate;margin-top:-70px;padding:110px 24px 34px;color:#303547}
-  .rodape::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,#f6f7fa 0%,#e7e9f2 100%);clip-path:polygon(0 70px,calc(50% - 300px) 70px,calc(50% - 230px) 0,calc(50% + 230px) 0,calc(50% + 300px) 70px,100% 70px,100% 100%,0 100%)}
-  .rodape__badge{position:absolute;left:50%;top:-58px;transform:translateX(-50%);width:120px;height:120px;border-radius:50%;z-index:2;
-    background:radial-gradient(circle,#373c51 0%,#252836 100%);border:2px solid #384477;display:grid;place-items:center;color:#d0d4e5}
-  .rodape__badge svg{position:absolute;inset:0;width:100%;height:100%}
-  .rodape__badge text{font-size:7.6px;letter-spacing:0;fill:#d0d4e5;font-family:'Inter',sans-serif}
-  .rodape__badge span{width:50px;height:50px;border-radius:50%;border:1.5px solid var(--btn);display:grid;place-items:center;font-family:'Josefin Sans',sans-serif;font-weight:200;font-size:22px;color:#fff}
-  .rodape__inner{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:1.1fr 1.3fr 1fr;gap:50px;align-items:start}
-  .rodape__brand{text-align:center;justify-items:center}
-  .rodape__brand strong{display:block;margin-top:12px;font-family:var(--serif);font-weight:500;font-size:26px;letter-spacing:1px;text-transform:uppercase;color:var(--btn)}
-  .rodape__brand small{display:block;margin-top:4px;font-size:10px;letter-spacing:2.6px;text-transform:uppercase;color:#4d5ea3}
-  .rodape__brand p{margin:18px 0 0;font-size:13.5px;line-height:1.6;color:#32374a;text-align:left}
-  .rodape h4{margin:0 0 16px;font-size:16px;font-weight:500;color:#242734}
-  .rodape ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:14px}
-  .rodape li{display:flex;gap:12px;font-size:14px;line-height:1.5;color:#32374a}
-  .rodape li svg{flex:none;width:20px;height:20px;color:var(--btn-h);margin-top:1px}
-  .rodape li a{color:inherit;text-decoration:none}
-  .rodape__ig{display:inline-flex;align-items:center;gap:10px;font-size:14px;color:#32374a;text-decoration:none}
-  .rodape__ig svg{width:26px;height:26px;padding:4px;border-radius:6px;background:var(--btn);color:#fff}
-  .rodape__wa{display:inline-flex;align-items:center;gap:16px;margin-top:26px;height:54px;padding:0 8px 0 24px;border-radius:8px;text-decoration:none;
-    background:linear-gradient(180deg,#2fae55 0%,#1f8a3f 100%);color:#fff;font-size:13px;font-weight:500;letter-spacing:.4px;text-transform:uppercase}
-  .rodape__wa i{width:38px;height:38px;border-radius:50%;background:#fff;color:#1f8a3f;display:grid;place-items:center}
-  .rodape__wa i svg{width:19px;height:19px}
-  .rodape__bottom{max-width:1100px;margin:46px auto 0;padding-top:22px;border-top:1px solid #c9cdde;font-size:12px;letter-spacing:.4px;color:#414760;text-transform:uppercase}
-  @media (max-width:860px){  .rodape::before{clip-path:polygon(0 70px,calc(50% - 130px) 70px,calc(50% - 80px) 0,calc(50% + 80px) 0,calc(50% + 130px) 70px,100% 70px,100% 100%,0 100%)}
-  .rodape__inner{grid-template-columns:1fr;gap:36px}
-  .rodape__col{text-align:center}
-  .rodape__brand p{text-align:center}
-  .rodape li{justify-content:center;text-align:left}
-  .rodape__bottom{text-align:center;line-height:1.7}
+  .atd__seal{background:var(--btn)!important;border-color:#7b89c1!important}
+  .atd__seal span{border-color:#fff!important}
+  @media (max-width:700px){  .atd__cta,.faq__cta,.local__cta{height:46px!important;font-size:11px!important;padding:0 6px 0 18px!important;gap:10px!important}
+  .atd__cta i,.faq__cta i,.local__cta i{width:34px!important;height:34px!important}
+  .atd__cta i svg,.faq__cta i svg,.local__cta i svg{width:16px!important;height:16px!important}
 }
-  .atd__seal,.rodape__badge{background:var(--btn)!important;border-color:#7b89c1!important}
-  .atd__seal span,.rodape__badge span{border-color:#fff!important}
-  .rodape__badge text{fill:#fff!important}
-  @media (max-width:700px){  .atd__cta,.faq__cta,.local__cta,.rodape__wa{height:46px!important;font-size:11px!important;padding:0 6px 0 18px!important;gap:10px!important}
-  .atd__cta i,.faq__cta i,.local__cta i,.rodape__wa i{width:34px!important;height:34px!important}
-  .atd__cta i svg,.faq__cta i svg,.local__cta i svg,.rodape__wa i svg{width:16px!important;height:16px!important}
-}
-  .sobre p,.reg p,.proc__desc,.resultados__head p,.atd__txt p,.local__head p,.faq__item p,.rodape p,.rodape li{font-family:'Inter',sans-serif}
+  .sobre p,.reg p,.proc__desc,.resultados__head p,.atd__txt p,.local__head p,.faq__item p{font-family:'Inter',sans-serif}
   @keyframes dep2Mov{to{transform:translateX(calc(-50% - 9px))}}
   .hk{position:relative;overflow:hidden;background:#e8eaf1;font-family:'Inter',sans-serif;height:clamp(660px,100vh,900px)}
   .hk h1{font-family:'Inter',sans-serif!important;font-weight:400!important;text-transform:none!important;white-space:normal!important;letter-spacing:-.9px!important;font-size:clamp(28px,min(2.5vw,4.8vh),38px)!important;line-height:1.18!important;color:#18191e!important;margin:0!important;text-align:left}
@@ -227,12 +195,8 @@
   .hx__cta{padding:16px 20px 16px 26px;font-size:clamp(14px,4.1vw,16px);white-space:nowrap}
 }
   .hx{--aba:#f6f7fa}
-  .hx~.rodape{margin-top:0;padding-top:64px}
-  .hx~.rodape::before{clip-path:none}
-  .hx~.rodape .rodape__badge{display:none}
   .hx__logo{width:clamp(84px,6.4vw,118px);height:auto;flex:none;margin:-8px 0 -8px -8px}
   .hx__marca{gap:6px}
-  .rodape__logoimg{display:block;width:120px;height:auto;margin:0 auto 4px}
   @media (max-width:860px){  .hx__logo{width:84px}
 }
   .hx__selo--logo{display:block;width:clamp(110px,8.4vw,150px)}
@@ -251,11 +215,6 @@
   .hx__est{color:var(--rs)!important}
   .hx__caras>span{background:var(--rs)!important;color:#fff!important}
   .hx__aba{color:var(--rs)}
-  .rodape__brand strong{color:var(--rs)}
-  .rodape__brand small{color:var(--rs2)}
-  .rodape li svg{color:var(--rs)}
-  .rodape__ig svg{background:var(--rs)}
-  .rodape__bottom{border-top-color:#e0c6ce}
   .hx__kicker::before{content:none!important;display:none!important}
   @media (max-width:860px){  .hx__selo--logo,.hx__logo{display:none}
 }
@@ -433,16 +392,17 @@
   .tg__seta{display:none}
   .tg__pontos{margin-top:22px}
 }
-.tg~.cl{background:linear-gradient(180deg,#fff 0%,#f1f2f6 100%)}
-/* carrossel com a tipografia do site */
-.tg__kicker{margin:0 0 18px;font-size:13px;font-weight:600;letter-spacing:2.2px;text-transform:uppercase;color:var(--rs2)}
-.tg__titulo{margin:0 0 22px;font:300 clamp(34px,3.3vw,54px)/1.04 Inter,sans-serif;letter-spacing:-.045em;text-transform:none;color:var(--tx)}
-.tg__titulo b{font-weight:700;color:var(--rs);letter-spacing:-.05em}
-.tg__txt{font-size:16px;line-height:1.6;color:#4a3d44}
-@media (max-width:860px){.tg__kicker{margin-bottom:14px;font-size:11.5px}.tg__titulo{font-size:clamp(32px,9.6vw,44px);letter-spacing:-.045em}.tg__titulo b{display:block}.tg__txt{font-size:15px}}
-/* mobile centralizado: carrossel e nossa clinica */
-@media (max-width:860px){
-  .tg__head{text-align:center}
+  .tg~.cl{background:linear-gradient(180deg,#fff 0%,#f1f2f6 100%)}
+  .tg__kicker{margin:0 0 18px;font-size:13px;font-weight:600;letter-spacing:2.2px;text-transform:uppercase;color:var(--rs2)}
+  .tg__titulo{margin:0 0 22px;font:300 clamp(34px,3.3vw,54px)/1.04 Inter,sans-serif;letter-spacing:-.045em;text-transform:none;color:var(--tx)}
+  .tg__titulo b{font-weight:700;color:var(--rs);letter-spacing:-.05em}
+  .tg__txt{font-size:16px;line-height:1.6;color:#4a3d44}
+  @media (max-width:860px){  .tg__kicker{margin-bottom:14px;font-size:11.5px}
+  .tg__titulo{font-size:clamp(32px,9.6vw,44px);letter-spacing:-.045em}
+  .tg__titulo b{display:block}
+  .tg__txt{font-size:15px}
+}
+  @media (max-width:860px){  .tg__head{text-align:center}
   .tg__txt{margin:0 auto;max-width:420px}
   .cl__grade{grid-template-columns:minmax(0,1fr)!important;column-gap:0!important}
   .cl__grade>*{grid-column:1/-1!important;width:auto!important}
@@ -454,9 +414,7 @@
   .cl__info .hx__cta{margin-left:auto;margin-right:auto}
   .cl__prova{justify-content:center;margin-left:auto;margin-right:auto}
 }
-/* mobile: titulos padronizados (mesmo tamanho, mesma estrutura, quebra equilibrada) */
-@media (max-width:860px){
-  .tg__titulo,.cl__titulo,.pf__titulo,.dp .pf__titulo{font-size:clamp(27px,8.3vw,34px);line-height:1.08;letter-spacing:-.045em;text-wrap:balance;margin-left:auto;margin-right:auto;max-width:none}
+  @media (max-width:860px){  .tg__titulo,.cl__titulo,.pf__titulo,.dp .pf__titulo{font-size:clamp(27px,8.3vw,34px);line-height:1.08;letter-spacing:-.045em;text-wrap:balance;margin-left:auto;margin-right:auto;max-width:none}
   .tg__titulo b,.cl__titulo b,.pf__titulo b,.dp .pf__titulo b{display:block;letter-spacing:-.05em;text-wrap:balance}
   .tg__titulo,.cl__titulo,.dp .pf__titulo,.pf .pf__titulo{margin-bottom:18px}
   .tg__kicker,.cl__kicker,.pf__kicker{margin:0 0 14px;font-size:11.5px;letter-spacing:2.2px}
@@ -467,21 +425,15 @@
   .pf__fecho{text-wrap:balance}
   .pf__fecho b{display:block;text-wrap:balance}
 }
-/* mobile: "estetica regenerativa" numa linha so */
-@media (max-width:860px){
-  .hk.hx h1{font-size:clamp(24px,8.9vw,42px)!important}
+  @media (max-width:860px){  .hk.hx h1{font-size:clamp(24px,8.9vw,42px)!important}
   .hk.hx h1 b{display:block;white-space:nowrap}
 }
-/* depoimentos: "de quem ja passou" na mesma linha no mobile */
-.dp__br{display:none}
-@media (max-width:860px){
-  .dp .pf__titulo{text-wrap:wrap}
+  .dp__br{display:none}
+  @media (max-width:860px){  .dp .pf__titulo{text-wrap:wrap}
   .dp .pf__titulo b{display:inline}
   .dp__br{display:inline}
 }
-/* desktop: perguntas frequentes maior */
-@media (min-width:861px){
-  .pf .pf__wrap{max-width:880px}
+  @media (min-width:861px){  .pf .pf__wrap{max-width:880px}
   .pf .pf__kicker{margin-bottom:22px;font-size:13.5px;letter-spacing:2.6px}
   .pf .pf__titulo{max-width:760px;margin-bottom:24px;font-size:clamp(40px,3.7vw,60px)}
   .pf .pf__titulo b{display:block}
@@ -499,33 +451,53 @@
   .pf .hx__cta{font-size:17px;padding:22px 34px 22px 38px}
   .pf .pf__prova{font-size:14.5px}
 }
-/* hero mobile: cards menores e simetricos */
-@media (max-width:860px){
-  .hx__tag{font-size:clamp(10px,2.95vw,12.5px);gap:.42em;padding:.5em 1em .5em .6em;letter-spacing:-.005em;background:rgba(255,255,255,.8);box-shadow:0 8px 18px -12px rgba(58,39,48,.45)}
+  @media (max-width:860px){  .hx__tag{font-size:clamp(10px,2.95vw,12.5px);gap:.42em;padding:.5em 1em .5em .6em;letter-spacing:-.005em;background:rgba(255,255,255,.8);box-shadow:0 8px 18px -12px rgba(58,39,48,.45)}
   .hx__tag svg{width:1.2em;height:1.2em}
   .hx__tag--a{left:4.5%;right:auto;top:50%}
   .hx__tag--c{left:auto;right:4.5%;top:59.5%}
   .hx__tag--b{left:4.5%;right:auto;top:69%}
 }
-/* rodape escuro */
-.hx~.rodape{color:#e8dde2}
-.hx~.rodape::before{background:radial-gradient(70% 90% at 15% 0%,#4a2f3a 0%,rgba(74,47,58,0) 60%),linear-gradient(180deg,#33222a 0%,#22161b 100%)}
-.rodape__logoimg{filter:brightness(1.75) saturate(.75)}
-.rodape__brand strong{color:#e6b9c6}
-.rodape__brand small{color:#c9a3b0}
-.rodape__brand p,.rodape li,.rodape__ig{color:#d9cbd1}
-.rodape h4{color:#fff}
-.rodape li a:hover,.rodape__ig:hover{color:#fff}
-.rodape li svg{color:#d999ab}
-.rodape__ig svg{background:var(--rs);color:#fff}
-.rodape__bottom{border-top-color:rgba(255,255,255,.14);color:#b59fa8}
-.rodape__logoimg{width:84px}
-@media (max-width:860px){.rodape__logoimg{width:76px}}
-/* hero mobile: cards todos a esquerda */
-@media (max-width:860px){
-  .hx__tag--a{left:4.5%;right:auto;top:52%}
+  @media (max-width:860px){  .hx__tag--a{left:4.5%;right:auto;top:52%}
   .hx__tag--c{left:4.5%;right:auto;top:60%}
   .hx__tag--b{left:4.5%;right:auto;top:68%}
+}
+
+/* ===== rodape branco profissional ===== */
+.rp{background:#fff;border-top:1px solid #efe7ea;padding:72px 24px 0;font-family:'Inter',sans-serif;color:#4a3d44}
+.rp__in{max-width:1160px;margin:0 auto;display:grid;grid-template-columns:1.4fr .85fr 1.4fr .85fr;gap:48px;padding-bottom:56px}
+.rp__logo{display:inline-flex;align-items:center;gap:14px;text-decoration:none}
+.rp__logo img{width:40px;height:auto;flex:none}
+.rp__logo span{display:flex;flex-direction:column}
+.rp__logo b{font-size:22px;font-weight:300;letter-spacing:-.03em;color:var(--tx);line-height:1.1}
+.rp__logo b strong{font-weight:700;color:var(--rs)}
+.rp__logo small{margin-top:3px;font-size:10.5px;font-weight:500;letter-spacing:1.6px;text-transform:uppercase;color:#8d7781}
+.rp__marca p{max-width:330px;text-wrap:pretty;margin:20px 0 0;font-size:14.5px;line-height:1.65;color:#6b5d64}
+.rp h4{margin:6px 0 20px;font-size:12px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--tx)}
+.rp ul{list-style:none;margin:0;padding:0;display:grid;gap:13px}
+.rp a{color:inherit;text-decoration:none;transition:color .2s}
+.rp a:hover{color:var(--rs)}
+.rp__nav a,.rp__info li,.rp__ig{font-size:14.5px;line-height:1.5;color:#4a3d44}
+.rp__info li{display:flex;gap:12px;align-items:flex-start}
+.rp__info svg{flex:none;width:18px;height:18px;margin-top:2px;color:var(--rs)}
+.rp__ig{display:inline-flex;align-items:center;gap:12px}
+.rp__ig svg{width:36px;height:36px;padding:8px;box-sizing:border-box;border-radius:50%;border:1px solid #ead9df;color:var(--rs);transition:background .2s,color .2s,border-color .2s}
+.rp__ig:hover svg{background:var(--rs);border-color:var(--rs);color:#fff}
+.rp__base{max-width:1160px;margin:0 auto;display:flex;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;padding:22px 0 26px;border-top:1px solid #efe7ea;font-size:12.5px;color:#8d7781}
+@media (max-width:1024px){
+  .rp__in{grid-template-columns:1fr 1fr;gap:40px 48px}
+}
+@media (max-width:600px){
+  .rp{padding:52px 22px 0;text-align:center}
+  .rp__in{grid-template-columns:1fr;gap:34px;padding-bottom:40px}
+  .rp__logo{flex-direction:column;gap:10px}
+  .rp__logo img{width:44px}
+  .rp__marca p{margin:16px auto 0}
+  .rp h4{margin:0 0 14px}
+  .rp__nav{display:flex!important;flex-wrap:wrap;justify-content:center;gap:8px 18px!important}
+  .rp__info{width:fit-content;margin:0 auto!important;justify-items:start}
+  .rp__base span{text-wrap:balance}
+  .rp__info li{text-align:left}
+  .rp__base{flex-direction:column;align-items:center;text-align:center;gap:4px;padding:18px 0 22px}
 }
 </style>
 </head>
@@ -665,31 +637,36 @@
 
 
 <!-- ===== RODAPÉ ===== -->
-<footer class="rodape" id="contato">
-  <div class="rodape__badge"><svg viewBox="0 0 120 120"><defs><path id="rbc" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/></defs><text><textPath href="#rbc" textLength="272">CLÍNIC LUANA BARBALHO • ESTÉTICA REGENERATIVA •</textPath></text></svg><span>LB</span></div>
-  <div class="rodape__inner">
-    <div class="rodape__col rodape__brand">
-      <img class="rodape__logoimg" src="img/logo-lb.webp" alt="Logo Luana Barbalho, estética facial" width="260" height="260" loading="lazy">
-      <strong>Luana Barbalho</strong>
-      <small>Estética Regenerativa</small>
-      <p>Estética regenerativa para corpo, rosto e cabelo: diástase, emagrecimento, drenagem Musa e depilação a laser Hakon 4D.</p>
+<footer class="rp" id="contato">
+  <div class="rp__in">
+    <div class="rp__marca">
+      <a class="rp__logo" href="#" aria-label="Clínic Luana Barbalho, voltar ao topo"><img src="img/logo-lb-mono.webp" alt="" width="126" height="160" loading="lazy"><span><b>Luana <strong>Barbalho</strong></b><small>Clínic · Estética Regenerativa</small></span></a>
+      <p>Estética regenerativa para corpo, rosto e cabelo, com protocolos personalizados e atendimento com horário marcado em Nova Lima – MG.</p>
     </div>
-    <div class="rodape__col">
-      <h4>Contatos</h4>
-      <ul>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><a href="https://www.google.com/maps/search/?api=1&amp;query=Lac+Cosmetics+Nova+Lima&amp;query_place_id=ChIJU2xvuzO7pgARJuiHX0Ru--Y" target="_blank" rel="noopener">R. Natal, 57 – Jardim Canadá<br>Nova Lima – MG</a></li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M6.500 3.500h3l1.500 4-2 1.500a12 12 0 0 0 6 6l1.500-2 4 1.500v3a2 2 0 0 1-2.200 2A16.500 16.500 0 0 1 4.500 5.700a2 2 0 0 1 2-2.200z"/></svg><a href="tel:+553136659334">(31) 3665-9334</a></li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><a href="https://wa.me/message/PEHUWJUQMLFNI1" target="_blank" rel="noopener">Agendamento pelo WhatsApp</a></li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span>Atendimento com horário marcado</span></li>
+    <nav class="rp__col" aria-label="Seções do site">
+      <h4>Navegação</h4>
+      <ul class="rp__nav">
+        <li><a href="#tratamentos">Tratamentos</a></li>
+        <li><a href="#clinica">Nossa clínica</a></li>
+        <li><a href="#depoimentos">Depoimentos</a></li>
+        <li><a href="#perguntas">Perguntas frequentes</a></li>
+      </ul>
+    </nav>
+    <div class="rp__col">
+      <h4>Contato</h4>
+      <ul class="rp__info">
+        <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><a href="https://www.google.com/maps/search/?api=1&amp;query=Lac+Cosmetics+Nova+Lima&amp;query_place_id=ChIJU2xvuzO7pgARJuiHX0Ru--Y" target="_blank" rel="noopener">R. Natal, 57 – Jardim Canadá<br>Nova Lima – MG</a></li>
+        <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M6.500 3.500h3l1.500 4-2 1.500a12 12 0 0 0 6 6l1.500-2 4 1.500v3a2 2 0 0 1-2.200 2A16.500 16.500 0 0 1 4.500 5.700a2 2 0 0 1 2-2.200z"/></svg><a href="tel:+553136659334">(31) 3665-9334</a></li>
+        <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.8 14.03c-.25.69-1.44 1.32-1.98 1.37-.5.05-1.13.07-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.8-4.18-4.94-4.37-.14-.19-1.18-1.57-1.18-2.99s.75-2.12 1.01-2.41c.27-.29.58-.36.78-.36h.56c.18 0 .42-.07.66.5.25.59.84 2.04.91 2.19.07.15.12.32.02.51-.1.2-.15.32-.29.49-.15.17-.31.39-.44.52-.15.15-.3.31-.13.6.17.29.76 1.25 1.63 2.03 1.12 1 2.07 1.31 2.36 1.46.29.15.46.12.63-.07.17-.2.73-.85.92-1.14.19-.29.39-.24.66-.15.27.1 1.71.81 2 .96.29.15.49.22.56.34.07.12.07.69-.18 1.38z"/></svg><a href="https://wa.me/message/PEHUWJUQMLFNI1" target="_blank" rel="noopener">WhatsApp</a></li>
+        <li><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span>Atendimento com horário marcado</span></li>
       </ul>
     </div>
-    <div class="rodape__col">
+    <div class="rp__col">
       <h4>Redes sociais</h4>
-      <a class="rodape__ig" href="https://www.instagram.com/_laccosmetics/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>@_laccosmetics</a>
-      <a class="rodape__wa" href="https://wa.me/message/PEHUWJUQMLFNI1" target="_blank" rel="noopener"><span>Falar no WhatsApp</span><i><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21c5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.8 14.03c-.25.69-1.44 1.32-1.98 1.37-.5.05-1.13.07-1.82-.11-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.8-4.18-4.94-4.37-.14-.19-1.18-1.57-1.18-2.99s.75-2.12 1.01-2.41c.27-.29.58-.36.78-.36h.56c.18 0 .42-.07.66.5.25.59.84 2.04.91 2.19.07.15.12.32.02.51-.1.2-.15.32-.29.49-.15.17-.31.39-.44.52-.15.15-.3.31-.13.6.17.29.76 1.25 1.63 2.03 1.12 1 2.07 1.31 2.36 1.46.29.15.46.12.63-.07.17-.2.73-.85.92-1.14.19-.29.39-.24.66-.15.27.1 1.71.81 2 .96.29.15.49.22.56.34.07.12.07.69-.18 1.38z"/></svg></i></a>
+      <a class="rp__ig" href="https://www.instagram.com/_laccosmetics/" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><span>@_laccosmetics</span></a>
     </div>
   </div>
-  <div class="rodape__bottom">© 2026 Clínic Luana Barbalho &nbsp;|&nbsp; Estética Regenerativa &nbsp;|&nbsp; Todos os direitos reservados.</div>
+  <div class="rp__base"><span>© 2026 Clínic Luana Barbalho. Todos os direitos reservados.</span><span>Nova Lima – MG</span></div>
 </footer>
 
 
