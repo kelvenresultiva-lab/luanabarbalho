@@ -238,13 +238,12 @@
   .rodape__ig svg{background:var(--rs)}
   .rodape__bottom{border-top-color:#e0c6ce}
   .hx__kicker::before{content:none!important;display:none!important}
-  @media (max-width:860px){.hx__selo--logo,.hx__logo{display:none}}
-  /* marca: só o LB + nome na fonte do título */
+  @media (max-width:860px){  .hx__selo--logo,.hx__logo{display:none}
+}
   .hx__logo{width:auto!important;height:clamp(44px,3.4vw,60px)!important;margin:0!important}
   .hx__marca{gap:14px!important}
   .hx__marca b{font:300 clamp(23px,1.75vw,32px)/1.05 Inter,sans-serif!important;letter-spacing:-.03em!important;text-transform:none!important}
   .hx__marca b strong{font-weight:700;color:var(--rs)}
-  /* ===== nossa clínica ===== */
   .cl{position:relative;background:linear-gradient(180deg,#f6f7fa 0%,#f1f2f6 100%);padding:clamp(56px,6vw,96px) 24px clamp(70px,7vw,110px);font-family:'Inter',sans-serif;color:var(--tx,#3a2730)}
   .cl__grade{max-width:1120px;margin:0 auto;display:grid;grid-template-columns:1fr 1.05fr;grid-template-areas:"texto foto" "mapa info";gap:clamp(24px,2.6vw,40px) clamp(36px,4.5vw,72px);align-items:center}
   .cl__texto{grid-area:texto;align-self:start;padding-top:6px}
@@ -265,20 +264,18 @@
   .cl__info li a{color:inherit;text-decoration:none}
   .cl__info li a:hover{color:var(--rs,#ac5c72)}
   .cl__prova{margin:24px 0 0 18px}
-  @media (max-width:860px){
-    .cl{padding:56px 20px 64px}
-    .cl__grade{grid-template-columns:1fr;grid-template-areas:"texto" "foto" "info" "mapa";gap:34px}
-    .cl__texto{text-align:center}
-    .cl__desc{margin:0 auto}
-    .cl__titulo{font-size:clamp(32px,9.6vw,44px)}
-    .cl__selo{right:-8px;top:-36px;width:92px}
-    .cl__mapa{margin:0}
-    .cl__mapa iframe{height:280px}
-    .cl__info{padding:0;display:flex;flex-direction:column;align-items:center}
-    .cl__info ul{justify-items:start}
-    .cl__prova{margin:22px auto 0;justify-content:center}
-  }
-  /* clínica: blocos mais juntos */
+  @media (max-width:860px){  .cl{padding:56px 20px 64px}
+  .cl__grade{grid-template-columns:1fr;grid-template-areas:"texto" "foto" "info" "mapa";gap:34px}
+  .cl__texto{text-align:center}
+  .cl__desc{margin:0 auto}
+  .cl__titulo{font-size:clamp(32px,9.6vw,44px)}
+  .cl__selo{right:-8px;top:-36px;width:92px}
+  .cl__mapa{margin:0}
+  .cl__mapa iframe{height:280px}
+  .cl__info{padding:0;display:flex;flex-direction:column;align-items:center}
+  .cl__info ul{justify-items:start}
+  .cl__prova{margin:22px auto 0;justify-content:center}
+}
   .cl{padding-top:clamp(48px,5vw,80px)}
   .cl__grade{max-width:1180px;grid-template-columns:1fr 1.08fr;row-gap:0!important;column-gap:clamp(28px,3vw,48px)!important;align-items:start}
   .cl__desc{max-width:470px;font-size:16.5px}
@@ -289,31 +286,27 @@
   .cl__mapa iframe{height:340px}
   .cl__info{padding:118px 0 0 clamp(70px,8vw,130px)}
   .cl__info ul{margin-bottom:28px}
-  @media (max-width:860px){
-    .cl__foto{transform:none}
-    .cl__mapa{margin:0}
-    .cl__info{padding:0}
-    .cl__grade{row-gap:30px!important}
-  }
-  /* clínica no celular, formato do print */
-  @media (max-width:860px){
-    .cl{padding:40px 22px 56px}
-    .cl__grade{grid-template-areas:"texto" "foto" "mapa" "info";row-gap:22px!important}
-    .cl__kicker{margin-bottom:14px;font-size:11.5px}
-    .cl__titulo{margin-bottom:14px}
-    .cl__desc{font-size:15.5px;line-height:1.5}
-    .cl__desc+.cl__desc{display:none}
-    .cl__selo{display:none}
-    .cl__foto>img{aspect-ratio:16/10;border-radius:12px}
-    .cl__mapa{border-radius:12px}
-    .cl__mapa iframe{height:210px}
-    .cl__info{align-items:stretch;padding-top:6px}
-    .cl__info ul{margin-bottom:24px;gap:14px}
-    .cl__info li{font-size:15.5px}
-    .cl .hx__cta{justify-content:center}
-    .cl__prova{margin:20px auto 0}
-  }
-  /* ===== perguntas frequentes ===== */
+  @media (max-width:860px){  .cl__foto{transform:none}
+  .cl__mapa{margin:0}
+  .cl__info{padding:0}
+  .cl__grade{row-gap:30px!important}
+}
+  @media (max-width:860px){  .cl{padding:40px 22px 56px}
+  .cl__grade{grid-template-areas:"texto" "foto" "mapa" "info";row-gap:22px!important}
+  .cl__kicker{margin-bottom:14px;font-size:11.5px}
+  .cl__titulo{margin-bottom:14px}
+  .cl__desc{font-size:15.5px;line-height:1.5}
+  .cl__desc+.cl__desc{display:none}
+  .cl__selo{display:none}
+  .cl__foto>img{aspect-ratio:16/10;border-radius:12px}
+  .cl__mapa{border-radius:12px}
+  .cl__mapa iframe{height:210px}
+  .cl__info{align-items:stretch;padding-top:6px}
+  .cl__info ul{margin-bottom:24px;gap:14px}
+  .cl__info li{font-size:15.5px}
+  .cl .hx__cta{justify-content:center}
+  .cl__prova{margin:20px auto 0}
+}
   .pf{background:#fff;padding:clamp(64px,6vw,100px) 22px clamp(70px,6.5vw,104px);font-family:'Inter',sans-serif;color:var(--tx,#3a2730)}
   .pf__wrap{max-width:640px;margin:0 auto;text-align:center}
   .pf__kicker{margin:0 0 18px;font-size:12px;font-weight:600;letter-spacing:2.2px;text-transform:uppercase;color:var(--rs2,#8a4459)}
@@ -334,83 +327,49 @@
   .pf__fecho{margin:56px -60px 26px;font-size:clamp(19px,1.4vw,22px);letter-spacing:-.02em;color:#2c2025}
   .pf__fecho b{font-weight:700;color:var(--rs,#ac5c72)}
   .pf__prova{justify-content:center;margin:22px auto 0}
-  @media (max-width:860px){
-    .pf{padding:52px 20px 60px}
-    .pf__titulo{font-size:clamp(28px,8.4vw,36px)}
-    .pf__sub{margin-bottom:28px;font-size:15px}
-    .pf__lista{gap:12px}
-    .pf__item summary{padding:17px 18px 17px 18px;font-size:15.5px}
-    .pf__item p{padding:0 18px 18px}
-    .pf__fecho{margin:40px 0 22px;font-size:20px;line-height:1.35}
-    .pf .hx__cta{justify-content:center;width:100%}
-  }
-  /* ===== tratamentos ===== */
-  .pr{background:linear-gradient(180deg,#f6f7fa 0%,#fff 100%);padding:clamp(56px,5vw,84px) 24px clamp(60px,5.5vw,90px);font-family:'Inter',sans-serif;color:var(--tx,#3a2730)}
-  .pr__grade{max-width:1000px;margin:0 auto;display:grid;grid-template-columns:.92fr 1fr;grid-template-areas:"head lista" "acao lista";grid-template-rows:auto 1fr;column-gap:clamp(40px,7vw,120px)}
-  .pr__head{grid-area:head;padding-top:22px}
-  .pr__kicker{margin:0 0 20px;font-size:12px;font-weight:600;letter-spacing:2.2px;text-transform:uppercase;color:var(--rs2,#8a4459)}
-  .pr__titulo{margin:0 0 24px;font:300 clamp(34px,3.1vw,50px)/1.04 'Inter',sans-serif;letter-spacing:-.045em;color:var(--tx,#3a2730);text-transform:none}
-  .pr__titulo b{display:block;font-weight:700;color:var(--rs,#ac5c72);letter-spacing:-.05em}
-  .pr__desc{margin:0;max-width:340px;font-size:15.5px;line-height:1.6;color:#4a3d44}
-  .pr__acao{grid-area:acao;margin-top:40px}
-  .pr__prova{margin:22px 0 0 18px}
-  .pr__lista{grid-area:lista;list-style:none;margin:0;padding:0}
-  .pr__lista li{display:flex;gap:20px;padding:26px 0 28px;border-bottom:1.5px solid var(--rs3,#d6a3b1)}
-  .pr__lista li:first-child{padding-top:6px}
-  .pr__lista li:last-child{border-bottom:0}
-  .pr__lista span{flex:none;width:22px;padding-top:4px;font-size:14px;color:var(--rs,#ac5c72)}
-  .pr__lista h3{margin:0 0 12px;font:600 18px/1.3 'Inter',sans-serif;letter-spacing:-.01em;color:#2c2025;text-transform:none}
-  .pr__lista p{margin:0;max-width:420px;font-size:15px;line-height:1.6;color:#4a3d44}
-  @media (max-width:860px){
-    .pr{padding:44px 22px 54px}
-    .pr__grade{grid-template-columns:1fr;grid-template-areas:"head" "lista" "acao";grid-template-rows:auto}
-    .pr__head{padding:0 0 28px;text-align:center}
-    .pr__kicker{margin-bottom:12px;font-size:11.5px}
-    .pr__titulo{margin-bottom:14px;font-size:clamp(32px,9.4vw,42px)}
-    .pr__desc{margin:0 auto;font-size:15.5px;line-height:1.5}
-    .pr__lista li{gap:16px;padding:20px 0 22px}
-    .pr__lista h3{font-size:17px;margin-bottom:9px}
-    .pr__acao{margin-top:26px;display:flex;flex-direction:column;align-items:stretch}
-    .pr .hx__cta{justify-content:center}
-    .pr__prova{margin:20px auto 0;justify-content:center}
-  }
-  .pr~.cl{background:linear-gradient(180deg,#fff 0%,#f1f2f6 100%)}
-
-/* ===== depoimentos (volta, no visual atual) ===== */
-.dp{position:relative;padding:96px 20px 100px;background:linear-gradient(180deg,#f1f2f6 0%,#fff 100%);text-align:center;font-family:'Inter',sans-serif}
-.dp__head{max-width:640px;margin:0 auto 46px}
-.dp .pf__titulo{max-width:560px}
-.dp .pf__titulo b{display:block;font-weight:700;color:var(--rs)}
-.dp .pf__sub{margin-bottom:0}
-.dp__caixa{position:relative;max-width:min(1160px,88vw);margin:0 auto}
-.dp__trilho{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:6px 2px 44px;margin-bottom:-34px;outline-offset:6px}
-.dp__trilho::-webkit-scrollbar{display:none}
-.dp__card{flex:0 0 calc((100% - 36px)/3);box-sizing:border-box;scroll-snap-align:center;text-align:left;background:#fff;border:1px solid #eee7ea;border-radius:14px;padding:30px 28px 32px;box-shadow:0 18px 36px -26px rgba(58,39,48,.5)}
-.dp__topo{display:flex;align-items:center;gap:14px;margin-bottom:16px}
-.dp__topo>div{flex:1;min-width:0}
-.dp__topo img,.dp__ini{flex:none;width:56px;height:56px;border-radius:50%;object-fit:cover}
-.dp__ini{display:grid;place-items:center;background:linear-gradient(135deg,var(--rs3),var(--rs2));color:#fff;font-weight:500;font-size:24px}
-.dp__topo b{display:block;font-size:16.5px;font-weight:600;color:var(--tx);line-height:1.25}
-.dp__topo small{font-size:14px;color:#6b5d64}
-.dp__g{flex:none;width:24px;height:24px;align-self:flex-start}
-.dp__est{display:inline-flex;gap:2px;color:#f5b400}
-.dp__est svg{width:20px;height:20px;display:block}
-.dp__card p{margin:12px 0 0;font-size:15px;line-height:1.6;color:#4a3d44}
-.dp__seta{position:absolute;z-index:1;top:calc(50% - 4px);left:-22px;width:44px;height:44px;margin-top:-22px;border-radius:50%;border:1.3px solid var(--rs3);background:#fff;color:var(--rs2);display:none;place-items:center;cursor:pointer;box-shadow:0 8px 20px -12px rgba(58,39,48,.5)}
-.dp__seta:hover{background:var(--rs);color:#fff;border-color:var(--rs)}
-.dp__seta svg{width:20px;height:20px}
-.dp__seta--d{left:auto;right:-22px}
-.dp--rola .dp__seta{display:grid}
-.dp__pontos{position:relative;z-index:1;display:none;justify-content:center;gap:2px;margin-top:10px}
-.dp--rola .dp__pontos{display:flex}
-.dp__pontos button{width:24px;height:24px;padding:0;border:0;background:none;cursor:pointer;display:grid;place-items:center}
-.dp__pontos button::before{content:"";width:10px;height:10px;border-radius:9px;background:var(--rs3);transition:width .25s,background .25s}
-.dp__pontos button.on::before{width:26px;background:var(--rs)}
-.dp__acao{position:relative;z-index:1;margin-top:40px}
-.dp__prova{justify-content:center;margin:22px auto 0}
-@media (max-width:1100px){.dp__card{flex-basis:calc((100% - 18px)/2)}}
-@media (max-width:860px){
-  .dp{padding:64px 0 70px}
+  @media (max-width:860px){  .pf{padding:52px 20px 60px}
+  .pf__titulo{font-size:clamp(28px,8.4vw,36px)}
+  .pf__sub{margin-bottom:28px;font-size:15px}
+  .pf__lista{gap:12px}
+  .pf__item summary{padding:17px 18px 17px 18px;font-size:15.5px}
+  .pf__item p{padding:0 18px 18px}
+  .pf__fecho{margin:40px 0 22px;font-size:20px;line-height:1.35}
+  .pf .hx__cta{justify-content:center;width:100%}
+}
+  .dp{position:relative;padding:96px 20px 100px;background:linear-gradient(180deg,#f1f2f6 0%,#fff 100%);text-align:center;font-family:'Inter',sans-serif}
+  .dp__head{max-width:640px;margin:0 auto 46px}
+  .dp .pf__titulo{max-width:560px}
+  .dp .pf__titulo b{display:block;font-weight:700;color:var(--rs)}
+  .dp .pf__sub{margin-bottom:0}
+  .dp__caixa{position:relative;max-width:min(1160px,88vw);margin:0 auto}
+  .dp__trilho{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:6px 2px 44px;margin-bottom:-34px;outline-offset:6px}
+  .dp__trilho::-webkit-scrollbar{display:none}
+  .dp__card{flex:0 0 calc((100% - 36px)/3);box-sizing:border-box;scroll-snap-align:center;text-align:left;background:#fff;border:1px solid #eee7ea;border-radius:14px;padding:30px 28px 32px;box-shadow:0 18px 36px -26px rgba(58,39,48,.5)}
+  .dp__topo{display:flex;align-items:center;gap:14px;margin-bottom:16px}
+  .dp__topo>div{flex:1;min-width:0}
+  .dp__topo img,.dp__ini{flex:none;width:56px;height:56px;border-radius:50%;object-fit:cover}
+  .dp__ini{display:grid;place-items:center;background:linear-gradient(135deg,var(--rs3),var(--rs2));color:#fff;font-weight:500;font-size:24px}
+  .dp__topo b{display:block;font-size:16.5px;font-weight:600;color:var(--tx);line-height:1.25}
+  .dp__topo small{font-size:14px;color:#6b5d64}
+  .dp__g{flex:none;width:24px;height:24px;align-self:flex-start}
+  .dp__est{display:inline-flex;gap:2px;color:#f5b400}
+  .dp__est svg{width:20px;height:20px;display:block}
+  .dp__card p{margin:12px 0 0;font-size:15px;line-height:1.6;color:#4a3d44}
+  .dp__seta{position:absolute;z-index:1;top:calc(50% - 4px);left:-22px;width:44px;height:44px;margin-top:-22px;border-radius:50%;border:1.3px solid var(--rs3);background:#fff;color:var(--rs2);display:none;place-items:center;cursor:pointer;box-shadow:0 8px 20px -12px rgba(58,39,48,.5)}
+  .dp__seta:hover{background:var(--rs);color:#fff;border-color:var(--rs)}
+  .dp__seta svg{width:20px;height:20px}
+  .dp__seta--d{left:auto;right:-22px}
+  .dp--rola .dp__seta{display:grid}
+  .dp__pontos{position:relative;z-index:1;display:none;justify-content:center;gap:2px;margin-top:10px}
+  .dp--rola .dp__pontos{display:flex}
+  .dp__pontos button{width:24px;height:24px;padding:0;border:0;background:none;cursor:pointer;display:grid;place-items:center}
+  .dp__pontos button::before{content:"";width:10px;height:10px;border-radius:9px;background:var(--rs3);transition:width .25s,background .25s}
+  .dp__pontos button.on::before{width:26px;background:var(--rs)}
+  .dp__acao{position:relative;z-index:1;margin-top:40px}
+  .dp__prova{justify-content:center;margin:22px auto 0}
+  @media (max-width:1100px){  .dp__card{flex-basis:calc((100% - 18px)/2)}
+}
+  @media (max-width:860px){  .dp{padding:64px 0 70px}
   .dp__head{margin-bottom:30px;padding:0 20px}
   .dp .pf__titulo{font-size:clamp(28px,8.4vw,36px)}
   .dp__caixa{max-width:none}
@@ -419,32 +378,30 @@
   .dp__seta{display:none!important}
   .dp__acao{margin-top:30px;padding:0 20px}
 }
-
-/* ===== tratamentos em carrossel (modelo dermatologia estetica) ===== */
-.tg{position:relative;padding:90px 20px 84px;background:linear-gradient(180deg,#f6f7fa 0%,#fff 100%);font-family:'Inter',sans-serif;color:var(--tx)}
-.tg+.pr{background:#fff}
-.tg__head{max-width:1080px;margin:0 auto 44px}
-.tg__kicker{margin:0 0 6px;font-size:clamp(17px,1.6vw,24px);font-weight:300;letter-spacing:.09em;text-transform:uppercase;color:#4a3d44}
-.tg__titulo{margin:0 0 18px;font:500 clamp(30px,3.2vw,46px)/1.1 'Cormorant Garamond',Georgia,serif;letter-spacing:.16em;text-transform:uppercase;color:var(--rs2)}
-.tg__txt{max-width:760px;margin:0;font-size:16.5px;line-height:1.6;color:#3a2730}
-.tg__caixa{position:relative;max-width:1080px;margin:0 auto}
-.tg__trilho{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;outline-offset:6px}
-.tg__trilho::-webkit-scrollbar{display:none}
-.tg__card{flex:0 0 calc((100% - 32px)/3);scroll-snap-align:start;margin:0}
-.tg__card img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:50% 35%}
-.tg__card h3{display:flex;align-items:center;min-height:82px;margin:0;padding:14px 22px;box-sizing:border-box;background:#f1e7ea;border-bottom:3px solid var(--rs2);font-size:clamp(19px,1.6vw,23px);font-weight:300;line-height:1.15;color:#4a3640}
-.tg__card p{margin:14px 2px 0;font-size:14.5px;line-height:1.5;color:#3a2730}
-.tg__seta{position:absolute;top:calc(50% - 60px);left:-58px;width:44px;height:44px;padding:0;border:0;border-radius:50%;background:none;color:var(--tx);display:grid;place-items:center;cursor:pointer;transition:background .2s,color .2s}
-.tg__seta:hover{background:#f1e7ea;color:var(--rs2)}
-.tg__seta svg{width:24px;height:24px}
-.tg__seta--d{left:auto;right:-58px}
-.tg__pontos{display:flex;justify-content:center;gap:4px;margin-top:30px}
-.tg__pontos button{width:22px;height:22px;padding:0;border:0;background:none;cursor:pointer;display:grid;place-items:center}
-.tg__pontos button::before{content:"";width:12px;height:12px;border-radius:50%;background:var(--rs3);transition:background .25s}
-.tg__pontos button.on::before{background:var(--rs2)}
-@media (max-width:1240px){.tg__seta{left:-6px;background:rgba(255,255,255,.85)}.tg__seta--d{left:auto;right:-6px}}
-@media (max-width:860px){
-  .tg{padding:60px 0 60px}
+  .tg{position:relative;padding:90px 20px 84px;background:linear-gradient(180deg,#f6f7fa 0%,#fff 100%);font-family:'Inter',sans-serif;color:var(--tx)}
+  .tg__head{max-width:1080px;margin:0 auto 44px}
+  .tg__kicker{margin:0 0 6px;font-size:clamp(17px,1.6vw,24px);font-weight:300;letter-spacing:.09em;text-transform:uppercase;color:#4a3d44}
+  .tg__titulo{margin:0 0 18px;font:500 clamp(30px,3.2vw,46px)/1.1 'Cormorant Garamond',Georgia,serif;letter-spacing:.16em;text-transform:uppercase;color:var(--rs2)}
+  .tg__txt{max-width:760px;margin:0;font-size:16.5px;line-height:1.6;color:#3a2730}
+  .tg__caixa{position:relative;max-width:1080px;margin:0 auto}
+  .tg__trilho{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;outline-offset:6px}
+  .tg__trilho::-webkit-scrollbar{display:none}
+  .tg__card{flex:0 0 calc((100% - 32px)/3);scroll-snap-align:start;margin:0}
+  .tg__card img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:50% 35%}
+  .tg__card h3{display:flex;align-items:center;min-height:82px;margin:0;padding:14px 22px;box-sizing:border-box;background:#f1e7ea;border-bottom:3px solid var(--rs2);font-size:clamp(19px,1.6vw,23px);font-weight:300;line-height:1.15;color:#4a3640}
+  .tg__card p{margin:14px 2px 0;font-size:14.5px;line-height:1.5;color:#3a2730}
+  .tg__seta{position:absolute;top:calc(50% - 60px);left:-58px;width:44px;height:44px;padding:0;border:0;border-radius:50%;background:none;color:var(--tx);display:grid;place-items:center;cursor:pointer;transition:background .2s,color .2s}
+  .tg__seta:hover{background:#f1e7ea;color:var(--rs2)}
+  .tg__seta svg{width:24px;height:24px}
+  .tg__seta--d{left:auto;right:-58px}
+  .tg__pontos{display:flex;justify-content:center;gap:4px;margin-top:30px}
+  .tg__pontos button{width:22px;height:22px;padding:0;border:0;background:none;cursor:pointer;display:grid;place-items:center}
+  .tg__pontos button::before{content:"";width:12px;height:12px;border-radius:50%;background:var(--rs3);transition:background .25s}
+  .tg__pontos button.on::before{background:var(--rs2)}
+  @media (max-width:1240px){  .tg__seta{left:-6px;background:rgba(255,255,255,.85)}
+  .tg__seta--d{left:auto;right:-6px}
+}
+  @media (max-width:860px){  .tg{padding:60px 0 60px}
   .tg__head{margin-bottom:30px;padding:0 22px}
   .tg__kicker{font-size:15px}
   .tg__titulo{font-size:clamp(24px,7vw,30px);letter-spacing:.14em}
@@ -455,6 +412,7 @@
   .tg__seta{display:none}
   .tg__pontos{margin-top:22px}
 }
+.tg~.cl{background:linear-gradient(180deg,#fff 0%,#f1f2f6 100%)}
 </style>
 </head>
 <body>
@@ -509,28 +467,6 @@
   </div>
   <div class="tg__pontos"></div>
 </section>
-<section class="pr" id="protocolos">
-  <div class="pr__grade">
-    <div class="pr__head">
-      <p class="pr__kicker">Estética regenerativa</p>
-      <h2 class="pr__titulo">Tratamentos <b>e protocolos</b></h2>
-      <p class="pr__desc">Do rosto ao corpo, cada tratamento é indicado depois de uma avaliação individual, sempre com a técnica mais adequada para o seu caso.</p>
-    </div>
-    <ol class="pr__lista">
-      <li><span>01</span><div><h3>Estética regenerativa facial</h3><p>Protocolos que estimulam o colágeno e a renovação da pele, para tratar flacidez, textura e sinais do tempo de forma natural.</p></div></li>
-      <li><span>02</span><div><h3>Tratamento de diástase</h3><p>Tecnologias e técnicas manuais para reaproximar e fortalecer a musculatura abdominal, em muitos casos sem cirurgia.</p></div></li>
-      <li><span>03</span><div><h3>Emagrecimento e contorno corporal</h3><p>Protocolos personalizados para reduzir medidas e gordura localizada e melhorar o contorno do corpo.</p></div></li>
-      <li><span>04</span><div><h3>Drenagem Musa</h3><p>Drenagem com protocolo próprio, que reduz o inchaço e melhora a circulação e o contorno corporal.</p></div></li>
-      <li><span>05</span><div><h3>Depilação a laser Hakon 4D</h3><p>Tecnologia confortável e segura para diferentes tipos de pele, com sessões rápidas e resultado duradouro.</p></div></li>
-    </ol>
-    <div class="pr__acao">
-      <a class="hx__cta" href="https://wa.me/message/PEHUWJUQMLFNI1" target="_blank" rel="noopener">Agendar avaliação com a Luana <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></i></a>
-      <a class="hx__prova pr__prova" href="https://www.google.com/maps/search/?api=1&amp;query=Lac+Cosmetics+Nova+Lima&amp;query_place_id=ChIJU2xvuzO7pgARJuiHX0Ru--Y" target="_blank" rel="noopener"><span class="hx__caras"><img src="img/clientes/thaynara.webp" alt="" width="72" height="72"><img src="img/clientes/vitoria.webp" alt="" width="72" height="72"><span>C</span></span>Nota 4,8 em 73 avaliações no Google<span class="hx__est" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.800l2.850 5.900 6.450.9-4.700 4.500 1.150 6.400L12 17.400l-5.750 3.100 1.150-6.400-4.700-4.500 6.450-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.800l2.850 5.900 6.450.9-4.700 4.500 1.150 6.400L12 17.400l-5.750 3.100 1.150-6.400-4.700-4.500 6.450-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.800l2.850 5.900 6.450.9-4.700 4.500 1.150 6.400L12 17.400l-5.750 3.100 1.150-6.400-4.700-4.500 6.450-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.800l2.850 5.900 6.450.9-4.700 4.500 1.150 6.400L12 17.400l-5.750 3.100 1.150-6.400-4.700-4.500 6.450-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.800l2.850 5.900 6.450.9-4.700 4.500 1.150 6.400L12 17.400l-5.750 3.100 1.150-6.400-4.700-4.500 6.450-.9z"/></svg></span></a>
-    </div>
-  </div>
-</section>
-
-
 <!-- ===== NOSSA CLÍNICA ===== -->
 <section class="cl" id="clinica">
   <div class="cl__grade">
