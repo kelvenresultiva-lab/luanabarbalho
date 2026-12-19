@@ -453,6 +453,13 @@
   .hk.hx h1{font-size:clamp(24px,8.9vw,42px)!important}
   .hk.hx h1 b{display:block;white-space:nowrap}
 }
+/* depoimentos: "de quem ja passou" na mesma linha no mobile */
+.dp__br{display:none}
+@media (max-width:860px){
+  .dp .pf__titulo{text-wrap:wrap}
+  .dp .pf__titulo b{display:inline}
+  .dp__br{display:inline}
+}
 </style>
 </head>
 <body>
@@ -539,7 +546,7 @@
 <section class="dp" id="depoimentos">
   <div class="dp__head">
     <p class="pf__kicker">Depoimentos</p>
-    <h2 class="pf__titulo">Veja a experiência de quem já <b>passou pelo tratamento</b></h2>
+    <h2 class="pf__titulo">Veja a experiência<br class="dp__br"> de quem já <b>passou<br class="dp__br"> pelo tratamento</b></h2>
     <p class="pf__sub">Avaliações publicadas no Google por clientes atendidas pela Luana.</p>
   </div>
   <div class="dp__caixa">
