@@ -419,6 +419,42 @@
   .dp__seta{display:none!important}
   .dp__acao{margin-top:30px;padding:0 20px}
 }
+
+/* ===== tratamentos em carrossel (modelo dermatologia estetica) ===== */
+.tg{position:relative;padding:90px 20px 84px;background:linear-gradient(180deg,#f6f7fa 0%,#fff 100%);font-family:'Inter',sans-serif;color:var(--tx)}
+.tg+.pr{background:#fff}
+.tg__head{max-width:1080px;margin:0 auto 44px}
+.tg__kicker{margin:0 0 6px;font-size:clamp(17px,1.6vw,24px);font-weight:300;letter-spacing:.09em;text-transform:uppercase;color:#4a3d44}
+.tg__titulo{margin:0 0 18px;font:500 clamp(30px,3.2vw,46px)/1.1 'Cormorant Garamond',Georgia,serif;letter-spacing:.16em;text-transform:uppercase;color:var(--rs2)}
+.tg__txt{max-width:760px;margin:0;font-size:16.5px;line-height:1.6;color:#3a2730}
+.tg__caixa{position:relative;max-width:1080px;margin:0 auto}
+.tg__trilho{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;outline-offset:6px}
+.tg__trilho::-webkit-scrollbar{display:none}
+.tg__card{flex:0 0 calc((100% - 32px)/3);scroll-snap-align:start;margin:0}
+.tg__card img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:50% 35%}
+.tg__card h3{display:flex;align-items:center;min-height:82px;margin:0;padding:14px 22px;box-sizing:border-box;background:#f1e7ea;border-bottom:3px solid var(--rs2);font-size:clamp(19px,1.6vw,23px);font-weight:300;line-height:1.15;color:#4a3640}
+.tg__card p{margin:14px 2px 0;font-size:14.5px;line-height:1.5;color:#3a2730}
+.tg__seta{position:absolute;top:calc(50% - 60px);left:-58px;width:44px;height:44px;padding:0;border:0;border-radius:50%;background:none;color:var(--tx);display:grid;place-items:center;cursor:pointer;transition:background .2s,color .2s}
+.tg__seta:hover{background:#f1e7ea;color:var(--rs2)}
+.tg__seta svg{width:24px;height:24px}
+.tg__seta--d{left:auto;right:-58px}
+.tg__pontos{display:flex;justify-content:center;gap:4px;margin-top:30px}
+.tg__pontos button{width:22px;height:22px;padding:0;border:0;background:none;cursor:pointer;display:grid;place-items:center}
+.tg__pontos button::before{content:"";width:12px;height:12px;border-radius:50%;background:var(--rs3);transition:background .25s}
+.tg__pontos button.on::before{background:var(--rs2)}
+@media (max-width:1240px){.tg__seta{left:-6px;background:rgba(255,255,255,.85)}.tg__seta--d{left:auto;right:-6px}}
+@media (max-width:860px){
+  .tg{padding:60px 0 60px}
+  .tg__head{margin-bottom:30px;padding:0 22px}
+  .tg__kicker{font-size:15px}
+  .tg__titulo{font-size:clamp(24px,7vw,30px);letter-spacing:.14em}
+  .tg__txt{font-size:15px}
+  .tg__trilho{gap:12px;padding:0 22px;scroll-padding:0 22px}
+  .tg__card{flex-basis:78%}
+  .tg__card h3{min-height:70px;padding:12px 18px;font-size:19px}
+  .tg__seta{display:none}
+  .tg__pontos{margin-top:22px}
+}
 </style>
 </head>
 <body>
@@ -453,7 +489,27 @@
 </section>
 
 <!-- ===== TRATAMENTOS ===== -->
-<section class="pr" id="tratamentos">
+<section class="tg" id="tratamentos">
+  <div class="tg__head">
+    <p class="tg__kicker">Tratamento global do rosto ao corpo</p>
+    <h2 class="tg__titulo">Estética regenerativa</h2>
+    <p class="tg__txt">Tratamentos personalizados para rosto, corpo e cabelo. Respeitamos as suas características individuais e cuidamos de você com um plano feito depois da sua avaliação.</p>
+  </div>
+  <div class="tg__caixa">
+    <div class="tg__trilho" tabindex="0" aria-label="Tratamentos">
+      <article class="tg__card"><img src="img/tratamentos/facial.webp" alt="" width="720" height="960" loading="lazy"><h3>Estética regenerativa<br>facial</h3><p>Estimula o colágeno e devolve o viço e a firmeza da pele, com um resultado natural.</p></article>
+      <article class="tg__card"><img src="img/tratamentos/diastase.webp" alt="" width="720" height="960" loading="lazy"><h3>Tratamento<br>de diástase</h3><p>Ajuda a reaproximar e fortalecer a musculatura do abdômen, sem cirurgia e sem afastamento.</p></article>
+      <article class="tg__card"><img src="img/tratamentos/emagrecimento.webp" alt="" width="720" height="960" loading="lazy"><h3>Emagrecimento<br>e contorno</h3><p>Protocolos para reduzir medidas e definir a silhueta, com acompanhamento a cada sessão.</p></article>
+      <article class="tg__card"><img src="img/tratamentos/drenagem.webp" alt="" width="720" height="960" loading="lazy"><h3>Drenagem<br>Musa</h3><p>Manobras firmes e ritmadas que reduzem a retenção de líquido e marcam a cintura.</p></article>
+      <article class="tg__card"><img src="img/tratamentos/laser.webp" alt="" width="720" height="960" loading="lazy"><h3>Depilação a laser<br>Hakon 4D</h3><p>Atua direto no folículo, com resfriamento para uma sessão mais confortável.</p></article>
+      <article class="tg__card"><img src="img/tratamentos/capilar.webp" alt="" width="720" height="960" loading="lazy"><h3>Tratamento<br>capilar</h3><p>Protocolos regenerativos que cuidam dos fios desde a raiz, para um cabelo mais forte.</p></article>
+    </div>
+    <button class="tg__seta" data-d="-1" aria-label="Tratamento anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12H4M10 6l-6 6 6 6"/></svg></button>
+    <button class="tg__seta tg__seta--d" data-d="1" aria-label="Próximo tratamento"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></button>
+  </div>
+  <div class="tg__pontos"></div>
+</section>
+<section class="pr" id="protocolos">
   <div class="pr__grade">
     <div class="pr__head">
       <p class="pr__kicker">Estética regenerativa</p>
@@ -605,6 +661,24 @@
     [...p.children].forEach((b,i)=>b.onclick=()=>ir(i));marca();
   };
   s.querySelectorAll('.dp__seta').forEach(b=>b.onclick=()=>ir(atual()+ +b.dataset.d));
+  t.addEventListener('scroll',marca,{passive:true});addEventListener('resize',monta);addEventListener('load',monta);monta();
+})();
+</script>
+<script>
+(()=>{
+  const s=document.querySelector('.tg'),t=s.querySelector('.tg__trilho'),c=[...t.children],p=s.querySelector('.tg__pontos');
+  const calmo=matchMedia('(prefers-reduced-motion:reduce)').matches,max=()=>t.scrollWidth-t.clientWidth;
+  let paradas=[];
+  const atual=()=>paradas.reduce((m,x,i)=>Math.abs(x-t.scrollLeft)<Math.abs(paradas[m]-t.scrollLeft)?i:m,0);
+  const marca=()=>{const a=atual();[...p.children].forEach((b,i)=>b.className=i===a?'on':'')};
+  const ir=i=>t.scrollTo({left:paradas[(i+paradas.length)%paradas.length],behavior:calmo?'auto':'smooth'});
+  const monta=()=>{
+    const pad=parseFloat(getComputedStyle(t).paddingLeft)||0;
+    paradas=c.map(e=>Math.max(0,Math.min(max(),e.offsetLeft-t.offsetLeft-pad))).filter((x,i,l)=>!i||x-l[i-1]>4);
+    p.innerHTML=paradas.map((x,i)=>'<button aria-label="Ir para o grupo '+(i+1)+'"></button>').join('');
+    [...p.children].forEach((b,i)=>b.onclick=()=>ir(i));marca();
+  };
+  s.querySelectorAll('.tg__seta').forEach(b=>b.onclick=()=>ir(atual()+ +b.dataset.d));
   t.addEventListener('scroll',marca,{passive:true});addEventListener('resize',monta);addEventListener('load',monta);monta();
 })();
 </script>
