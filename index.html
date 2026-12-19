@@ -557,6 +557,27 @@
   .hx__tag--c{left:44.5%;right:auto;top:64%}
   .hx__tag--b{left:44.5%;top:71%}
 }
+/* hero mobile: texto alinhado à esquerda (modelo Ótica) */
+@media (max-width:860px){
+  .hx__texto{text-align:left!important;align-items:flex-start!important;padding-left:22px!important;padding-right:22px!important}
+  .hx__texto>*{margin-left:0!important;margin-right:auto!important;text-align:left!important}
+  .hx__marca{justify-content:flex-start!important}
+  .hx__marca span{text-align:left!important;align-items:flex-start!important}
+  .hx__kicker{display:inline-flex!important;align-items:center;gap:.6em;width:auto!important;padding:.55em 1.1em .55em .8em;border-radius:999px;background:rgba(255,255,255,.85);border:1px solid rgba(172,92,114,.22);box-shadow:0 8px 20px -16px rgba(58,39,48,.5);font-size:10.5px!important;letter-spacing:.1em}
+  .hx__kicker::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--rs);box-shadow:0 0 0 3px rgba(172,92,114,.2);flex:none}
+  .hx__texto h1{text-align:left!important}
+  .hx__texto p{text-align:left!important;max-width:34em}
+  .hx__dest{color:var(--rs);font-weight:500}
+  .hx__cta{align-self:flex-start!important;width:auto!important}
+  .hx__prova{justify-content:flex-start!important;flex-wrap:wrap}
+}
+@media (max-width:860px){
+  .hk.hx .hx__texto{padding-left:2px!important;padding-right:2px!important}
+  .hk.hx .hx__texto h1,.hk.hx .hx__texto h1 b{text-align:left!important}
+  .hk.hx .hx__kicker::before{content:""!important;display:block!important;width:7px;height:7px;border-radius:50%;background:var(--rs)!important;box-shadow:0 0 0 3px rgba(172,92,114,.18)}
+  .hk.hx .hx__prova{margin:20px 0 0!important;flex-wrap:wrap!important;gap:8px 10px;font-size:12px;white-space:nowrap}
+  .hk.hx .hx__cta{margin-top:24px}
+}
 </style>
 </head>
 <body>
@@ -582,7 +603,7 @@
       </a>
       <span class="hx__kicker">Corpo, rosto e cabelo | Nova Lima – MG</span>
       <h1>Sua clínica de <b>estética regenerativa</b></h1>
-      <p>Diástase, emagrecimento, drenagem Musa e depilação a laser Hakon 4D, com protocolos personalizados e atenção em cada etapa.</p>
+      <p><span class="hx__dest">Diástase, emagrecimento, drenagem Musa e depilação a laser Hakon 4D</span>, com protocolos personalizados e atenção em cada etapa.</p>
       <a class="hx__cta" href="https://wa.me/message/PEHUWJUQMLFNI1" target="_blank" rel="noopener">Agendar avaliação com a Luana <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></i></a>
       <a class="hx__prova" href="https://www.google.com/maps/search/?api=1&amp;query=Lac+Cosmetics+Nova+Lima&amp;query_place_id=ChIJU2xvuzO7pgARJuiHX0Ru--Y" target="_blank" rel="noopener"><span class="hx__caras"><img src="img/clientes/thaynara.webp" alt="" width="72" height="72"><img src="img/clientes/vitoria.webp" alt="" width="72" height="72"><span>C</span></span>Nota 4,8 em 73 avaliações no Google<span class="hx__est" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.800l2.850 5.900 6.450.9-4.700 4.500 1.150 6.400L12 17.400l-5.750 3.100 1.150-6.400-4.700-4.500 6.450-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.800l2.850 5.900 6.450.9-4.700 4.500 1.150 6.400L12 17.400l-5.750 3.100 1.150-6.400-4.700-4.500 6.450-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.800l2.850 5.900 6.450.9-4.700 4.500 1.150 6.400L12 17.400l-5.750 3.100 1.150-6.400-4.700-4.500 6.450-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.800l2.850 5.900 6.450.9-4.700 4.500 1.150 6.400L12 17.400l-5.750 3.100 1.150-6.400-4.700-4.500 6.450-.9z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.800l2.850 5.900 6.450.9-4.700 4.500 1.150 6.400L12 17.400l-5.750 3.100 1.150-6.400-4.700-4.500 6.450-.9z"/></svg></span></a>
     </div>
