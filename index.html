@@ -266,6 +266,8 @@
   .cl__prova{margin:24px 0 0 18px}
   @media (max-width:860px){  .cl{padding:56px 20px 64px}
   .cl__grade{grid-template-columns:1fr;grid-template-areas:"texto" "foto" "info" "mapa";gap:34px}
+  .cl__grade{grid-template-columns:minmax(0,1fr)!important;column-gap:0!important}
+  .cl__grade>*{grid-column:1/-1!important;width:auto!important}
   .cl__texto{text-align:center}
   .cl__desc{margin:0 auto}
   .cl__titulo{font-size:clamp(32px,9.6vw,44px)}
@@ -419,6 +421,20 @@
 .tg__titulo b{font-weight:700;color:var(--rs);letter-spacing:-.05em}
 .tg__txt{font-size:16px;line-height:1.6;color:#4a3d44}
 @media (max-width:860px){.tg__kicker{margin-bottom:14px;font-size:11.5px}.tg__titulo{font-size:clamp(32px,9.6vw,44px);letter-spacing:-.045em}.tg__titulo b{display:block}.tg__txt{font-size:15px}}
+/* mobile centralizado: carrossel e nossa clinica */
+@media (max-width:860px){
+  .tg__head{text-align:center}
+  .tg__txt{margin:0 auto;max-width:420px}
+  .cl__grade{grid-template-columns:minmax(0,1fr)!important;column-gap:0!important}
+  .cl__grade>*{grid-column:1/-1!important;width:auto!important}
+  .cl__texto{text-align:center}
+  .cl__desc{margin-left:auto;margin-right:auto}
+  .cl__info{text-align:center;display:flex;flex-direction:column;align-items:center}
+  .cl__info ul{width:fit-content;margin-left:auto;margin-right:auto}
+  .cl__info li{justify-content:center;text-align:left}
+  .cl__info .hx__cta{margin-left:auto;margin-right:auto}
+  .cl__prova{justify-content:center;margin-left:auto;margin-right:auto}
+}
 </style>
 </head>
 <body>
