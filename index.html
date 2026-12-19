@@ -587,6 +587,59 @@
   .hk.hx{background:#fff}
   .hk.hx::before{left:0;right:0;bottom:0;height:60%;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201000%201000%22%20preserveAspectRatio%3D%22none%22%3E%3Cdefs%3E%3Cfilter%20id%3D%22b%22%20x%3D%22-30%25%22%20y%3D%22-30%25%22%20width%3D%22160%25%22%20height%3D%22160%25%22%3E%3CfeGaussianBlur%20stdDeviation%3D%2234%22%2F%3E%3C%2Ffilter%3E%3C%2Fdefs%3E%3Cg%20filter%3D%22url(%23b)%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%3E%3Cpath%20d%3D%22M-200%20120%20C%20150%20160%2C%20480%20420%2C%201150%20900%22%20stroke%3D%22%23d6d8e2%22%20stroke-opacity%3D%220.38%22%20stroke-width%3D%22212.5%22%20transform%3D%22translate(18%2034)%22%2F%3E%3Cpath%20d%3D%22M-200%20120%20C%20150%20160%2C%20480%20420%2C%201150%20900%22%20stroke%3D%22%23fff%22%20stroke-opacity%3D%221%22%20stroke-width%3D%22170%22%2F%3E%3Cpath%20d%3D%22M-260%20560%20C%2080%20600%2C%20380%20820%2C%20900%201250%22%20stroke%3D%22%23d6d8e2%22%20stroke-opacity%3D%220.323%22%20stroke-width%3D%22150%22%20transform%3D%22translate(18%2034)%22%2F%3E%3Cpath%20d%3D%22M-260%20560%20C%2080%20600%2C%20380%20820%2C%20900%201250%22%20stroke%3D%22%23fff%22%20stroke-opacity%3D%220.85%22%20stroke-width%3D%22120%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E") center/100% 100% no-repeat;opacity:.7;z-index:0}
 }
+/* Como funciona */
+.cf{background:#fff;padding:clamp(64px,6vw,100px) 22px clamp(70px,6.5vw,104px);font-family:Inter,sans-serif;color:var(--tx)}
+.cf__wrap{max-width:1180px;margin:0 auto;text-align:center}
+.cf__kicker,.fa__kicker{margin:0 0 18px;font-size:13px;font-weight:600;letter-spacing:2.2px;text-transform:uppercase;color:var(--rs2)}
+.cf__titulo,.fa__titulo{margin:0 0 18px;font:300 clamp(34px,3.3vw,54px)/1.04 Inter,sans-serif;letter-spacing:-.045em;color:var(--tx)}
+.cf__titulo b,.fa__titulo b{font-weight:700;color:var(--rs);letter-spacing:-.05em}
+.cf__sub{margin:0 auto 52px;max-width:460px;font-size:16px;line-height:1.55;color:#4a3d44}
+.cf__passos{list-style:none;margin:0 0 48px;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:22px;position:relative;counter-reset:none}
+.cf__passos::before{content:"";position:absolute;left:12.5%;right:12.5%;top:44px;border-top:1.5px dashed rgba(172,92,114,.35);z-index:0}
+.cf__passo{position:relative;z-index:1;text-align:center;padding:0 10px}
+.cf__ico{display:grid;place-items:center;width:88px;height:88px;margin:0 auto 22px;border-radius:50%;background:linear-gradient(160deg,#fbf4f6,#f3e3e8);border:6px solid #fff;box-shadow:0 14px 30px -18px rgba(138,68,89,.6);color:var(--rs)}
+.cf__ico svg{width:34px;height:34px}
+.cf__num{position:absolute;top:-4px;left:calc(50% + 22px);display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--rs);color:#fff;font-size:12px;font-weight:600;font-variant-numeric:tabular-nums;z-index:2;box-shadow:0 0 0 4px #fff}
+.cf__passo h3{margin:0 0 10px;font-size:clamp(17px,1.3vw,20px);font-weight:600;letter-spacing:-.02em;color:var(--tx)}
+.cf__passo p{margin:0 auto;max-width:250px;font-size:15px;line-height:1.55;color:#5a4b53}
+.cf__cta{display:inline-flex}
+@media (max-width:860px){
+  .cf__titulo,.fa__titulo{font-size:clamp(27px,8.3vw,34px);line-height:1.08;text-wrap:balance}
+  .cf__titulo b,.fa__titulo b{display:block}
+  .cf__kicker,.fa__kicker{margin-bottom:14px;font-size:11.5px}
+  .cf__sub{margin-bottom:36px;font-size:15px}
+  .cf__passos{grid-template-columns:1fr;gap:0;max-width:420px;margin:0 auto 36px;text-align:left}
+  .cf__passos::before{left:31px;right:auto;top:30px;bottom:60px;border-top:0;border-left:1.5px dashed rgba(172,92,114,.35)}
+  .cf__passo{display:grid;grid-template-columns:62px 1fr;column-gap:16px;text-align:left;padding:0 0 28px}
+  .cf__ico{grid-row:1/3;width:62px;height:62px;margin:0;border-width:4px}
+  .cf__ico svg{width:26px;height:26px}
+  .cf__num{top:-6px;left:42px;width:24px;height:24px;font-size:10.5px;box-shadow:0 0 0 3px #fff}
+  .cf__passo h3{margin:8px 0 6px;font-size:17px}
+  .cf__passo p{max-width:none;margin:0;font-size:14.5px}
+}
+/* Chamada final */
+.fa{background:#fff;padding:0 22px clamp(64px,6vw,100px);font-family:Inter,sans-serif;color:var(--tx)}
+.fa__card{position:relative;overflow:hidden;max-width:1180px;margin:0 auto;box-sizing:border-box;display:flex;align-items:center;justify-content:space-between;gap:40px;padding:clamp(40px,4.4vw,68px) clamp(28px,5vw,80px);border-radius:28px;background:linear-gradient(135deg,#fbf5f7 0%,#f4e6eb 60%,#eed8e0 100%);border:1px solid rgba(172,92,114,.14)}
+.fa__marca{position:absolute;right:-40px;bottom:-70px;width:300px;height:300px;opacity:.07;pointer-events:none;filter:grayscale(1) brightness(.4)}
+.fa__texto{position:relative;max-width:560px;text-align:left}
+.fa__titulo{margin-bottom:14px}
+.fa__sub{margin:0;font-size:16px;line-height:1.55;color:#4a3d44}
+.fa__acoes{position:relative;display:flex;flex-direction:column;align-items:center;gap:16px;flex:none}
+.fa__tel{display:inline-flex;align-items:center;gap:8px;font-size:15px;font-weight:500;color:var(--rs2);text-decoration:none}
+.fa__tel svg{width:17px;height:17px}
+.fa__tel:hover{color:var(--rs)}
+@media (max-width:860px){
+  .fa__card{flex-direction:column;align-items:center;text-align:center;gap:26px;padding:40px 24px;border-radius:22px}
+  .fa__texto{text-align:center}
+  .fa__sub{font-size:15px}
+  .fa__marca{width:220px;height:220px;right:-50px;bottom:-60px}
+}
+.cf__sub{max-width:520px;text-wrap:balance}
+.fa__texto{max-width:640px}
+.fa__titulo b{white-space:nowrap}
+.fa__sub{text-wrap:pretty}
+.fa__marca{left:-120px;right:auto;bottom:-100px;width:280px;height:280px}
+@media (max-width:860px){.fa__marca{left:auto;right:-60px;bottom:-70px;width:200px;height:200px}}
 </style>
 </head>
 <body>
@@ -642,6 +695,20 @@
   <div class="tg__pontos"></div>
 </section>
 <!-- ===== NOSSA CLÍNICA ===== -->
+<section class="cf" id="como-funciona">
+  <div class="cf__wrap">
+    <p class="cf__kicker">Como funciona</p>
+    <h2 class="cf__titulo">Do primeiro contato <b>ao seu resultado</b></h2>
+    <p class="cf__sub">Um caminho simples e acolhedor, com atenção em cada etapa.</p>
+    <ol class="cf__passos">
+      <li class="cf__passo"><span class="cf__num">01</span><span class="cf__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11.5a8 8 0 0 1-11.8 7L4 20l1.5-4.1A8 8 0 1 1 20 11.5z"/><path d="M9 10h6M9 13.5h4"/></svg></span><h3>Fale com a gente</h3><p>Chame no WhatsApp e conte o que você quer tratar. Tiramos suas dúvidas e marcamos o melhor horário.</p></li>
+      <li class="cf__passo"><span class="cf__num">02</span><span class="cf__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/><path d="M8.5 11h5M11 8.5v5"/></svg></span><h3>Avaliação individual</h3><p>A Luana conhece sua pele, seu corpo e sua rotina antes de indicar qualquer procedimento.</p></li>
+      <li class="cf__passo"><span class="cf__num">03</span><span class="cf__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3.5" width="14" height="17" rx="2.5"/><path d="M9 3.5v2h6v-2M8.5 11l2 2 4-4M8.5 16.5h7"/></svg></span><h3>Protocolo sob medida</h3><p>Você recebe um plano pensado para o seu objetivo, com as etapas e o número de sessões explicados.</p></li>
+      <li class="cf__passo"><span class="cf__num">04</span><span class="cf__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.6a4.3 4.3 0 0 1 7.5 2.7c0 5.6-7.5 10.2-7.5 10.2z"/></svg></span><h3>Acompanhamento</h3><p>A cada sessão a evolução é acompanhada de perto e o protocolo é ajustado quando necessário.</p></li>
+    </ol>
+    <a class="hx__cta cf__cta" href="https://wa.me/message/PEHUWJUQMLFNI1" target="_blank" rel="noopener">Quero agendar minha avaliação <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></i></a>
+  </div>
+</section>
 <section class="cl" id="clinica">
   <div class="cl__grade">
     <div class="cl__texto">
@@ -725,6 +792,20 @@
 
 
 <!-- ===== RODAPÉ ===== -->
+<section class="fa" id="agendar">
+  <div class="fa__card">
+    <img class="fa__marca" src="img/logo-mono.webp" alt="" width="300" height="300" loading="lazy" decoding="async" aria-hidden="true">
+    <div class="fa__texto">
+      <p class="fa__kicker">Agende sua avaliação</p>
+      <h2 class="fa__titulo">Pronta para cuidar <b>de você?</b></h2>
+      <p class="fa__sub">Fale com a Luana pelo WhatsApp e marque sua avaliação na clínica, no Jardim Canadá, em Nova Lima.</p>
+    </div>
+    <div class="fa__acoes">
+      <a class="hx__cta fa__cta" href="https://wa.me/message/PEHUWJUQMLFNI1" target="_blank" rel="noopener">Agendar pelo WhatsApp <i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></i></a>
+      <a class="fa__tel" href="tel:+553136659334"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3.5h3.2l1.6 4.2-2.1 1.4a11.5 11.5 0 0 0 7.2 7.2l1.4-2.1 4.2 1.6V19a1.6 1.6 0 0 1-1.7 1.6C10.4 20.1 3.9 13.6 3.4 5.2A1.6 1.6 0 0 1 5 3.5z"/></svg>(31) 3665-9334</a>
+    </div>
+  </div>
+</section>
 <footer class="rp" id="contato">
   <div class="rp__in">
     <div class="rp__marca">
