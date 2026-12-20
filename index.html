@@ -771,6 +771,17 @@
   .tg__head .tg__txt,.cf__sub,.cl__desc,.pf .pf__sub,.dp .pf__sub,.rs__sub{font-size:13.5px!important;line-height:1.7!important;color:#85767d!important;letter-spacing:0;max-width:340px!important}
   .tg__titulo,.cf__titulo,.cl__titulo,.pf__titulo,.dp .pf__titulo,.rs__titulo{margin-bottom:16px!important}
 }
+/* depoimentos e como funciona: títulos no desktop (restaurado) */
+.dp__nw{white-space:nowrap}
+.cf__sub{text-wrap:balance}
+@media (min-width:861px){
+  .cf__sub{max-width:520px}
+  .dp__head{max-width:920px}
+  .dp .pf__kicker{font-size:13px;margin-bottom:18px}
+  .dp .pf__titulo{max-width:none;font-size:clamp(34px,3.3vw,54px);line-height:1.04;letter-spacing:-.045em;margin:0 auto 20px;text-wrap:balance}
+  .dp .pf__titulo b{display:block;letter-spacing:-.05em}
+  .dp .pf__sub{max-width:600px;font-size:16px;text-wrap:balance}
+}
 </style>
 </head>
 <body>
@@ -871,7 +882,7 @@
 <section class="dp" id="depoimentos">
   <div class="dp__head">
     <p class="pf__kicker">Depoimentos</p>
-    <h2 class="pf__titulo">Veja a experiência<br class="dp__br"> de quem já <b>passou<br class="dp__br"> pelo tratamento</b></h2>
+    <h2 class="pf__titulo">Veja a experiência<br class="dp__br"> <span class="dp__nw">de quem já</span> <b>passou<br class="dp__br"> pelo tratamento</b></h2>
     <p class="pf__sub">Avaliações publicadas no Google por clientes atendidas pela Luana.</p>
   </div>
   <div class="dp__caixa">
