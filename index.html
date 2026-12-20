@@ -795,6 +795,17 @@
   .hk.hx .hx__marca{margin-top:22px!important;margin-bottom:18px!important}
 }
 .tg--res{background:linear-gradient(180deg,#fff 0%,#f6f7fa 100%)}
+/* ===== Ritmo das seções: fundos alternados + curva no rodapé de cada uma ===== */
+:root{--cv:56px;--bl:#f7eef1}
+@media (max-width:860px){:root{--cv:30px}}
+#tratamentos,#resultados,#como-funciona,#clinica,#depoimentos,#perguntas,#redes,footer#contato{position:relative}
+#tratamentos,#como-funciona,#depoimentos,#redes{background:#fff!important}
+#resultados,#clinica,#perguntas{background:var(--bl)!important}
+#resultados,#como-funciona,#clinica,#depoimentos,#perguntas,#redes,footer#contato{border-top:var(--cv) solid transparent!important;background-origin:border-box!important}
+#tratamentos::after,#resultados::after,#como-funciona::after,#clinica::after,#depoimentos::after,#perguntas::after,#redes::after{content:"";position:absolute;left:0;right:0;top:100%;height:var(--cv);background:inherit;background-origin:padding-box;border-radius:0 0 50% 50%/0 0 100% 100%;z-index:3;pointer-events:none}
+#tratamentos::after,#como-funciona::after,#depoimentos::after,#redes::after{background:#fff}
+#resultados::after,#clinica::after,#perguntas::after{background:var(--bl)}
+#tratamentos::after,#resultados::after,#como-funciona::after,#clinica::after,#depoimentos::after,#perguntas::after,#redes::after{filter:drop-shadow(0 10px 14px rgba(120,60,80,.06))}
 </style>
 </head>
 <body>
