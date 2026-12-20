@@ -794,6 +794,7 @@
 @media (max-width:860px){
   .hk.hx .hx__marca{margin-top:22px!important;margin-bottom:18px!important}
 }
+.tg--res{background:linear-gradient(180deg,#fff 0%,#f6f7fa 100%)}
 </style>
 </head>
 <body>
@@ -891,6 +892,27 @@
 </section>
 
 <!-- ===== PERGUNTAS FREQUENTES ===== -->
+<section class="tg tg--res" id="resultados">
+  <div class="tg__head">
+    <p class="tg__kicker">Resultados reais</p>
+    <h2 class="tg__titulo">Resultados de quem <b>cuida com a Luana</b></h2>
+    <p class="tg__txt">Antes e depois de clientes atendidas na clínica, com protocolos feitos sob medida.</p>
+  </div>
+  <div class="tg__caixa">
+    <div class="tg__trilho" tabindex="0" aria-label="Resultados">
+      <article class="tg__card"><img src="img/resultados/res1.webp" alt="Resultado de cliente da Clínic Luana Barbalho" width="600" height="800" loading="lazy"><h3>Cintura<br>e contorno</h3><p>Antes e depois de um protocolo para afinar a cintura e marcar a silhueta.</p></article>
+      <article class="tg__card"><img src="img/resultados/res2.webp" alt="Resultado de cliente da Clínic Luana Barbalho" width="600" height="800" loading="lazy"><h3>Abdômen<br>mais firme</h3><p>Pele mais firme e abdômen definido depois das sessões na clínica.</p></article>
+      <article class="tg__card"><img src="img/resultados/res3.webp" alt="Resultado de cliente da Clínic Luana Barbalho" width="600" height="800" loading="lazy"><h3>Antes<br>e depois</h3><p>Medidas reduzidas e contorno mais suave, com acompanhamento a cada etapa.</p></article>
+      <article class="tg__card"><img src="img/resultados/res4.webp" alt="Resultado de cliente da Clínic Luana Barbalho" width="600" height="800" loading="lazy"><h3>Silhueta<br>marcada</h3><p>Cintura desenhada com drenagem Musa e protocolos de contorno.</p></article>
+      <article class="tg__card"><img src="img/resultados/res5.webp" alt="Resultado de cliente da Clínic Luana Barbalho" width="600" height="800" loading="lazy"><h3>Diástase<br>e abdômen</h3><p>Musculatura mais próxima e abdômen mais plano, sem cirurgia.</p></article>
+      <article class="tg__card"><img src="img/resultados/res6.webp" alt="Resultado de cliente da Clínic Luana Barbalho" width="600" height="800" loading="lazy"><h3>Contorno<br>corporal</h3><p>Resultado de cliente da clínica, registrado no Instagram da Luana.</p></article>
+    </div>
+    <button class="tg__seta" data-d="-1" aria-label="Resultado anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12H4M10 6l-6 6 6 6"/></svg></button>
+    <button class="tg__seta tg__seta--d" data-d="1" aria-label="Próximo resultado"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></button>
+  </div>
+  <div class="tg__pontos"></div>
+</section>
+
 <section class="dp" id="depoimentos">
   <div class="dp__head">
     <p class="pf__kicker">Depoimentos</p>
@@ -982,7 +1004,7 @@
     <nav class="rp__col" aria-label="Seções do site">
       <h4>Navegação</h4>
       <ul class="rp__nav">
-        <li><a href="#tratamentos">Tratamentos</a></li>
+        <li><a href="#tratamentos">Tratamentos</a></li><li><a href="#resultados">Resultados</a></li>
         <li><a href="#clinica">Nossa clínica</a></li>
         <li><a href="#depoimentos">Depoimentos</a></li>
         <li><a href="#perguntas">Perguntas frequentes</a></li>
@@ -1028,8 +1050,8 @@
 })();
 </script>
 <script>
-(()=>{
-  const s=document.querySelector('.tg'),t=s.querySelector('.tg__trilho'),c=[...t.children],p=s.querySelector('.tg__pontos');
+document.querySelectorAll('.tg').forEach(s=>{
+  const t=s.querySelector('.tg__trilho'),c=[...t.children],p=s.querySelector('.tg__pontos');
   const calmo=matchMedia('(prefers-reduced-motion:reduce)').matches,max=()=>t.scrollWidth-t.clientWidth;
   let paradas=[];
   const atual=()=>paradas.reduce((m,x,i)=>Math.abs(x-t.scrollLeft)<Math.abs(paradas[m]-t.scrollLeft)?i:m,0);
@@ -1043,7 +1065,7 @@
   };
   s.querySelectorAll('.tg__seta').forEach(b=>b.onclick=()=>ir(atual()+ +b.dataset.d));
   t.addEventListener('scroll',marca,{passive:true});addEventListener('resize',monta);addEventListener('load',monta);monta();
-})();
+});
 </script>
 </body>
 </html>
