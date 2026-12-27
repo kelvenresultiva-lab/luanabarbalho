@@ -35,3 +35,6 @@
   .ag__form{grid-template-columns:minmax(0,1fr);padding:22px 18px}
 }
 @media (max-width:440px){.ag__dupla{grid-template-columns:minmax(0,1fr);gap:22px}}
+.rp__prof{padding:10px 8px;margin:-10px 0;color:inherit;text-decoration:underline;text-underline-offset:3px}
+.rp__prof:hover{color:#fff}
+@media (max-width:860px){.rp__prof{margin:0}}
